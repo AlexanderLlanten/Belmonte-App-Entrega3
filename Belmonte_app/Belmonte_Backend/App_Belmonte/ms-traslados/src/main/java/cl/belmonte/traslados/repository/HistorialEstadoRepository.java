@@ -1,0 +1,9 @@
+package cl.belmonte.traslados.repository;
+
+import cl.belmonte.traslados.model.HistorialEstado;
+import org.springframework.data.jpa.repository.JpaRepository;
+import java.util.List;
+
+public interface HistorialEstadoRepository extends JpaRepository<HistorialEstado, Long> {
+  List<HistorialEstado> findBySolicitudIdOrderByIdDesc(Long solicitudId);
+}

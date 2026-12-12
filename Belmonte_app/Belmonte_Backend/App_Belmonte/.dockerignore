@@ -1,0 +1,12 @@
+.git
+.env
+.secrets
+**/target
+**/.idea
+*.zip
+
+.env.*
+!.env.example
+backups
+bin
+datos-demo

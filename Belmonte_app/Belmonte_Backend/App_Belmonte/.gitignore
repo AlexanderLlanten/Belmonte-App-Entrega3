@@ -1,0 +1,15 @@
+**/target/
+.idea/
+*.iml
+.env
+.secrets/
+*.log
+.DS_Store
+
+.env.*
+!.env.example
+backups/
+*.dump
+
+# Estado local de la carga demo y accesos; los datos base están en scripts/demo-chile.json.
+datos-demo/

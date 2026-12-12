@@ -1,0 +1,78 @@
+name: belmonte-postgres
+services:
+  ms-usuarios:
+    container_name: belmonte-ms-usuarios
+    image: belmonte/ms-usuarios:local
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      args: { MODULO: ms-usuarios }
+    ports: ["127.0.0.1:8081:8081"]
+    volumes:
+      - ./.secrets/jwt-public.pem:/run/secrets/jwt-public.pem:ro
+      - ./.secrets/jwt-private.pem:/run/secrets/jwt-private.pem:ro
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://${PG_HOST:-host.docker.internal}:${PG_PORT:-5432}/bd_usuarios
+      SPRING_DATASOURCE_USERNAME: ${PG_USUARIOS_USER:-belmonte_usuarios}
+      SPRING_DATASOURCE_PASSWORD: ${PG_USUARIOS_PASS}
+      SPRING_PROFILES_ACTIVE: ${SPRING_PROFILES_ACTIVE:-dev}
+      BELMONTE_JWT_PUBLIC_KEY_PATH: /run/secrets/jwt-public.pem
+      BELMONTE_JWT_PRIVATE_KEY_PATH: /run/secrets/jwt-private.pem
+      BELMONTE_SEED_USERS: ${BELMONTE_SEED_USERS:-false}
+      BELMONTE_SEED_PASSWORD: ${BELMONTE_SEED_PASSWORD:-}
+  ms-traslados:
+    container_name: belmonte-ms-traslados
+    image: belmonte/ms-traslados:local
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      args: { MODULO: ms-traslados }
+    depends_on:
+      ms-usuarios: { condition: service_started }
+    ports: ["127.0.0.1:8082:8082"]
+    volumes:
+      - ./.secrets/jwt-public.pem:/run/secrets/jwt-public.pem:ro
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://${PG_HOST:-host.docker.internal}:${PG_PORT:-5432}/bd_traslados
+      SPRING_DATASOURCE_USERNAME: ${PG_TRASLADOS_USER:-belmonte_traslados}
+      SPRING_DATASOURCE_PASSWORD: ${PG_TRASLADOS_PASS}
+      BELMONTE_JWT_PUBLIC_KEY_PATH: /run/secrets/jwt-public.pem
+      BELMONTE_USUARIOS_URL: http://ms-usuarios:8081
+      BELMONTE_QR_URL: http://ms-qr:8083
+  ms-qr:
+    container_name: belmonte-ms-qr
+    image: belmonte/ms-qr:local
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      args: { MODULO: ms-qr }
+    depends_on:
+      ms-traslados: { condition: service_started }
+    ports: ["127.0.0.1:8083:8083"]
+    volumes:
+      - ./.secrets/jwt-public.pem:/run/secrets/jwt-public.pem:ro
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://${PG_HOST:-host.docker.internal}:${PG_PORT:-5432}/bd_qr
+      SPRING_DATASOURCE_USERNAME: ${PG_QR_USER:-belmonte_qr}
+      SPRING_DATASOURCE_PASSWORD: ${PG_QR_PASS}
+      BELMONTE_JWT_PUBLIC_KEY_PATH: /run/secrets/jwt-public.pem
+      BELMONTE_TRASLADOS_URL: http://ms-traslados:8082
+  api-gateway:
+    container_name: belmonte-api-gateway
+    image: belmonte/api-gateway:local
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      args: { MODULO: api-gateway }
+    depends_on:
+      ms-usuarios: { condition: service_started }
+      ms-traslados: { condition: service_started }
+      ms-qr: { condition: service_started }
+    ports: ["8080:8080"]
+    volumes:
+      - ./.secrets/jwt-public.pem:/run/secrets/jwt-public.pem:ro
+    environment:
+      BELMONTE_JWT_PUBLIC_KEY_PATH: /run/secrets/jwt-public.pem
+      BELMONTE_USUARIOS_URL: http://ms-usuarios:8081
+      BELMONTE_TRASLADOS_URL: http://ms-traslados:8082
+      BELMONTE_QR_URL: http://ms-qr:8083

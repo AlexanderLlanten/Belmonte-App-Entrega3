@@ -1,0 +1,20 @@
+﻿id,nombre,correo,rol
+1,SOLICITANTE,solicitante@belmonte.local,SOLICITANTE
+2,ADMINISTRADOR,administrador@belmonte.local,ADMINISTRADOR
+3,CONDUCTOR,conductor@belmonte.local,CONDUCTOR
+4,Camila Rojas,camila.rojas@demo.belmonte.local,SOLICITANTE
+5,Diego Muñoz,diego.munoz@demo.belmonte.local,SOLICITANTE
+6,Valentina Soto,valentina.soto@demo.belmonte.local,SOLICITANTE
+7,Felipe Araya,felipe.araya@demo.belmonte.local,SOLICITANTE
+8,Javiera Contreras,javiera.contreras@demo.belmonte.local,SOLICITANTE
+9,Nicolás Fuentes,nicolas.fuentes@demo.belmonte.local,SOLICITANTE
+10,Catalina Morales,catalina.morales@demo.belmonte.local,SOLICITANTE
+11,Sebastián Vargas,sebastian.vargas@demo.belmonte.local,SOLICITANTE
+12,Antonia Castillo,antonia.castillo@demo.belmonte.local,SOLICITANTE
+13,Matías Hernández,matias.hernandez@demo.belmonte.local,SOLICITANTE
+14,Rodrigo Pérez,rodrigo.perez@demo.belmonte.local,CONDUCTOR
+15,Carolina Díaz,carolina.diaz@demo.belmonte.local,CONDUCTOR
+16,Andrés Torres,andres.torres@demo.belmonte.local,CONDUCTOR
+17,Paola González,paola.gonzalez@demo.belmonte.local,CONDUCTOR
+18,Luis Herrera,luis.herrera@demo.belmonte.local,CONDUCTOR
+19,Francisca Navarro,francisca.navarro@demo.belmonte.local,CONDUCTOR

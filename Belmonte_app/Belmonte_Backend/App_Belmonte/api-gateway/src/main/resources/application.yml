@@ -1,0 +1,39 @@
+server:
+  port: ${SERVER_PORT:8080}
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      server:
+        webmvc:
+          routes:
+            - id: usuarios-auth
+              uri: ${BELMONTE_USUARIOS_URL:http://localhost:8081}
+              predicates:
+                - Path=/api/auth/**
+            - id: usuarios
+              uri: ${BELMONTE_USUARIOS_URL:http://localhost:8081}
+              predicates:
+                - Path=/api/usuarios/**
+            - id: traslados
+              uri: ${BELMONTE_TRASLADOS_URL:http://localhost:8082}
+              predicates:
+                - Path=/api/traslados/**
+            - id: viajes
+              uri: ${BELMONTE_TRASLADOS_URL:http://localhost:8082}
+              predicates:
+                - Path=/api/viajes/**
+            - id: qr
+              uri: ${BELMONTE_QR_URL:http://localhost:8083}
+              predicates:
+                - Path=/api/qr/**
+belmonte:
+  jwt:
+    issuer: ${BELMONTE_JWT_ISSUER:app-belmonte}
+    public-key-path: ${BELMONTE_JWT_PUBLIC_KEY_PATH:../.secrets/jwt-public.pem}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

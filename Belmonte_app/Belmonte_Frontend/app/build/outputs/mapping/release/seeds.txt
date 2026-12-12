@@ -1,0 +1,1887 @@
+androidx.compose.foundation.text.contextmenu.modifier.AddTextContextMenuDataComponentsWithContextElement
+androidx.navigation.NavBackStackEntry
+androidx.window.reflection.JFunction2
+androidx.lifecycle.ProcessLifecycleInitializer
+androidx.lifecycle.OnLifecycleEvent
+androidx.compose.ui.text.font.FontFamily
+androidx.annotation.ChecksSdkIntAtLeast
+androidx.compose.ui.tooling.preview.Preview$Container
+androidx.compose.foundation.layout.HorizontalAlignElement
+androidx.compose.ui.input.pointer.PointerHoverIconModifierElement
+androidx.lifecycle.viewmodel.compose.LocalViewModelStoreOwner
+androidx.compose.ui.text.input.KeyboardType$Companion
+androidx.compose.foundation.BorderModifierNodeElement
+androidx.compose.foundation.layout.SizeKt
+androidx.lifecycle.ViewModelStoreOwnerDefaults
+androidx.lifecycle.LifecycleDispatcher$DispatcherActivityCallback
+androidx.annotation.WorkerThread
+androidx.compose.ui.unit.TextUnitKt
+androidx.compose.foundation.shape.RoundedCornerShape
+kotlin.io.path.PathsKt
+androidx.compose.material3.CardElevation
+androidx.compose.animation.AnimatedContentScope
+androidx.compose.runtime.SnapshotIntStateKt
+androidx.versionedparcelable.CustomVersionedParcelable
+androidx.compose.ui.graphics.GraphicsLayerElement
+androidx.room3.Dao
+kotlin.LazyKt__LazyJVMKt
+androidx.room3.migration.Migration
+androidx.compose.foundation.ScrollKt
+kotlin.ExtensionFunctionType
+androidx.compose.material3.DatePickerDialog_androidKt
+androidx.compose.foundation.layout.RowKt
+androidx.compose.foundation.layout.Arrangement$Vertical
+kotlin.ranges.RangesKt
+androidx.compose.runtime.ComposablesKt
+androidx.compose.foundation.layout.RowScope
+androidx.compose.foundation.ClickableElement
+kotlinx.coroutines.Dispatchers
+androidx.emoji2.text.EmojiCompatInitializer
+kotlin.collections.ArrayDeque
+androidx.compose.material3.CardColors
+androidx.compose.foundation.layout.WindowInsets
+androidx.room3.RoomDatabase$Builder
+androidx.lifecycle.ReportFragment
+androidx.compose.foundation.lazy.layout.LazyLayoutSemanticsModifier
+androidx.compose.material3.TopAppBarScrollBehavior
+androidx.compose.foundation.layout.WrapContentElement
+kotlin.text.CharsKt
+androidx.compose.foundation.shape.RoundedCornerShapeKt
+kotlin.collections.CollectionsKt__CollectionsKt
+androidx.compose.material3.RadioButtonDefaults
+kotlin.text.StringsKt__StringNumberConversionsJVMKt
+kotlin.Pair
+androidx.compose.material3.CheckboxDefaults
+androidx.compose.ui.text.font.FontWeight
+androidx.compose.ui.graphics.drawscope.DrawStyle
+kotlin.TuplesKt
+androidx.compose.ui.Alignment$Horizontal
+androidx.compose.material3.internal.ChildSemanticsNodeElement
+androidx.compose.foundation.text.contextmenu.modifier.TextContextMenuToolbarHandlerElement
+kotlin.annotation.Target
+androidx.core.app.NotificationCompat$Style
+androidx.compose.ui.graphics.Color$Companion
+androidx.navigation.compose.BackStackEntryIdViewModel
+androidx.compose.animation.AnimatedContentTransitionScopeImpl$SizeModifierElement
+androidx.window.layout.adapter.extensions.MulticastConsumer
+androidx.compose.runtime.Composable
+androidx.compose.runtime.ProvidableCompositionLocal
+kotlin.Result$Companion
+kotlin.coroutines.Continuation
+androidx.compose.foundation.text.input.internal.CoreTextFieldSemanticsModifier
+androidx.compose.material3.CheckboxKt
+androidx.compose.ui.text.font.SystemFontFamily
+androidx.fragment.app.DialogFragment
+kotlin.jvm.internal.CallableReference
+androidx.compose.foundation.ScrollingLayoutElement
+androidx.room3.MultiInstanceInvalidationService
+androidx.compose.runtime.SnapshotStateKt
+androidx.compose.ui.text.style.TextMotion
+kotlin.jvm.internal.DefaultConstructorMarker
+kotlin.collections.SetsKt
+androidx.compose.foundation.layout.PaddingValuesElement
+androidx.compose.ui.text.input.KeyboardType
+androidx.window.reflection.Predicate2
+androidx.core.content.PermissionChecker
+kotlin.jvm.internal.FunctionReferenceImpl
+kotlin.jvm.JvmField
+androidx.navigation.compose.NavHostControllerKt
+androidx.room3.util.TableInfo$Column
+androidx.compose.foundation.lazy.layout.LazyLayoutBeyondBoundsModifierElement
+androidx.navigation.NavGraphBuilder
+androidx.exifinterface.media.ExifInterface
+kotlin.jvm.JvmOverloads
+androidx.core.app.NotificationCompat$Builder
+androidx.room3.Insert
+androidx.compose.ui.semantics.SemanticsPropertiesKt
+androidx.compose.material3.TopAppBarDefaults
+androidx.activity.result.contract.ActivityResultContract
+kotlin.annotation.AnnotationTarget
+androidx.compose.material3.MaterialTheme
+androidx.annotation.GuardedBy
+androidx.compose.ui.draw.PainterElement
+androidx.compose.foundation.layout.BoxScope
+androidx.annotation.CallSuper
+androidx.core.os.LocaleListCompat
+androidx.lifecycle.ViewModel
+kotlin.collections.AbstractCollection
+androidx.room3.Delete
+androidx.lifecycle.ViewModelProvider$Factory
+androidx.compose.foundation.layout.PaddingKt
+androidx.compose.material3.ColorSchemeKt
+kotlin.jvm.internal.Reflection
+androidx.compose.ui.focus.FocusOwnerImpl$modifier$1
+kotlin.text.StringsKt__StringsKt
+androidx.compose.material3.MaterialThemeKt
+androidx.core.app.RemoteActionCompat
+kotlin.annotation.AnnotationRetention
+androidx.room3.util.TableInfo
+androidx.compose.material3.SelectableChipElevation
+androidx.compose.ui.text.AnnotatedString
+androidx.compose.material3.AndroidMenu_androidKt
+kotlin.ExceptionsKt
+androidx.navigation.NavController
+androidx.compose.ui.graphics.PathEffect
+androidx.compose.ui.Alignment$Companion
+androidx.compose.foundation.text.contextmenu.modifier.TextContextMenuGestureElement
+kotlin.ranges.RangesKt__RangesKt
+androidx.compose.ui.semantics.SemanticsModifierKt
+androidx.compose.runtime.ScopeUpdateScope
+androidx.compose.ui.ComposedModifierKt
+androidx.navigation.SavedStateViewModel
+kotlin.DeprecationLevel
+kotlin.collections.CollectionsKt___CollectionsKt
+kotlin.text.StringsKt__IndentKt
+kotlin.ParameterName
+androidx.room3.util.TableInfo$ForeignKey
+kotlin.jvm.functions.Function4
+androidx.compose.material3.FloatingActionButtonKt
+androidx.compose.material3.ButtonDefaults
+androidx.profileinstaller.ProfileInstallerInitializer
+androidx.compose.ui.text.style.TextDecoration
+androidx.room3.util.TableInfo$Index
+androidx.compose.material3.RadioButtonKt
+kotlin.text.StringsKt__StringNumberConversionsKt
+androidx.compose.runtime.saveable.RememberSaveableKt
+androidx.compose.ui.tooling.preview.Preview
+androidx.compose.runtime.internal.ComposableLambdaKt
+androidx.compose.runtime.Composer
+kotlin.jvm.internal.Intrinsics$Kotlin
+androidx.compose.ui.input.pointer.SuspendPointerInputElement
+kotlin.ResultKt
+androidx.lifecycle.LegacySavedStateHandleController$OnRecreation
+androidx.compose.foundation.lazy.layout.TraversablePrefetchStateModifierElement
+androidx.compose.runtime.ComposableTarget
+androidx.compose.foundation.CanvasKt
+androidx.compose.ui.focus.FocusChangedElement
+androidx.versionedparcelable.VersionedParcel
+kotlin.KotlinNothingValueException
+androidx.compose.material3.SelectableChipColors
+androidx.compose.material3.DividerKt
+kotlin.Triple
+androidx.activity.SystemBarStyle
+androidx.navigation.NavGraph
+kotlin.comparisons.ComparisonsKt__ComparisonsKt
+androidx.compose.ui.graphics.Shadow
+androidx.lifecycle.ViewModelStoreOwner
+androidx.fragment.app.FragmentActivity
+androidx.lifecycle.viewmodel.CreationExtras
+androidx.window.layout.adapter.sidecar.SidecarCompat$TranslatingCallback
+kotlin.text.StringsKt__StringsJVMKt
+kotlin.jvm.internal.ArrayIteratorKt
+androidx.compose.material3.CardDefaults
+androidx.annotation.Keep
+kotlin.comparisons.ComparisonsKt
+androidx.lifecycle.ReportFragment$LifecycleCallbacks
+androidx.loader.app.LoaderManagerImpl$LoaderViewModel
+kotlin.Deprecated
+androidx.core.app.CoreComponentFactory
+androidx.compose.ui.layout.LayoutIdElement
+androidx.compose.ui.text.font.FontStyle
+androidx.core.graphics.drawable.DrawableCompat
+androidx.room3.Transaction
+androidx.lifecycle.ProcessLifecycleOwner$attach$1
+androidx.compose.foundation.lazy.ParentSizeElement
+kotlinx.coroutines.CoroutineScope
+kotlin.internal.ProgressionUtilKt
+androidx.compose.material3.DatePickerState
+androidx.compose.material3.OutlinedTextFieldKt
+androidx.annotation.RequiresApi
+androidx.compose.ui.input.pointer.StylusHoverIconModifierElement
+androidx.core.os.BuildCompat
+kotlin.jvm.functions.Function1
+androidx.compose.ui.platform.AndroidComposeView$root$1$1
+androidx.sqlite.SQLiteConnection
+androidx.compose.runtime.internal.StabilityInferred
+androidx.compose.ui.semantics.AppendedSemanticsElement
+androidx.annotation.VisibleForTesting
+androidx.profileinstaller.ProfileInstallReceiver
+androidx.room3.ColumnInfo
+kotlin.LazyKt
+androidx.compose.foundation.layout.SizeElement
+androidx.room3.util.DBUtil
+androidx.compose.ui.layout.MeasurePolicy
+kotlin.jvm.JvmStatic
+androidx.compose.foundation.BorderStroke
+androidx.compose.foundation.text.KeyboardOptions
+androidx.window.area.reflectionguard.ExtensionWindowAreaPresentationRequirements
+androidx.lifecycle.AndroidViewModel
+kotlin.ranges.ClosedFloatingPointRange
+androidx.compose.ui.draganddrop.AndroidDragAndDropManager$modifier$1
+kotlin.sequences.SequenceScope
+kotlin.ranges.RangesKt___RangesKt
+androidx.activity.EdgeToEdge
+androidx.compose.material3.DatePickerFormatter
+kotlinx.coroutines.DelayKt
+androidx.room3.InvalidationTracker
+kotlin.coroutines.jvm.internal.BaseContinuationImpl
+kotlinx.coroutines.flow.MutableStateFlow
+androidx.compose.material3.RadioButtonColors
+androidx.fragment.app.FragmentTransaction
+androidx.compose.ui.semantics.SemanticsPropertyReceiver
+androidx.compose.ui.text.input.PasswordVisualTransformation
+androidx.compose.material3.MenuItemColors
+kotlin.coroutines.jvm.internal.SpillingKt
+kotlin.Lazy
+androidx.compose.foundation.layout.Arrangement
+androidx.annotation.MainThread
+androidx.compose.material3.ButtonElevation
+kotlin.comparisons.ComparisonsKt__ComparisonsKt$compareBy$2
+kotlinx.coroutines.Job
+androidx.compose.ui.text.input.ImeAction$Companion
+androidx.compose.ui.graphics.ColorFilter
+androidx.compose.foundation.IndicationModifierElement
+androidx.navigation.Navigator$Extras
+androidx.compose.ui.unit.Dp
+androidx.activity.result.contract.ActivityResultContracts$StartActivityForResult
+kotlin.jvm.internal.StringCompanionObject
+kotlin.jvm.internal.markers.KMutableIterator
+androidx.compose.ui.input.pointer.PointerInputEventHandler
+androidx.navigation.NavDestination
+androidx.compose.material3.internal.ParentSemanticsNodeElement
+androidx.room3.Database
+androidx.compose.ui.text.style.TextGeometricTransform
+androidx.compose.runtime.Applier
+androidx.navigation.Navigator
+androidx.navigation.ActivityNavigator
+androidx.compose.material3.TopAppBarColors
+androidx.compose.foundation.layout.UnspecifiedConstraintsElement
+androidx.compose.runtime.State
+kotlin.collections.MapsKt
+androidx.room3.RoomDatabase
+androidx.compose.ui.text.font.GenericFontFamily
+kotlin.text.StringsKt
+kotlin.sequences.SequencesKt___SequencesKt
+kotlin.io.path.PathsKt__PathUtilsKt
+androidx.compose.foundation.layout.ColumnScope
+androidx.lifecycle.ViewModelProvider
+androidx.compose.foundation.layout.PaddingElement
+androidx.compose.ui.unit.Density
+androidx.compose.ui.node.ComposeUiNode$Companion
+androidx.lifecycle.viewmodel.ViewModelStoreProvider$StateHolder
+kotlinx.coroutines.CoroutineStart
+androidx.compose.material3.AppBarKt
+kotlin.coroutines.CoroutineContext
+androidx.compose.foundation.layout.Arrangement$HorizontalOrVertical
+androidx.lifecycle.Lifecycle
+androidx.core.graphics.drawable.IconCompat
+androidx.core.app.RemoteActionCompatParcelizer
+androidx.graphics.path.ConicConverter
+androidx.compose.material3.ScaffoldKt
+androidx.compose.foundation.text.KeyboardActions
+kotlinx.coroutines.flow.StateFlowKt
+androidx.core.app.NotificationCompat$BigTextStyle
+androidx.compose.foundation.gestures.FlingBehavior
+androidx.compose.ui.graphics.Shape
+kotlin.text.Regex
+androidx.compose.ui.input.key.KeyInputElement
+androidx.compose.material3.IconButtonColors
+androidx.compose.ui.node.ComposeUiNode
+kotlin.coroutines.jvm.internal.DebugProbesKt
+kotlinx.coroutines.internal.StackTraceRecoveryKt
+androidx.compose.animation.VeilModifierElement
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements
+androidx.compose.runtime.IntState
+kotlin.collections.CollectionsKt__MutableCollectionsKt
+kotlin.annotation.Retention
+kotlin.sequences.SequencesKt
+kotlin.jvm.internal.Lambda
+androidx.compose.ui.draw.DrawWithContentElement
+androidx.activity.result.ActivityResultCallback
+androidx.core.util.Pair
+androidx.compose.ui.text.input.VisualTransformation
+kotlin.reflect.KFunction
+androidx.compose.foundation.ScrollableAreaElement
+androidx.compose.ui.text.intl.LocaleList
+androidx.core.os.ConfigurationCompat
+androidx.activity.result.contract.ActivityResultContracts
+androidx.compose.ui.text.font.FontSynthesis
+kotlin.collections.CollectionsKt
+androidx.compose.material3.DatePickerKt
+kotlinx.coroutines.flow.StateFlow
+androidx.compose.runtime.internal.ComposableLambda
+androidx.compose.ui.layout.OnSizeChangedModifier
+androidx.compose.material3.TextKt
+androidx.compose.ui.platform.ClipboardManager
+androidx.compose.foundation.text.selection.TextSelectionColors
+androidx.core.app.ShareCompat
+androidx.window.area.reflectionguard.ExtensionWindowAreaStatusRequirements
+androidx.navigation.PopUpToBuilder
+kotlin.coroutines.jvm.internal.SuspendLambda
+kotlin.collections.CollectionsKt__CollectionsJVMKt
+kotlin.reflect.KClass
+kotlinx.coroutines.flow.Flow
+androidx.room3.migration.MigrationKt
+kotlin.collections.ArraysKt
+androidx.compose.material3.Shapes
+kotlin.jvm.internal.Ref$ObjectRef
+androidx.compose.foundation.layout.InsetsPaddingModifierElement
+androidx.compose.ui.focus.FocusRequesterElement
+androidx.compose.foundation.layout.SpacerKt
+androidx.compose.runtime.SnapshotMutationPolicy
+androidx.compose.ui.graphics.ColorKt
+androidx.compose.ui.layout.OnGloballyPositionedElement
+kotlin.collections.CollectionsKt__IterablesKt
+androidx.compose.ui.window.DialogProperties
+androidx.fragment.app.FragmentManager
+androidx.compose.foundation.layout.Arrangement$Horizontal
+androidx.navigation.NavOptions
+androidx.compose.material3.ButtonKt
+androidx.compose.material3.FilterChipDefaults
+androidx.core.app.NotificationCompat
+androidx.room3.Update
+androidx.compose.runtime.CompositionLocal
+kotlin.text.CharsKt__CharJVMKt
+androidx.sqlite.SQLite
+androidx.compose.ui.text.style.TextAlign
+kotlin.KotlinNullPointerException
+androidx.compose.material3.TextFieldColors
+kotlinx.coroutines.BuildersKt
+androidx.room3.coroutines.FlowUtil
+androidx.compose.foundation.ScrollState
+kotlin.jvm.internal.Ref$BooleanRef
+kotlinx.coroutines.CancellableContinuation
+androidx.compose.material3.IconButtonKt
+androidx.navigation.compose.ComposeNavGraphNavigator
+kotlin.jvm.internal.Ref
+androidx.compose.ui.draw.DrawBehindElement
+androidx.lifecycle.SavedStateHandlesVM
+androidx.compose.runtime.ComposerKt
+androidx.collection.LruCache
+androidx.collection.ArraySet
+kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt
+androidx.compose.ui.graphics.StrokeCap
+androidx.compose.ui.platform.AndroidCompositionLocals_androidKt
+androidx.lifecycle.viewmodel.compose.ViewModelKt
+androidx.compose.runtime.Updater
+androidx.compose.ui.layout.ContentScale
+androidx.compose.foundation.BorderKt
+androidx.compose.ui.text.style.LineHeightStyle
+androidx.compose.material3.CheckboxColors
+androidx.room3.Query
+androidx.compose.ui.platform.CompositionLocalsKt
+androidx.compose.ui.layout.LayoutElement
+androidx.room3.Entity
+androidx.room3.util.SQLiteStatementUtil
+androidx.compose.ui.text.font.FontFamily$Companion
+kotlin.collections.ArraysKt___ArraysKt
+androidx.compose.foundation.text.modifiers.SelectableTextAnnotatedStringElement
+androidx.transition.FragmentTransitionSupport
+androidx.compose.foundation.layout.PaddingValues
+androidx.compose.ui.text.style.TextAlign$Companion
+kotlin.jvm.internal.Ref$LongRef
+androidx.compose.ui.window.PopupProperties
+androidx.compose.ui.semantics.ClearAndSetSemanticsElement
+androidx.room3.Room
+androidx.fragment.app.Fragment
+androidx.core.content.ContextCompat
+androidx.compose.ui.text.PlatformTextStyle
+androidx.annotation.NonNull
+androidx.compose.material3.ChipKt
+kotlin.Metadata
+androidx.navigation.NavOptionsBuilder
+kotlin.coroutines.jvm.internal.DebugMetadata
+androidx.compose.runtime.CompositionContext
+androidx.lifecycle.LifecycleObserver
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1
+androidx.compose.ui.graphics.drawscope.DrawScope
+androidx.compose.ui.text.style.BaselineShift
+androidx.window.reflection.Consumer2
+androidx.compose.ui.text.font.FontWeight$Companion
+kotlin.ranges.IntProgression
+kotlin.text.StringsKt___StringsKt
+kotlin.Unit
+androidx.compose.material3.MinimumInteractiveModifier
+androidx.compose.foundation.text.TextAutoSize
+kotlin.jvm.JvmSuppressWildcards
+androidx.compose.foundation.gestures.DraggableElement
+androidx.compose.foundation.lazy.layout.LazyLayoutItemAnimator$DisplayingDisappearingItemsElement
+androidx.navigation.NavGraphNavigator
+androidx.lifecycle.ViewModelKt
+androidx.compose.runtime.Composer$Companion
+androidx.compose.ui.text.TextStyle
+androidx.compose.foundation.text.input.internal.LegacyAdaptingPlatformTextInputModifier
+androidx.compose.ui.draw.DrawWithCacheElement
+androidx.room3.RoomOpenDelegate
+kotlin.coroutines.jvm.internal.Boxing
+androidx.compose.material3.DatePickerColors
+kotlinx.coroutines.CoroutineDispatcher
+androidx.compose.foundation.layout.FillElement
+androidx.compose.foundation.selection.SelectableElement
+androidx.room3.EntityInsertAdapter
+androidx.collection.SimpleArrayMap
+androidx.room3.util.SQLiteConnectionUtil
+androidx.compose.ui.draw.ClipKt
+androidx.navigation.compose.ComposeNavigator
+kotlin.collections.IntIterator
+androidx.compose.foundation.text.handwriting.StylusHandwritingElement
+androidx.compose.material3.CardKt
+kotlin.jvm.internal.TypeIntrinsics
+androidx.compose.runtime.MutableState
+androidx.compose.foundation.layout.BoxScopeInstance
+androidx.annotation.BinderThread
+androidx.compose.foundation.layout.ColumnKt
+androidx.core.app.ShareCompat$IntentBuilder
+androidx.collection.ArrayMap
+androidx.compose.ui.text.input.ImeAction
+androidx.activity.result.ActivityResult
+androidx.navigation.NavHostController
+androidx.compose.ui.text.input.PlatformImeOptions
+kotlin.text.Charsets
+androidx.compose.ui.graphics.AndroidImageBitmap_androidKt
+androidx.room3.RoomOpenDelegate$ValidationResult
+kotlin.coroutines.jvm.internal.RestrictedSuspendLambda
+kotlin.Result
+kotlin.sequences.Sequence
+androidx.compose.foundation.ImageKt
+androidx.navigation.compose.DialogNavigator
+androidx.compose.ui.graphics.BlockGraphicsLayerElement
+androidx.compose.runtime.ComposableInferredTarget
+androidx.compose.ui.Alignment$Vertical
+androidx.compose.material3.SurfaceKt
+kotlin.collections.MapsKt__MapsKt
+androidx.compose.foundation.BackgroundElement
+kotlin.ExceptionsKt__ExceptionsKt
+kotlin.collections.CollectionsKt__MutableCollectionsJVMKt
+androidx.annotation.Nullable
+kotlin.ranges.IntRange
+androidx.navigation.compose.NavHostKt
+kotlin.jvm.internal.Intrinsics
+kotlin.sequences.SequencesKt__SequenceBuilderKt
+kotlinx.coroutines.CancellableContinuationImpl
+androidx.compose.foundation.BackgroundKt
+kotlin.jvm.internal.Ref$IntRef
+kotlin.collections.AbstractList
+kotlin.jvm.functions.Function0
+androidx.activity.compose.ComponentActivityKt
+androidx.room3.util.TableInfo$Companion
+androidx.room3.PrimaryKey
+kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsJvmKt
+androidx.versionedparcelable.ParcelImpl
+kotlin.collections.ArraysKt___ArraysJvmKt
+kotlin.collections.SetsKt__SetsKt
+androidx.compose.ui.Modifier
+kotlin.jvm.internal.markers.KMappedMarker
+androidx.compose.foundation.gestures.ScrollableElement
+androidx.compose.ui.graphics.ImageBitmap
+androidx.room3.migration.AutoMigrationSpec
+androidx.compose.ui.graphics.Color
+kotlin.jvm.functions.Function3
+androidx.compose.ui.platform.LifecycleRetainedValuesStoreOwner
+kotlin.reflect.KClasses
+androidx.room3.EntityDeleteOrUpdateAdapter
+androidx.compose.foundation.MagnifierElement
+kotlin.jvm.functions.Function2
+androidx.compose.foundation.relocation.BringIntoViewRequesterElement
+androidx.navigation.compose.NavGraphBuilderKt
+androidx.compose.material3.ColorScheme
+androidx.compose.ui.draw.ShadowGraphicsLayerElement
+androidx.compose.ui.text.input.VisualTransformation$Companion
+androidx.compose.foundation.layout.BoxKt
+androidx.room3.RoomOpenDelegateMarker
+androidx.compose.material3.OutlinedTextFieldDefaults
+androidx.compose.foundation.layout.IntrinsicWidthElement
+androidx.activity.result.ActivityResultLauncher
+androidx.compose.runtime.MutableIntState
+androidx.compose.foundation.text.modifiers.TextStringSimpleElement
+kotlin.jvm.JvmName
+androidx.graphics.path.PathIteratorPreApi34Impl
+kotlin.coroutines.intrinsics.IntrinsicsKt
+androidx.compose.foundation.layout.LayoutWeightElement
+androidx.compose.material3.ButtonColors
+androidx.startup.InitializationProvider
+androidx.activity.ComponentActivity
+androidx.compose.ui.Alignment
+androidx.compose.foundation.lazy.layout.AwaitFirstLayoutModifier
+androidx.compose.animation.EnterExitTransitionElement
+androidx.window.layout.adapter.sidecar.DistinctElementSidecarCallback
+kotlin.PublishedApi
+androidx.compose.foundation.DarkThemeKt
+androidx.compose.ui.graphics.StrokeCap$Companion
+androidx.compose.foundation.layout.ConsumedInsetsModifierElement
+androidx.compose.foundation.layout.ColumnScopeInstance
+androidx.compose.foundation.FocusableElement
+androidx.annotation.RestrictTo
+kotlinx.coroutines.flow.FlowKt
+androidx.sqlite.SQLiteStatement
+androidx.compose.ui.geometry.Offset
+kotlin.coroutines.jvm.internal.ContinuationImpl
+androidx.compose.material3.SelectableDates
+androidx.compose.runtime.CompositionLocalMap
+androidx.compose.runtime.RecomposeScopeImplKt
+kotlin.io.CloseableKt
+androidx.compose.material3.Typography
+androidx.compose.runtime.EffectsKt
+androidx.compose.foundation.selection.TriStateToggleableElement
+androidx.annotation.RestrictTo$Scope
+androidx.compose.material3.ProgressIndicatorKt
+kotlin.jvm.internal.SourceDebugExtension
+androidx.lifecycle.Lifecycle$Event
+androidx.compose.ui.Modifier$Companion
+androidx.compose.ui.text.style.TextIndent
+androidx.compose.ui.focus.FocusRequester
+androidx.compose.foundation.layout.RowScopeInstance
+androidx.compose.material3.FloatingActionButtonElevation
+androidx.compose.foundation.interaction.MutableInteractionSource
+androidx.core.graphics.drawable.IconCompatParcelizer
+androidx.compose.foundation.text.modifiers.TextAnnotatedStringElement
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event$Companion Companion
+kotlinx.coroutines.scheduling.CoroutineScheduler: long parkedWorkersStack$volatile
+kotlin.DeprecationLevel: kotlin.DeprecationLevel ERROR
+androidx.compose.foundation.lazy.layout.DefaultLazyKey: android.os.Parcelable$Creator CREATOR
+androidx.compose.ui.text.input.ImeAction: androidx.compose.ui.text.input.ImeAction$Companion Companion
+androidx.compose.ui.Alignment: androidx.compose.ui.Alignment$Companion Companion
+kotlin.DeprecationLevel: kotlin.DeprecationLevel HIDDEN
+androidx.versionedparcelable.ParcelImpl: android.os.Parcelable$Creator CREATOR
+androidx.compose.material3.ButtonDefaults: androidx.compose.material3.ButtonDefaults INSTANCE
+kotlin.text.Charsets: kotlin.text.Charsets INSTANCE
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_PAUSE
+kotlinx.coroutines.EventLoopImplBase: int _isCompleted$volatile
+kotlinx.coroutines.internal.ThreadSafeHeap: int _size$volatile
+kotlinx.coroutines.JobSupport$Finishing: int _isCompleting$volatile
+kotlinx.coroutines.scheduling.WorkQueue: int producerIndex$volatile
+kotlin.jvm.internal.Ref$ObjectRef: java.lang.Object element
+androidx.compose.ui.Modifier: androidx.compose.ui.Modifier$Companion Companion
+kotlin.annotation.AnnotationTarget: kotlin.annotation.AnnotationTarget PROPERTY
+kotlinx.coroutines.JobSupport: java.lang.Object _parentHandle$volatile
+kotlinx.coroutines.internal.LockFreeLinkedListNode: java.lang.Object _removedRef$volatile
+kotlin.DeprecationLevel: kotlin.DeprecationLevel WARNING
+kotlinx.coroutines.channels.BufferedChannel: long completedExpandBuffersAndPauseFlag$volatile
+androidx.compose.ui.text.font.FontFamily: androidx.compose.ui.text.font.FontFamily$Companion Companion
+androidx.fragment.app.BackStackState: android.os.Parcelable$Creator CREATOR
+androidx.concurrent.futures.AbstractResolvableFuture: androidx.concurrent.futures.AbstractResolvableFuture$Waiter waiters
+kotlinx.coroutines.JobSupport: java.lang.Object _state$volatile
+kotlinx.coroutines.internal.Segment: int cleanedAndPointers$volatile
+androidx.compose.material3.OutlinedTextFieldDefaults: androidx.compose.material3.OutlinedTextFieldDefaults INSTANCE
+kotlin.coroutines.SafeContinuation: java.lang.Object result
+androidx.compose.material3.FilterChipDefaults: int $stable
+kotlinx.coroutines.sync.SemaphoreAndMutexImpl: long deqIdx$volatile
+androidx.compose.material3.ButtonDefaults: int $stable
+kotlinx.coroutines.DispatchedCoroutine: int _decision$volatile
+kotlin.annotation.AnnotationRetention: kotlin.annotation.AnnotationRetention BINARY
+androidx.compose.runtime.Composer: androidx.compose.runtime.Composer$Companion Companion
+androidx.compose.material3.CardDefaults: int $stable
+kotlin.jvm.internal.StringCompanionObject: kotlin.jvm.internal.StringCompanionObject INSTANCE
+androidx.compose.runtime.ParcelableSnapshotMutableState: android.os.Parcelable$Creator CREATOR
+androidx.compose.foundation.layout.RowScopeInstance: androidx.compose.foundation.layout.RowScopeInstance INSTANCE
+androidx.compose.ui.graphics.StrokeCap: androidx.compose.ui.graphics.StrokeCap$Companion Companion
+kotlinx.coroutines.scheduling.WorkQueue: int blockingTasksInBuffer$volatile
+androidx.compose.ui.text.font.FontWeight: androidx.compose.ui.text.font.FontWeight$Companion Companion
+kotlinx.coroutines.EventLoopImplBase: java.lang.Object _queue$volatile
+kotlinx.coroutines.EventLoopImplBase$DelayedTask: java.lang.Object _heap
+androidx.compose.material3.FilterChipDefaults: androidx.compose.material3.FilterChipDefaults INSTANCE
+androidx.fragment.app.FragmentState: android.os.Parcelable$Creator CREATOR
+kotlinx.coroutines.internal.ConcurrentLinkedListNode: java.lang.Object _next$volatile
+androidx.compose.material3.TopAppBarDefaults: androidx.compose.material3.TopAppBarDefaults INSTANCE
+kotlinx.coroutines.EventLoopImplBase: java.lang.Object _delayed$volatile
+kotlinx.coroutines.JobSupport$Finishing: java.lang.Object _exceptionsHolder$volatile
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_ANY
+kotlinx.coroutines.DefaultExecutor: java.lang.Thread _thread
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_DESTROY
+androidx.lifecycle.viewmodel.compose.LocalViewModelStoreOwner: androidx.lifecycle.viewmodel.compose.LocalViewModelStoreOwner INSTANCE
+kotlinx.coroutines.UndispatchedCoroutine: boolean threadLocalIsSet
+kotlin.Result: kotlin.Result$Companion Companion
+androidx.compose.runtime.snapshots.SnapshotStateList: android.os.Parcelable$Creator CREATOR
+androidx.transition.ChangeBounds$6: androidx.transition.ChangeBounds$ViewBounds mViewBounds
+kotlinx.coroutines.android.HandlerDispatcherKt: android.view.Choreographer choreographer
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event[] $VALUES
+androidx.compose.foundation.layout.Arrangement: androidx.compose.foundation.layout.Arrangement INSTANCE
+kotlinx.coroutines.internal.ResizableAtomicArray: java.util.concurrent.atomic.AtomicReferenceArray array
+kotlinx.coroutines.scheduling.CoroutineScheduler$Worker: int workerCtl$volatile
+kotlinx.coroutines.scheduling.WorkQueue: java.lang.Object lastScheduledTask$volatile
+kotlinx.coroutines.CancellableContinuationImpl: java.lang.Object _state$volatile
+kotlinx.coroutines.internal.LockFreeTaskQueue: java.lang.Object _cur$volatile
+androidx.concurrent.futures.AbstractResolvableFuture: java.lang.Object value
+kotlinx.coroutines.scheduling.CoroutineScheduler: long controlState$volatile
+kotlin.jvm.internal.CallableReference: java.lang.Object receiver
+kotlinx.coroutines.CompletedExceptionally: int _handled$volatile
+androidx.annotation.RestrictTo$Scope: androidx.annotation.RestrictTo$Scope TESTS
+kotlinx.coroutines.channels.BufferedChannel: long receivers$volatile
+androidx.compose.material3.CheckboxDefaults: androidx.compose.material3.CheckboxDefaults INSTANCE
+kotlinx.coroutines.internal.ConcurrentLinkedListNode: java.lang.Object _prev$volatile
+kotlinx.coroutines.sync.SemaphoreAndMutexImpl: int _availablePermits$volatile
+kotlin.annotation.AnnotationTarget: kotlin.annotation.AnnotationTarget CLASS
+kotlinx.coroutines.flow.StateFlowImpl: java.lang.Object _state$volatile
+androidx.fragment.app.FragmentManagerState: android.os.Parcelable$Creator CREATOR
+androidx.concurrent.futures.AbstractResolvableFuture$Waiter: androidx.concurrent.futures.AbstractResolvableFuture$Waiter next
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_CREATE
+kotlinx.coroutines.channels.BufferedChannel: java.lang.Object bufferEndSegment$volatile
+kotlinx.coroutines.internal.LockFreeTaskQueueCore: long _state$volatile
+androidx.compose.material3.MaterialTheme: int $stable
+kotlinx.coroutines.CancellableContinuationImpl: java.lang.Object _parentHandle$volatile
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: androidx.lifecycle.ProcessLifecycleOwner this$0
+kotlinx.coroutines.channels.BufferedChannel: java.lang.Object receiveSegment$volatile
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_START
+kotlinx.coroutines.sync.SemaphoreAndMutexImpl: long enqIdx$volatile
+kotlin.jvm.internal.Ref$IntRef: int element
+androidx.compose.ui.node.ComposeUiNode: androidx.compose.ui.node.ComposeUiNode$Companion Companion
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: androidx.lifecycle.ReportFragment$LifecycleCallbacks$Companion Companion
+kotlin.annotation.AnnotationTarget: kotlin.annotation.AnnotationTarget FUNCTION
+kotlin.annotation.AnnotationTarget: kotlin.annotation.AnnotationTarget CONSTRUCTOR
+androidx.compose.ui.text.input.KeyboardType: androidx.compose.ui.text.input.KeyboardType$Companion Companion
+kotlinx.coroutines.channels.BufferedChannel: java.lang.Object _closeCause$volatile
+androidx.compose.ui.text.input.VisualTransformation: androidx.compose.ui.text.input.VisualTransformation$Companion Companion
+androidx.compose.material3.RadioButtonDefaults: int $stable
+kotlin.jvm.internal.Ref$BooleanRef: boolean element
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_STOP
+androidx.compose.runtime.ParcelableSnapshotMutableIntState: android.os.Parcelable$Creator CREATOR
+kotlinx.coroutines.channels.BufferedChannel: java.lang.Object closeHandler$volatile
+kotlinx.coroutines.scheduling.CoroutineScheduler$Worker: java.lang.Object nextParkedWorker
+kotlinx.coroutines.android.AndroidExceptionPreHandler: java.lang.Object _preHandler
+androidx.concurrent.futures.AbstractResolvableFuture: androidx.concurrent.futures.AbstractResolvableFuture$Listener listeners
+androidx.compose.ui.graphics.Color: androidx.compose.ui.graphics.Color$Companion Companion
+androidx.room3.util.TableInfo: androidx.room3.util.TableInfo$Companion Companion
+androidx.lifecycle.Lifecycle$Event: kotlin.enums.EnumEntries $ENTRIES
+kotlinx.coroutines.internal.LimitedDispatcher: int runningWorkers$volatile
+androidx.annotation.RestrictTo$Scope: androidx.annotation.RestrictTo$Scope LIBRARY
+kotlinx.coroutines.internal.LockFreeLinkedListNode: java.lang.Object _next$volatile
+kotlinx.coroutines.InvokeOnCancelling: int _invoked$volatile
+androidx.compose.runtime.ParcelableSnapshotMutableLongState: android.os.Parcelable$Creator CREATOR
+androidx.concurrent.futures.AbstractResolvableFuture$Waiter: java.lang.Thread thread
+androidx.activity.result.IntentSenderRequest: android.os.Parcelable$Creator CREATOR
+androidx.compose.material3.RadioButtonDefaults: androidx.compose.material3.RadioButtonDefaults INSTANCE
+kotlinx.coroutines.scheduling.WorkQueue: int consumerIndex$volatile
+kotlinx.coroutines.CancelledContinuation: int _resumed$volatile
+kotlinx.coroutines.sync.MutexImpl: java.lang.Object owner$volatile
+kotlinx.coroutines.channels.BufferedChannel: long sendersAndCloseStatus$volatile
+kotlinx.coroutines.CancellableContinuationImpl: int _decisionAndIndex$volatile
+androidx.compose.foundation.layout.ColumnScopeInstance: androidx.compose.foundation.layout.ColumnScopeInstance INSTANCE
+kotlin.Unit: kotlin.Unit INSTANCE
+kotlinx.coroutines.sync.SemaphoreAndMutexImpl: java.lang.Object tail$volatile
+androidx.compose.runtime.ParcelableSnapshotMutableFloatState: android.os.Parcelable$Creator CREATOR
+androidx.compose.foundation.layout.BoxScopeInstance: androidx.compose.foundation.layout.BoxScopeInstance INSTANCE
+kotlin.annotation.AnnotationRetention: kotlin.annotation.AnnotationRetention SOURCE
+kotlinx.coroutines.scheduling.CoroutineScheduler: int _isTerminated$volatile
+kotlinx.coroutines.internal.LockFreeTaskQueueCore: java.lang.Object _next$volatile
+kotlin.SafePublicationLazyImpl: java.lang.Object _value
+kotlinx.coroutines.channels.BufferedChannel: java.lang.Object sendSegment$volatile
+kotlinx.coroutines.internal.DispatchedContinuation: java.lang.Object _reusableCancellableContinuation$volatile
+kotlin.text.Charsets: java.nio.charset.Charset UTF_8
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_RESUME
+kotlinx.coroutines.internal.LockFreeLinkedListNode: java.lang.Object _prev$volatile
+kotlinx.coroutines.channels.BufferedChannel: long bufferEnd$volatile
+androidx.annotation.RestrictTo$Scope: androidx.annotation.RestrictTo$Scope LIBRARY_GROUP_PREFIX
+kotlinx.coroutines.scheduling.CoroutineScheduler$Worker: int indexInArray
+kotlin.jvm.internal.Ref$LongRef: long element
+kotlinx.coroutines.JobSupport$Finishing: java.lang.Object _rootCause$volatile
+androidx.compose.material3.TopAppBarDefaults: int $stable
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1: androidx.lifecycle.ProcessLifecycleOwner this$0
+androidx.compose.material3.CardDefaults: androidx.compose.material3.CardDefaults INSTANCE
+androidx.activity.result.ActivityResult: android.os.Parcelable$Creator CREATOR
+kotlinx.coroutines.DefaultExecutor: int debugStatus
+kotlinx.coroutines.sync.SemaphoreAndMutexImpl: java.lang.Object head$volatile
+androidx.compose.material3.CheckboxDefaults: int $stable
+androidx.annotation.RestrictTo$Scope: androidx.annotation.RestrictTo$Scope LIBRARY_GROUP
+androidx.compose.ui.text.style.TextAlign: androidx.compose.ui.text.style.TextAlign$Companion Companion
+androidx.compose.material3.MaterialTheme: androidx.compose.material3.MaterialTheme INSTANCE
+androidx.collection.ArrayMap: ArrayMap(int)
+androidx.room3.util.SQLiteConnectionUtil: java.lang.Object getTotalChangedRows(androidx.sqlite.SQLiteConnection,kotlin.coroutines.Continuation)
+androidx.graphics.path.PathIteratorPreApi34Impl: long createInternalPathIterator(android.graphics.Path,int,float)
+androidx.fragment.app.Fragment: boolean isRemoving()
+androidx.compose.runtime.Composer: void updateRememberedValue(java.lang.Object)
+kotlin.collections.CollectionsKt___CollectionsKt: java.util.Set toSet(java.lang.Iterable)
+androidx.compose.ui.window.SecureFlagPolicy: androidx.compose.ui.window.SecureFlagPolicy[] values()
+kotlin.collections.CollectionsKt__CollectionsJVMKt: java.util.List build(java.util.List)
+androidx.compose.ui.platform.AndroidComposeView: void getPrimaryDirectionalMotionAxisOverride-dqNNBbU$ui$annotations()
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.graphics.Insets getSystemGestureInsets()
+androidx.navigation.serialization.RouteBuilder$ParamType: androidx.navigation.serialization.RouteBuilder$ParamType valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setSystemGestureInsets(androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$Impl20: java.util.List getBoundingRects(android.graphics.Rect[][],int)
+androidx.room3.util.DBUtil: java.lang.Object performClear(androidx.room3.RoomDatabase,boolean,java.lang.String[],kotlin.coroutines.Continuation)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityStopped(android.app.Activity)
+kotlin.collections.CollectionsKt___CollectionsKt: java.util.List dropLast(java.util.List,int)
+androidx.compose.runtime.IntState: int getIntValue()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.text.font.Font$ResourceLoader getFontLoader()
+androidx.compose.foundation.BackgroundKt: androidx.compose.ui.Modifier background-bw27NRU$default(androidx.compose.ui.Modifier,long,androidx.compose.ui.graphics.Shape,int,java.lang.Object)
+androidx.compose.ui.platform.AndroidComposeView: android.view.View getView()
+kotlin.Metadata: java.lang.String[] d1()
+androidx.core.view.WindowInsetsCompat$Impl34: androidx.core.graphics.Insets getInsets(int)
+androidx.navigation.NavDestination: int getId()
+androidx.core.view.WindowInsetsCompat$Impl34: void initDisplayShape(android.view.View)
+androidx.compose.foundation.layout.Direction: androidx.compose.foundation.layout.Direction valueOf(java.lang.String)
+androidx.compose.ui.window.PopupLayout: androidx.compose.ui.window.PopupPositionProvider getPositionProvider()
+androidx.fragment.app.Fragment: void onStart()
+androidx.compose.runtime.InvalidationResult: androidx.compose.runtime.InvalidationResult valueOf(java.lang.String)
+androidx.compose.foundation.text.Handle: androidx.compose.foundation.text.Handle[] values()
+androidx.compose.foundation.layout.BoxKt: void Box(androidx.compose.ui.Modifier,androidx.compose.runtime.Composer,int)
+kotlin.coroutines.jvm.internal.SuspendLambda: SuspendLambda(int,kotlin.coroutines.Continuation)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsetsForType(int,boolean)
+androidx.compose.ui.platform.actionmodecallback.MenuItemOption: androidx.compose.ui.platform.actionmodecallback.MenuItemOption[] values()
+androidx.compose.ui.graphics.layer.ViewLayer: android.view.View getOwnerView()
+androidx.core.app.NotificationCompat$BigTextStyle: androidx.core.app.NotificationCompat$BigTextStyle bigText(java.lang.CharSequence)
+kotlinx.coroutines.CancellableContinuationImpl: void initCancellability()
+androidx.core.view.WindowInsetsCompat$Impl28: boolean equals(java.lang.Object)
+androidx.compose.foundation.text.selection.CrossStatus: androidx.compose.foundation.text.selection.CrossStatus[] values()
+androidx.fragment.app.Fragment: int getId()
+androidx.compose.foundation.layout.SizeKt: androidx.compose.ui.Modifier heightIn-VpY3zN4$default(androidx.compose.ui.Modifier,float,float,int,java.lang.Object)
+androidx.room3.RoomOpenDelegate: java.lang.Object onCreate(androidx.sqlite.SQLiteConnection,kotlin.coroutines.Continuation)
+androidx.fragment.app.Fragment: androidx.fragment.app.Fragment getTargetFragment()
+androidx.compose.ui.window.PopupLayout: androidx.compose.ui.unit.IntSize getPopupContentSize-bOM6tXw()
+androidx.lifecycle.Lifecycle$State: androidx.lifecycle.Lifecycle$State[] values()
+androidx.room3.util.DBUtil: java.lang.Object dropFtsSyncTriggers(androidx.sqlite.SQLiteConnection,kotlin.coroutines.Continuation)
+androidx.room3.RoomOpenDelegate$ValidationResult: RoomOpenDelegate$ValidationResult(boolean,java.lang.String)
+androidx.compose.ui.platform.AndroidCompositionLocals_androidKt: androidx.compose.runtime.ProvidableCompositionLocal getLocalContext()
+androidx.compose.material3.Typography: androidx.compose.ui.text.TextStyle getHeadlineMedium()
+androidx.core.view.WindowInsetsCompat$Impl: boolean equals(java.lang.Object)
+androidx.room3.util.DBUtil: java.lang.Object performSuspending(androidx.room3.RoomDatabase,boolean,boolean,kotlin.jvm.functions.Function2,kotlin.coroutines.Continuation)
+androidx.compose.ui.platform.AndroidComposeView: void setCoroutineContext(kotlin.coroutines.CoroutineContext)
+androidx.compose.material3.internal.TextFieldType: androidx.compose.material3.internal.TextFieldType valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void initTypeBoundingRects(androidx.core.view.WindowInsetsCompat)
+kotlin.collections.ArrayDeque: boolean contains(java.lang.Object)
+androidx.core.graphics.drawable.IconCompatParcelizer: IconCompatParcelizer()
+androidx.activity.ComponentActivity: androidx.activity.result.ActivityResultLauncher registerForActivityResult(androidx.activity.result.contract.ActivityResultContract,androidx.activity.result.ActivityResultCallback)
+androidx.compose.ui.graphics.ColorKt: long Color(long)
+androidx.compose.ui.platform.AndroidComposeView: android.view.View findViewByAccessibilityIdTraversal(int)
+androidx.core.view.ViewCompat$Api30Impl: java.lang.CharSequence getStateDescription(android.view.View)
+androidx.compose.ui.Alignment$Companion: androidx.compose.ui.Alignment$Horizontal getCenterHorizontally()
+androidx.compose.foundation.layout.SizeKt: androidx.compose.ui.Modifier size-3ABfNKs(androidx.compose.ui.Modifier,float)
+androidx.compose.foundation.layout.SizeKt: androidx.compose.ui.Modifier height-3ABfNKs(androidx.compose.ui.Modifier,float)
+kotlin.Metadata: java.lang.String xs()
+androidx.compose.runtime.collection.MutableVectorKt: void throwOutOfRangeException(int,int)
+androidx.compose.ui.layout.MeasuringIntrinsics$IntrinsicWidthHeight: androidx.compose.ui.layout.MeasuringIntrinsics$IntrinsicWidthHeight[] values()
+androidx.exifinterface.media.ExifInterface: ExifInterface(java.io.InputStream)
+androidx.compose.material3.MaterialTheme: androidx.compose.material3.Typography getTypography(androidx.compose.runtime.Composer,int)
+androidx.fragment.app.Fragment: boolean getRetainInstance()
+androidx.compose.ui.node.ComposeUiNode$Companion: kotlin.jvm.functions.Function2 getSetResolvedCompositionLocals()
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsets(int,boolean)
+androidx.core.view.WindowInsetsCompat$TypeImpl34: int toPlatformType(int)
+androidx.core.view.ViewCompat$Api21Impl$1: android.view.WindowInsets onApplyWindowInsets(android.view.View,android.view.WindowInsets)
+androidx.compose.ui.platform.AbstractComposeView: void getDisposeViewCompositionStrategy$annotations()
+androidx.compose.foundation.text.KeyCommand: androidx.compose.foundation.text.KeyCommand valueOf(java.lang.String)
+kotlin.collections.CollectionsKt___CollectionsKt: java.lang.Object firstOrNull(java.util.List)
+androidx.core.view.WindowInsetsCompat$Impl29: WindowInsetsCompat$Impl29(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+kotlin.jvm.internal.SourceDebugExtension: java.lang.String[] value()
+kotlin.jvm.functions.Function4: java.lang.Object invoke(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object)
+androidx.compose.foundation.gestures.DragDetectionState$AwaitDown$AwaitTouchSlop: androidx.compose.foundation.gestures.DragDetectionState$AwaitDown$AwaitTouchSlop valueOf(java.lang.String)
+kotlin.Deprecated: java.lang.String message()
+androidx.core.util.Pair: androidx.core.util.Pair create(java.lang.Object,java.lang.Object)
+androidx.compose.ui.platform.actionmodecallback.MenuItemOption: androidx.compose.ui.platform.actionmodecallback.MenuItemOption valueOf(java.lang.String)
+kotlin.collections.CollectionsKt__MutableCollectionsJVMKt: void sort(java.util.List)
+kotlin.sequences.SequenceScope: java.lang.Object yield(java.lang.Object,kotlin.coroutines.Continuation)
+androidx.compose.material3.ColorScheme: long getPrimary-0d7_KjU()
+kotlin.ranges.IntRange: IntRange(int,int)
+androidx.room3.RoomOpenDelegate: java.lang.Object dropAllTables(androidx.sqlite.SQLiteConnection,kotlin.coroutines.Continuation)
+kotlin.Metadata: int xi()
+androidx.room3.Room: androidx.room3.RoomDatabase$Builder databaseBuilder(android.content.Context,java.lang.Class,java.lang.String)
+androidx.core.app.NotificationCompat$Builder: androidx.core.app.NotificationCompat$Builder setWhen(long)
+androidx.compose.material3.Typography: androidx.compose.ui.text.TextStyle getTitleLarge()
+androidx.compose.foundation.internal.InlineClassHelperKt: void throwIllegalArgumentException(java.lang.String)
+kotlinx.coroutines.channels.BufferOverflow: kotlinx.coroutines.channels.BufferOverflow valueOf(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: void getWindowInfo$annotations()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.spatial.RectManager getRectManager()
+androidx.compose.ui.node.LayoutNode$LayoutState: androidx.compose.ui.node.LayoutNode$LayoutState valueOf(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeViewTranslationCallbackS: void clearViewTranslationCallback(android.view.View)
+androidx.compose.ui.autofill.AutofillType: androidx.compose.ui.autofill.AutofillType valueOf(java.lang.String)
+androidx.core.app.NotificationCompat$Builder: androidx.core.app.NotificationCompat$Builder setContentTitle(java.lang.CharSequence)
+androidx.core.view.WindowInsetsCompat$Impl: int hashCode()
+androidx.core.view.WindowInsetsCompat$Impl20: WindowInsetsCompat$Impl20(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl20)
+kotlin.collections.CollectionsKt___CollectionsKt: java.lang.Object last(java.util.List)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.AndroidViewsHandler getAndroidViewsHandler$ui()
+androidx.core.view.WindowInsetsCompat$Impl: java.util.List getBoundingRects(int)
+androidx.compose.ui.text.font.FontWeight$Companion: androidx.compose.ui.text.font.FontWeight getBlack()
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event[] values()
+kotlin.collections.CollectionsKt__CollectionsKt: java.util.List emptyList()
+kotlin.collections.ArrayDeque: boolean isEmpty()
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.graphics.Insets getMandatorySystemGestureInsets()
+kotlin.coroutines.intrinsics.CoroutineSingletons: kotlin.coroutines.intrinsics.CoroutineSingletons[] values()
+androidx.core.app.NotificationCompat$Builder: androidx.core.app.NotificationCompat$Builder setStyle(androidx.core.app.NotificationCompat$Style)
+kotlin.ranges.RangesKt___RangesKt: kotlin.ranges.IntRange until(int,int)
+androidx.compose.ui.text.input.PasswordVisualTransformation: PasswordVisualTransformation(char,int,kotlin.jvm.internal.DefaultConstructorMarker)
+androidx.compose.foundation.text.selection.SelectionHandleAnchor: androidx.compose.foundation.text.selection.SelectionHandleAnchor[] values()
+androidx.compose.runtime.Composer: androidx.compose.runtime.Applier getApplier()
+androidx.compose.ui.text.input.KeyboardType$Companion: int getPassword-PjHm6EE()
+androidx.fragment.app.Fragment: android.content.res.Resources getResources()
+androidx.compose.ui.graphics.AndroidImageBitmap_androidKt: androidx.compose.ui.graphics.ImageBitmap asImageBitmap(android.graphics.Bitmap)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsetsIgnoringVisibility(int)
+androidx.compose.runtime.saveable.RememberSaveableKt: java.lang.Object rememberSaveable(java.lang.Object[],kotlin.jvm.functions.Function0,androidx.compose.runtime.Composer,int)
+androidx.compose.ui.platform.AndroidComposeView: androidx.collection.MutableIntObjectMap getLayoutNodes()
+kotlin.coroutines.jvm.internal.DebugMetadata: java.lang.String[] s()
+androidx.room3.util.SQLiteStatementUtil: int getColumnIndexOrThrow(androidx.sqlite.SQLiteStatement,java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl20: android.graphics.Rect[] getBoundingRectsFromInsets(androidx.core.graphics.Insets)
+androidx.core.app.RemoteActionCompatParcelizer: androidx.core.app.RemoteActionCompat read(androidx.versionedparcelable.VersionedParcel)
+androidx.room3.RoomDatabase: java.lang.Object clearAllTables(kotlin.coroutines.Continuation)
+androidx.room3.ObservedTableStates$ObserveOp: androidx.room3.ObservedTableStates$ObserveOp[] values()
+androidx.room3.RoomDatabase: java.lang.Object internalInitInvalidationTracker(androidx.sqlite.SQLiteConnection,kotlin.coroutines.Continuation)
+kotlinx.coroutines.selects.TrySelectDetailedResult: kotlinx.coroutines.selects.TrySelectDetailedResult valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl: boolean isVisible(int)
+androidx.core.view.WindowInsetsCompat$Impl20: void copyRootViewBounds(android.view.View)
+kotlinx.coroutines.CancellableContinuationImpl: CancellableContinuationImpl(kotlin.coroutines.Continuation,int)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: WindowInsetsCompat$BuilderImpl(androidx.core.view.WindowInsetsCompat)
+androidx.window.layout.adapter.extensions.MulticastConsumer: void accept(androidx.window.extensions.layout.WindowLayoutInfo)
+androidx.compose.material3.ChipKt: void FilterChip(boolean,kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function2,androidx.compose.ui.Modifier,boolean,kotlin.jvm.functions.Function2,kotlin.jvm.functions.Function2,androidx.compose.ui.graphics.Shape,androidx.compose.material3.SelectableChipColors,androidx.compose.material3.SelectableChipElevation,androidx.compose.foundation.BorderStroke,androidx.compose.foundation.interaction.MutableInteractionSource,androidx.compose.runtime.Composer,int,int,int)
+androidx.core.os.LocaleListCompat: java.util.Locale get(int)
+kotlin.text.StringsKt__StringsKt: java.util.List split$default(java.lang.CharSequence,char[],boolean,int,int,java.lang.Object)
+androidx.collection.ArrayMap: java.util.Set keySet()
+androidx.compose.ui.platform.AbstractComposeView: void setParentContext(androidx.compose.runtime.CompositionContext)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat consumeSystemWindowInsets()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void applyInsetTypes()
+androidx.fragment.app.Fragment: void onStop()
+androidx.compose.ui.node.ComposeUiNode$Companion: kotlin.jvm.functions.Function2 getSetCompositeKeyHash()
+kotlin.time.DurationUnit: kotlin.time.DurationUnit valueOf(java.lang.String)
+androidx.compose.ui.window.PopupLayout: android.view.WindowManager$LayoutParams getParams$ui()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.text.input.TextInputService getTextInputService()
+androidx.fragment.app.Fragment: boolean isHidden()
+kotlin.jvm.internal.Intrinsics: boolean areEqual(java.lang.Double,java.lang.Double)
+androidx.fragment.app.FragmentManager: androidx.fragment.app.Fragment findFragmentByTag(java.lang.String)
+androidx.compose.ui.window.PopupLayout: kotlin.jvm.functions.Function2 getContent()
+androidx.lifecycle.LegacySavedStateHandleController$OnRecreation: LegacySavedStateHandleController$OnRecreation()
+androidx.compose.runtime.Composer: boolean changed(long)
+androidx.core.view.WindowInsetsCompat$Impl30: WindowInsetsCompat$Impl30(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl30)
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: androidx.window.extensions.area.ExtensionWindowAreaPresentation getRearDisplayPresentation()
+androidx.compose.runtime.Composer: void startReusableNode()
+kotlin.jvm.functions.Function0: java.lang.Object invoke()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityStarted(android.app.Activity)
+androidx.core.view.ViewCompat$Api21Impl: void setOnApplyWindowInsetsListener(android.view.View,androidx.core.view.OnApplyWindowInsetsListener)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: androidx.core.view.WindowInsetsCompat build()
+androidx.window.area.reflectionguard.ExtensionWindowAreaStatusRequirements: int getWindowAreaStatus()
+androidx.sqlite.SQLiteStatement: void bindText(int,java.lang.String)
+androidx.annotation.RequiresApi: int value()
+androidx.compose.material3.tokens.MotionSchemeKeyTokens: androidx.compose.material3.tokens.MotionSchemeKeyTokens[] values()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPrePaused(android.app.Activity)
+androidx.compose.runtime.Composer: boolean changedInstance(java.lang.Object)
+androidx.compose.material3.ButtonKt: void Button(kotlin.jvm.functions.Function0,androidx.compose.ui.Modifier,boolean,androidx.compose.ui.graphics.Shape,androidx.compose.material3.ButtonColors,androidx.compose.material3.ButtonElevation,androidx.compose.foundation.BorderStroke,androidx.compose.foundation.layout.PaddingValues,androidx.compose.foundation.interaction.MutableInteractionSource,kotlin.jvm.functions.Function3,androidx.compose.runtime.Composer,int,int)
+androidx.core.view.WindowInsetsCompat$Impl29: void setStableInsets(androidx.core.graphics.Insets)
+androidx.compose.ui.text.font.FontFamily$Companion: androidx.compose.ui.text.font.SystemFontFamily getDefault()
+androidx.compose.ui.text.input.KeyboardType$Companion: int getDecimal-PjHm6EE()
+androidx.annotation.RestrictTo$Scope: androidx.annotation.RestrictTo$Scope[] values()
+androidx.room3.EntityDeleteOrUpdateAdapter: java.lang.Object handle(androidx.sqlite.SQLiteConnection,java.lang.Object,kotlin.coroutines.Continuation)
+androidx.compose.ui.layout.MeasuringIntrinsics$IntrinsicMinMax: androidx.compose.ui.layout.MeasuringIntrinsics$IntrinsicMinMax valueOf(java.lang.String)
+androidx.fragment.app.Fragment: android.os.Bundle getArguments()
+androidx.compose.runtime.RecomposeScopeImplKt: int updateChangedFlags(int)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPreStopped(android.app.Activity)
+androidx.compose.animation.core.AnimationEndReason: androidx.compose.animation.core.AnimationEndReason valueOf(java.lang.String)
+kotlin.text.StringsKt__StringsKt: boolean contains(java.lang.CharSequence,java.lang.CharSequence,boolean)
+androidx.compose.runtime.Composer: androidx.compose.runtime.CompositionLocalMap getCurrentCompositionLocalMap()
+androidx.core.app.NotificationCompat$Builder: androidx.core.app.NotificationCompat$Builder addAction(int,java.lang.CharSequence,android.app.PendingIntent)
+kotlin.ranges.IntProgression: int getLast()
+androidx.compose.ui.input.pointer.PointerEventPass: androidx.compose.ui.input.pointer.PointerEventPass valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setMandatorySystemGestureInsets(androidx.core.graphics.Insets)
+androidx.compose.material3.RadioButtonDefaults: androidx.compose.material3.RadioButtonColors colors-ro_MJ88(long,long,long,long,androidx.compose.runtime.Composer,int,int)
+androidx.navigation.NavController: boolean popBackStack()
+androidx.compose.foundation.text.selection.SelectedTextType: androidx.compose.foundation.text.selection.SelectedTextType[] values()
+androidx.core.view.WindowInsetsCompat$Impl20: void setRootWindowInsets(androidx.core.view.WindowInsetsCompat)
+androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicWidthHeight: androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicWidthHeight valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getRootStableInsets()
+kotlin.text.StringsKt__StringsJVMKt: java.lang.String replace$default(java.lang.String,java.lang.String,java.lang.String,boolean,int,java.lang.Object)
+kotlin.TuplesKt: kotlin.Pair to(java.lang.Object,java.lang.Object)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.AndroidComposeView getOutOfFrameExecutor()
+androidx.compose.ui.util.ListUtilsKt: java.lang.Void throwNoSuchElementException(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getSystemWindowInsets()
+androidx.room3.ColumnInfo: java.lang.String defaultValue()
+androidx.activity.EdgeToEdge: void enable$default(androidx.activity.ComponentActivity,androidx.activity.SystemBarStyle,androidx.activity.SystemBarStyle,int,java.lang.Object)
+kotlinx.coroutines.flow.MutableStateFlow: void setValue(java.lang.Object)
+kotlin.ranges.IntRange: boolean contains(int)
+androidx.activity.ComponentActivity: ComponentActivity()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.node.RootForTest$UncaughtExceptionHandler getUncaughtExceptionHandler$ui()
+androidx.compose.ui.unit.ConstraintsKt: void throwInvalidConstraintException(int,int)
+androidx.compose.ui.platform.TextToolbarStatus: androidx.compose.ui.platform.TextToolbarStatus valueOf(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeViewAssistHelperMethodsO: void setClassName(android.view.ViewStructure,android.view.View)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.node.LayoutNodeDrawScope getSharedDrawScope()
+androidx.core.view.WindowInsetsCompat$Impl: void setTypeMaxBoundingRectsMap(android.graphics.Rect[][])
+kotlin.collections.CollectionsKt__CollectionsKt: java.util.List listOfNotNull(java.lang.Object[])
+kotlin.collections.AbstractList: java.lang.Object get(int)
+kotlin.collections.MapsKt__MapsKt: java.util.Map emptyMap()
+androidx.compose.ui.unit.InlineClassHelperKt: void throwIllegalArgumentException(java.lang.String)
+androidx.compose.foundation.text.TextContextMenuItems: androidx.compose.foundation.text.TextContextMenuItems valueOf(java.lang.String)
+androidx.compose.ui.text.font.FontWeight$Companion: androidx.compose.ui.text.font.FontWeight getNormal()
+androidx.core.graphics.drawable.IconCompatParcelizer: void write(androidx.core.graphics.drawable.IconCompat,androidx.versionedparcelable.VersionedParcel)
+androidx.fragment.app.DialogFragment: void setShowsDialog(boolean)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.AndroidAccessibilityManager getAccessibilityManager()
+kotlin.jvm.internal.TypeIntrinsics: java.util.List asMutableList(java.lang.Object)
+androidx.compose.ui.text.input.ImeAction$Companion: int getNext-eUduSuo()
+androidx.compose.foundation.layout.internal.InlineClassHelperKt: void throwIllegalStateException(java.lang.String)
+androidx.room3.util.TableInfo$Index: TableInfo$Index(java.lang.String,boolean,java.util.List,java.util.List)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPreDestroyed(android.app.Activity)
+androidx.compose.material3.DatePickerState: java.lang.Long getSelectedDateMillis()
+androidx.window.reflection.JFunction2: java.lang.Object apply(java.lang.Object)
+androidx.compose.foundation.text.TextContextMenuItems: androidx.compose.foundation.text.TextContextMenuItems[] values()
+kotlin.text.StringsKt__StringsJVMKt: boolean endsWith$default(java.lang.String,java.lang.String,boolean,int,java.lang.Object)
+androidx.compose.ui.state.ToggleableState: androidx.compose.ui.state.ToggleableState valueOf(java.lang.String)
+androidx.compose.ui.text.font.FontWeightAdjustmentHelperApi31: int fontWeightAdjustment(android.content.Context)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.input.pointer.PointerIconService getPointerIconService()
+androidx.compose.material3.ColorScheme: long getError-0d7_KjU()
+androidx.core.view.WindowInsetsCompat$Impl20: void initDisplayShape(android.view.View)
+androidx.compose.foundation.layout.PaddingKt: androidx.compose.ui.Modifier padding-qDBjuR0$default(androidx.compose.ui.Modifier,float,float,float,float,int,java.lang.Object)
+kotlin.coroutines.jvm.internal.DebugMetadata: java.lang.String m()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.text.input.TextInputServiceAndroid getLegacyTextInputServiceAndroid()
+androidx.room3.EntityInsertAdapter: EntityInsertAdapter()
+androidx.compose.ui.text.font.FontWeight$Companion: androidx.compose.ui.text.font.FontWeight getExtraBold()
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event valueOf(java.lang.String)
+androidx.compose.foundation.text.HandleState: androidx.compose.foundation.text.HandleState valueOf(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: int getImportantForAutofill()
+kotlin.collections.ArraysKt___ArraysJvmKt: byte[] copyOfRange(byte[],int,int)
+androidx.compose.runtime.Recomposer$State: androidx.compose.runtime.Recomposer$State valueOf(java.lang.String)
+kotlin.coroutines.jvm.internal.SpillingKt: java.lang.Object nullOutSpilledVariable(java.lang.Object)
+androidx.compose.foundation.gestures.DragDetectionState$AwaitDown$AwaitTouchSlop: androidx.compose.foundation.gestures.DragDetectionState$AwaitDown$AwaitTouchSlop[] values()
+androidx.compose.ui.tooling.preview.Preview$Container: androidx.compose.ui.tooling.preview.Preview[] value()
+androidx.graphics.path.PathIteratorPreApi34Impl: int internalPathIteratorSize(long)
+androidx.room3.RoomDatabase$JournalMode: androidx.room3.RoomDatabase$JournalMode valueOf(java.lang.String)
+androidx.room3.EntityInsertAdapter: java.lang.String createQuery()
+androidx.profileinstaller.FileSectionType: androidx.profileinstaller.FileSectionType[] values()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getInsetsIgnoringVisibility(int)
+androidx.compose.material3.ColorScheme: long getOnBackground-0d7_KjU()
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.view.DisplayShapeCompat createDisplayShape(android.view.View)
+androidx.compose.foundation.layout.Arrangement: androidx.compose.foundation.layout.Arrangement$HorizontalOrVertical getSpaceEvenly()
+kotlin.jvm.internal.Lambda: Lambda(int)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.layout.Placeable$PlacementScope getPlacementScope()
+androidx.core.view.WindowInsetsCompat$Impl21: androidx.core.graphics.Insets getStableInsets()
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setMandatorySystemGestureInsets(androidx.core.graphics.Insets)
+androidx.compose.material3.ColorScheme: long getOnPrimary-0d7_KjU()
+kotlin.ResultKt: void throwOnFailure(java.lang.Object)
+androidx.compose.runtime.ComposerKt: void composeImmediateRuntimeError(java.lang.String)
+androidx.compose.material3.OutlinedTextFieldKt: void OutlinedTextField(java.lang.String,kotlin.jvm.functions.Function1,androidx.compose.ui.Modifier,boolean,boolean,androidx.compose.ui.text.TextStyle,kotlin.jvm.functions.Function2,kotlin.jvm.functions.Function2,kotlin.jvm.functions.Function2,kotlin.jvm.functions.Function2,kotlin.jvm.functions.Function2,kotlin.jvm.functions.Function2,kotlin.jvm.functions.Function2,boolean,androidx.compose.ui.text.input.VisualTransformation,androidx.compose.foundation.text.KeyboardOptions,androidx.compose.foundation.text.KeyboardActions,boolean,int,int,androidx.compose.foundation.interaction.MutableInteractionSource,androidx.compose.ui.graphics.Shape,androidx.compose.material3.TextFieldColors,androidx.compose.runtime.Composer,int,int,int,int)
+kotlinx.coroutines.android.AndroidExceptionPreHandler: AndroidExceptionPreHandler()
+androidx.collection.ArraySet: boolean addAll(java.util.Collection)
+androidx.core.os.LocaleListCompat: int size()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.hapticfeedback.HapticFeedback getHapticFeedBack()
+androidx.fragment.app.Fragment: void setRetainInstance(boolean)
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void removeRearDisplayPresentationStatusListener(androidx.window.extensions.core.util.function.Consumer)
+androidx.compose.material3.ButtonDefaults: androidx.compose.material3.ButtonColors buttonColors-ro_MJ88(long,long,long,long,androidx.compose.runtime.Composer,int,int)
+androidx.activity.EdgeToEdgeApi26: void setUp(androidx.activity.SystemBarStyle,androidx.activity.SystemBarStyle,android.view.Window,android.view.View,boolean,boolean)
+kotlin.Deprecated: kotlin.DeprecationLevel level()
+androidx.compose.ui.state.ToggleableState: androidx.compose.ui.state.ToggleableState[] values()
+androidx.compose.runtime.Composer: java.lang.Object consume(androidx.compose.runtime.CompositionLocal)
+androidx.compose.foundation.BorderKt: androidx.compose.ui.Modifier border-xT4_qwU(androidx.compose.ui.Modifier,float,long,androidx.compose.ui.graphics.Shape)
+kotlin.text.StringsKt__StringsJVMKt: boolean equals(java.lang.String,java.lang.String,boolean)
+androidx.core.view.WindowInsetsCompat$Impl31: WindowInsetsCompat$Impl31(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl31)
+androidx.sqlite.driver.SupportSQLiteStatement$Companion$TransactionOperation: androidx.sqlite.driver.SupportSQLiteStatement$Companion$TransactionOperation valueOf(java.lang.String)
+androidx.compose.material3.Typography: androidx.compose.ui.text.TextStyle getBodySmall()
+androidx.compose.runtime.Recomposer$State: androidx.compose.runtime.Recomposer$State[] values()
+androidx.core.view.WindowInsetsCompat$Impl20: WindowInsetsCompat$Impl20(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.compose.ui.window.Api30Impl: void setFitInsetsSides(android.view.WindowManager$LayoutParams,int)
+androidx.lifecycle.AndroidViewModel: AndroidViewModel(android.app.Application)
+androidx.collection.ArraySet: ArraySet(int)
+androidx.compose.runtime.PreconditionsKt: void throwIllegalArgumentException(java.lang.String)
+androidx.fragment.app.Fragment: void setHasOptionsMenu(boolean)
+androidx.core.view.WindowInsetsCompat$Impl: java.util.List getBoundingRectsIgnoringVisibility(int)
+androidx.compose.runtime.Composer: void endDefaults()
+kotlin.collections.CollectionsKt___CollectionsKt: java.util.List plus(java.util.Collection,java.lang.Iterable)
+androidx.annotation.ChecksSdkIntAtLeast: int api()
+androidx.activity.result.ActivityResult: android.content.Intent getData()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.geometry.Rect getEmbeddedViewFocusRect()
+androidx.compose.ui.platform.AndroidComposeView: boolean getDerivedIsAttached()
+kotlinx.coroutines.CancellableContinuation: void invokeOnCancellation(kotlin.jvm.functions.Function1)
+androidx.compose.ui.text.input.KeyboardType$Companion: int getText-PjHm6EE()
+androidx.core.app.NotificationCompat$Builder: androidx.core.app.NotificationCompat$Builder setAutoCancel(boolean)
+androidx.lifecycle.ProcessLifecycleInitializer: ProcessLifecycleInitializer()
+kotlin.collections.CollectionsKt__CollectionsKt: java.util.List listOf(java.lang.Object[])
+androidx.compose.foundation.layout.BoxKt: androidx.compose.ui.layout.MeasurePolicy maybeCachedBoxMeasurePolicy(androidx.compose.ui.Alignment,boolean)
+androidx.core.view.ViewCompat$Api23Impl: androidx.core.view.WindowInsetsCompat getRootWindowInsets(android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getInsets(int)
+androidx.compose.runtime.ComposerKt: void sourceInformation(androidx.compose.runtime.Composer,java.lang.String)
+androidx.compose.foundation.text.selection.DownResolution: androidx.compose.foundation.text.selection.DownResolution[] values()
+androidx.compose.runtime.Updater: androidx.compose.runtime.Composer constructor-impl(androidx.compose.runtime.Composer)
+kotlin.coroutines.Continuation: kotlin.coroutines.CoroutineContext getContext()
+androidx.sqlite.SQLiteStatement: void bindLong(int,long)
+androidx.navigation.NavOptionsBuilder: void popUpTo(java.lang.String,kotlin.jvm.functions.Function1)
+androidx.compose.ui.window.PopupLayout: androidx.compose.ui.unit.LayoutDirection getParentLayoutDirection()
+androidx.core.view.WindowInsetsCompat$Impl34: boolean isVisible(int)
+kotlin.text.StringsKt__StringsKt: boolean contains$default(java.lang.CharSequence,char,boolean,int,java.lang.Object)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: WindowInsetsCompat$BuilderImpl29(androidx.core.view.WindowInsetsCompat)
+androidx.compose.ui.platform.AndroidComposeView: void setComposeViewContext(androidx.compose.ui.platform.ComposeViewContext)
+androidx.core.view.ViewCompat$Api21Impl: void callCompatInsetAnimationCallback(android.view.WindowInsets,android.view.View)
+androidx.compose.runtime.retain.impl.PreconditionsKt: void throwIllegalStateException(java.lang.String)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setSystemWindowInsets(androidx.core.graphics.Insets)
+androidx.core.app.RemoteActionCompatParcelizer: RemoteActionCompatParcelizer()
+androidx.core.view.WindowInsetsCompat$Impl20: void setDisplayShape(androidx.core.view.DisplayShapeCompat)
+androidx.compose.ui.platform.AndroidComposeView: void setContentCaptureManager$ui(androidx.compose.ui.contentcapture.AndroidContentCaptureManager)
+androidx.core.app.RemoteActionCompatParcelizer: void write(androidx.core.app.RemoteActionCompat,androidx.versionedparcelable.VersionedParcel)
+kotlin.collections.CollectionsKt__MutableCollectionsKt: java.lang.Object removeLastOrNull(java.util.List)
+androidx.room3.RoomOpenDelegate: java.lang.Object onPreMigrate(androidx.sqlite.SQLiteConnection,kotlin.coroutines.Continuation)
+androidx.room3.EntityDeleteOrUpdateAdapter: void bind(androidx.sqlite.SQLiteStatement,java.lang.Object)
+kotlinx.coroutines.CancellableContinuationImpl: java.lang.Object getResult()
+androidx.core.view.WindowInsetsCompat$Impl30: androidx.core.graphics.Insets getInsetsIgnoringVisibility(int)
+kotlin.collections.ArrayDeque: ArrayDeque()
+kotlin.collections.AbstractList: AbstractList()
+androidx.room3.Database: boolean exportSchema()
+androidx.core.view.WindowInsetsCompat$Impl28: WindowInsetsCompat$Impl28(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl28)
+androidx.graphics.path.ConicConverter: int internalConicToQuadratics(float[],int,float[],float,float)
+androidx.compose.ui.unit.Dp: float constructor-impl(float)
+kotlin.sequences.SequencesKt___SequencesKt: kotlin.sequences.Sequence drop(kotlin.sequences.Sequence,int)
+androidx.compose.material3.ColorScheme: long getOutline-0d7_KjU()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.WindowInfo getWindowInfo()
+androidx.core.view.ViewCompat$Api28Impl: boolean isScreenReaderFocusable(android.view.View)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.TextToolbar getTextToolbar()
+androidx.lifecycle.ViewModelKt: kotlinx.coroutines.CoroutineScope getViewModelScope(androidx.lifecycle.ViewModel)
+kotlin.jvm.internal.Intrinsics: void checkNotNull(java.lang.Object,java.lang.String)
+androidx.room3.Transactor$SQLiteTransactionType: androidx.room3.Transactor$SQLiteTransactionType valueOf(java.lang.String)
+kotlin.text.StringsKt__StringsJVMKt: java.lang.String concatToString(char[],int,int)
+androidx.compose.ui.text.style.ResolvedTextDirection: androidx.compose.ui.text.style.ResolvedTextDirection valueOf(java.lang.String)
+kotlin.coroutines.jvm.internal.Boxing: java.lang.Integer boxInt(int)
+kotlinx.coroutines.flow.SharingCommand: kotlinx.coroutines.flow.SharingCommand[] values()
+androidx.compose.material3.TopAppBarDefaults: androidx.compose.material3.TopAppBarColors topAppBarColors-5tl4gsc(long,long,long,long,long,long,androidx.compose.runtime.Composer,int,int)
+androidx.compose.material3.CardDefaults: androidx.compose.material3.CardElevation cardElevation-aqJV_2Y(float,float,float,float,float,float,androidx.compose.runtime.Composer,int,int)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.ClipboardManager getClipboardManager()
+androidx.compose.ui.node.LayoutNode$LayoutState: androidx.compose.ui.node.LayoutNode$LayoutState[] values()
+kotlin.collections.ArraysKt___ArraysJvmKt: byte[] copyInto$default(byte[],byte[],int,int,int,int,java.lang.Object)
+androidx.core.view.WindowInsetsCompat$BuilderImpl31: WindowInsetsCompat$BuilderImpl31(androidx.core.view.WindowInsetsCompat)
+androidx.core.view.WindowInsetsCompat$Impl20: java.util.List getBoundingRects(int)
+androidx.core.view.WindowInsetsCompat$BuilderImpl35: void initTypeBoundingRects(androidx.core.view.WindowInsetsCompat)
+androidx.core.view.insets.ProtectionLayout: androidx.core.view.insets.SystemBarStateMonitor getOrInstallSystemBarStateMonitor()
+androidx.room3.util.PlatformType: androidx.room3.util.PlatformType valueOf(java.lang.String)
+androidx.core.app.NotificationCompat$Builder: androidx.core.app.NotificationCompat$Builder setLocalOnly(boolean)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.node.OutOfFrameExecutor getOutOfFrameExecutor()
+androidx.compose.ui.node.Invalidation: androidx.compose.ui.node.Invalidation valueOf(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.node.LayoutNode getRoot()
+kotlin.Metadata: int[] bv()
+kotlin.jvm.internal.ArrayIteratorKt: java.util.Iterator iterator(java.lang.Object[])
+androidx.room3.MultiInstanceInvalidationService: MultiInstanceInvalidationService()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.autofill.AutofillTree getAutofillTree()
+androidx.compose.ui.layout.IntrinsicMinMax: androidx.compose.ui.layout.IntrinsicMinMax[] values()
+androidx.core.view.WindowInsetsCompat$BuilderImpl30: void setInsets(int,androidx.core.graphics.Insets)
+androidx.compose.ui.layout.IntrinsicWidthHeight: androidx.compose.ui.layout.IntrinsicWidthHeight[] values()
+androidx.compose.runtime.Composer: boolean changed(int)
+androidx.activity.ComponentActivity: void setContentView(android.view.View)
+androidx.compose.material3.DividerKt: void HorizontalDivider-9IZ8Weo(androidx.compose.ui.Modifier,float,long,androidx.compose.runtime.Composer,int,int)
+androidx.compose.foundation.BackgroundKt: androidx.compose.ui.Modifier background-bw27NRU(androidx.compose.ui.Modifier,long,androidx.compose.ui.graphics.Shape)
+androidx.compose.material.ripple.RippleHostView: void setRippleState(boolean)
+androidx.compose.ui.platform.TextToolbarStatus: androidx.compose.ui.platform.TextToolbarStatus[] values()
+androidx.compose.ui.platform.AbstractComposeView: void setShowLayoutBounds(boolean)
+kotlin.Metadata: int[] mv()
+androidx.core.view.WindowInsetsCompat$Impl: WindowInsetsCompat$Impl(androidx.core.view.WindowInsetsCompat)
+androidx.activity.compose.ComponentActivityKt: void setContent$default(androidx.activity.ComponentActivity,androidx.compose.runtime.CompositionContext,kotlin.jvm.functions.Function2,int,java.lang.Object)
+androidx.compose.runtime.Composer: void endNode()
+androidx.compose.ui.text.input.ImeAction$Companion: int getDone-eUduSuo()
+androidx.compose.ui.platform.AbstractComposeView: void getComposeViewContext$ui$annotations()
+androidx.compose.material3.internal.TextFieldType: androidx.compose.material3.internal.TextFieldType[] values()
+androidx.compose.runtime.State: java.lang.Object getValue()
+androidx.fragment.app.Fragment: void unregisterForContextMenu(android.view.View)
+androidx.navigation.NavController: boolean popBackStack$default(androidx.navigation.NavController,java.lang.String,boolean,boolean,int,java.lang.Object)
+androidx.core.view.WindowInsetsCompat$Impl28: androidx.core.view.WindowInsetsCompat consumeDisplayCutout()
+androidx.transition.FragmentTransitionSupport: FragmentTransitionSupport()
+kotlin.jvm.internal.Intrinsics: void checkNotNullExpressionValue(java.lang.Object,java.lang.String)
+androidx.navigation.NavBackStackEntry: android.os.Bundle getArguments()
+androidx.compose.animation.EnterExitState: androidx.compose.animation.EnterExitState valueOf(java.lang.String)
+androidx.compose.ui.text.style.TextAlign$Companion: int getCenter-e0LSkKk()
+kotlin.text.Regex: boolean matches(java.lang.CharSequence)
+androidx.core.app.NotificationCompat$Builder: androidx.core.app.NotificationCompat$Builder setTicker(java.lang.CharSequence)
+kotlin.jvm.internal.Ref$ObjectRef: Ref$ObjectRef()
+kotlin.jvm.functions.Function1: java.lang.Object invoke(java.lang.Object)
+androidx.compose.foundation.layout.Arrangement: androidx.compose.foundation.layout.Arrangement$HorizontalOrVertical getCenter()
+androidx.compose.material3.ColorSchemeKt: androidx.compose.material3.ColorScheme darkColorScheme-_VG5OTI$default(long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,int,int,java.lang.Object)
+androidx.core.view.WindowInsetsCompat$Impl28: int hashCode()
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: void onActivityPaused(android.app.Activity)
+androidx.compose.ui.graphics.layer.ViewLayer: void setInvalidated(boolean)
+kotlin.Triple: java.lang.Object component1()
+androidx.compose.ui.graphics.Path$Direction: androidx.compose.ui.graphics.Path$Direction valueOf(java.lang.String)
+androidx.fragment.app.Fragment: Fragment()
+androidx.compose.ui.platform.AndroidComposeView: boolean getHasPendingMeasureOrLayout()
+androidx.lifecycle.viewmodel.ViewModelStoreProvider$StateHolder: ViewModelStoreProvider$StateHolder()
+androidx.compose.ui.contentcapture.ContentCaptureEventType: androidx.compose.ui.contentcapture.ContentCaptureEventType valueOf(java.lang.String)
+kotlin.ranges.IntProgression: int getStep()
+androidx.room3.RoomDatabase$Builder: androidx.room3.RoomDatabase$Builder addMigrations(androidx.room3.migration.Migration[])
+androidx.room3.RoomDatabase: java.util.Set getRequiredAutoMigrationSpecClasses()
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void addRearDisplayPresentationStatusListener(androidx.window.extensions.core.util.function.Consumer)
+kotlinx.coroutines.CoroutineStart: kotlinx.coroutines.CoroutineStart[] values()
+androidx.window.core.VerificationMode: androidx.window.core.VerificationMode[] values()
+androidx.compose.ui.platform.AndroidComposeView: void getTextInputService$annotations()
+androidx.core.view.insets.ProtectionLayout: void setProtections(java.util.List)
+androidx.room3.EntityInsertAdapter: java.lang.Object insert(androidx.sqlite.SQLiteConnection,java.lang.Object,kotlin.coroutines.Continuation)
+androidx.compose.runtime.InvalidationResult: androidx.compose.runtime.InvalidationResult[] values()
+androidx.activity.EdgeToEdgeApi28: void adjustLayoutInDisplayCutoutMode(android.view.Window)
+androidx.room3.PrimaryKey$Algorithm: androidx.room3.PrimaryKey$Algorithm valueOf(java.lang.String)
+androidx.lifecycle.viewmodel.compose.ViewModelKt: androidx.lifecycle.ViewModel viewModel(kotlin.reflect.KClass,androidx.lifecycle.ViewModelStoreOwner,java.lang.String,androidx.lifecycle.ViewModelProvider$Factory,androidx.lifecycle.viewmodel.CreationExtras,androidx.compose.runtime.Composer,int,int)
+androidx.compose.runtime.composer.gapbuffer.SlotTableKt: void throwConcurrentModificationException()
+androidx.core.view.WindowInsetsCompat$Impl20: boolean equals(java.lang.Object)
+androidx.compose.ui.platform.AbstractComposeView: void setViewCompositionStrategy(androidx.compose.ui.platform.ViewCompositionStrategy)
+androidx.core.app.CoreComponentFactory: CoreComponentFactory()
+androidx.compose.ui.platform.AbstractComposeView: void setTransitionGroup(boolean)
+kotlin.collections.AbstractList: int indexOf(java.lang.Object)
+androidx.compose.material3.AndroidMenu_androidKt: void DropdownMenu-IlH_yew(boolean,kotlin.jvm.functions.Function0,androidx.compose.ui.Modifier,long,androidx.compose.foundation.ScrollState,androidx.compose.ui.window.PopupProperties,androidx.compose.ui.graphics.Shape,long,float,float,androidx.compose.foundation.BorderStroke,kotlin.jvm.functions.Function3,androidx.compose.runtime.Composer,int,int,int)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.autofill.Autofill getAutofill()
+kotlin.collections.AbstractList: int getSize()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.focus.FocusOwner getFocusOwner()
+androidx.compose.runtime.Composer: boolean getDefaultsInvalid()
+androidx.compose.foundation.text.KeyCommand: androidx.compose.foundation.text.KeyCommand[] values()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getStableInsets()
+kotlin.coroutines.jvm.internal.DebugMetadata: int[] l()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.ComposeViewContext getComposeViewContext()
+kotlin.collections.ArrayDeque: void addFirst(java.lang.Object)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.Clipboard getClipboard()
+androidx.activity.ComponentActivity: void onCreate(android.os.Bundle)
+androidx.room3.PrimaryKey$Algorithm: androidx.room3.PrimaryKey$Algorithm[] values()
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: void onActivityStopped(android.app.Activity)
+androidx.compose.ui.graphics.layer.view.DrawChildContainer: int getChildCount()
+kotlin.jvm.internal.Reflection: kotlin.reflect.KClass getOrCreateKotlinClass(java.lang.Class)
+kotlin.Metadata: java.lang.String[] d2()
+androidx.compose.ui.text.input.TextInputServiceAndroid$TextInputCommand: androidx.compose.ui.text.input.TextInputServiceAndroid$TextInputCommand valueOf(java.lang.String)
+androidx.compose.runtime.SnapshotIntStateKt: androidx.compose.runtime.MutableIntState mutableIntStateOf(int)
+androidx.core.view.WindowInsetsCompat$Impl20: void setTypeBoundingRectsMap(android.graphics.Rect[][])
+androidx.fragment.app.Fragment: android.content.Context requireContext()
+androidx.core.view.ViewCompat$Api28Impl: boolean isAccessibilityHeading(android.view.View)
+androidx.compose.foundation.internal.InlineClassHelperKt: void throwIndexOutOfBoundsException(java.lang.String)
+kotlin.collections.CollectionsKt___CollectionsKt: java.util.List toMutableList(java.util.Collection)
+androidx.collection.ArraySet: boolean add(java.lang.Object)
+androidx.room3.RoomDatabase: java.util.Map getRequiredDaoReturnTypeConverterClasses()
+androidx.room3.EntityInsertAdapter: java.lang.Object insertAndReturnId(androidx.sqlite.SQLiteConnection,java.lang.Object,kotlin.coroutines.Continuation)
+androidx.compose.ui.unit.TextUnitKt: long getSp(int)
+androidx.compose.foundation.layout.Arrangement: androidx.compose.foundation.layout.Arrangement$Vertical getTop()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPaused(android.app.Activity)
+kotlin.text.Regex: Regex(java.lang.String)
+androidx.sqlite.SQLiteConnection: androidx.sqlite.SQLiteStatement prepare(java.lang.String)
+androidx.window.core.VerificationMode: androidx.window.core.VerificationMode valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getSystemGestureInsets()
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: ProcessLifecycleOwner$attach$1(androidx.lifecycle.ProcessLifecycleOwner)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: android.view.WindowInsets createWindowInsetsInstance()
+androidx.compose.runtime.MutableIntState: void setIntValue(int)
+androidx.compose.ui.platform.AndroidComposeView: void set_composeViewContext(androidx.compose.ui.platform.ComposeViewContext)
+androidx.compose.material3.AppBarKt: void TopAppBar-GHTll3U(kotlin.jvm.functions.Function2,androidx.compose.ui.Modifier,kotlin.jvm.functions.Function2,kotlin.jvm.functions.Function3,float,androidx.compose.foundation.layout.WindowInsets,androidx.compose.material3.TopAppBarColors,androidx.compose.material3.TopAppBarScrollBehavior,androidx.compose.runtime.Composer,int,int)
+androidx.core.view.WindowInsetsCompat$Impl21: androidx.core.view.WindowInsetsCompat consumeSystemWindowInsets()
+kotlin.collections.MapsKt__MapsKt: java.util.Map mutableMapOf(kotlin.Pair[])
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void registerIn(android.app.Activity)
+androidx.fragment.app.Fragment: void setMenuVisibility(boolean)
+kotlin.text.Regex: java.lang.String replace(java.lang.CharSequence,java.lang.String)
+kotlin.text.StringsKt__StringsJVMKt: java.util.Comparator getCASE_INSENSITIVE_ORDER(kotlin.jvm.internal.StringCompanionObject)
+androidx.compose.ui.graphics.layer.ViewLayer: void setCanUseCompositingLayer$ui_graphics(boolean)
+androidx.compose.material3.DatePickerKt: androidx.compose.material3.DatePickerState rememberDatePickerState-EU0dCGE(java.lang.Long,java.lang.Long,kotlin.ranges.IntRange,int,androidx.compose.material3.SelectableDates,androidx.compose.runtime.Composer,int,int)
+kotlin.io.path.PathsKt__PathUtilsKt: java.util.List listDirectoryEntries$default(java.nio.file.Path,java.lang.String,int,java.lang.Object)
+kotlin.collections.CollectionsKt__MutableCollectionsKt: boolean addAll(java.util.Collection,java.lang.Object[])
+androidx.navigation.NavOptionsBuilder: void setLaunchSingleTop(boolean)
+androidx.navigation.serialization.RouteBuilder$ParamType: androidx.navigation.serialization.RouteBuilder$ParamType[] values()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.unit.Density getDensity()
+androidx.compose.ui.node.LayoutNode$UsageByParent: androidx.compose.ui.node.LayoutNode$UsageByParent valueOf(java.lang.String)
+androidx.compose.ui.layout.MeasuringIntrinsics$IntrinsicWidthHeight: androidx.compose.ui.layout.MeasuringIntrinsics$IntrinsicWidthHeight valueOf(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.AccessibilityManager getAccessibilityManager()
+androidx.fragment.app.DialogFragment: void onCancel(android.content.DialogInterface)
+androidx.core.app.NotificationCompat$Builder: androidx.core.app.NotificationCompat$Builder setSmallIcon(int)
+androidx.compose.material3.CheckboxKt: void Checkbox(boolean,kotlin.jvm.functions.Function1,androidx.compose.ui.Modifier,boolean,androidx.compose.material3.CheckboxColors,androidx.compose.foundation.interaction.MutableInteractionSource,androidx.compose.runtime.Composer,int,int)
+androidx.compose.ui.node.LayoutNode$UsageByParent: androidx.compose.ui.node.LayoutNode$UsageByParent[] values()
+androidx.fragment.app.Fragment: void setUserVisibleHint(boolean)
+androidx.core.view.WindowInsetsCompat$Impl: void initTypeBoundingRectsMaps()
+kotlin.collections.CollectionsKt__CollectionsJVMKt: java.util.List createListBuilder()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: ReportFragment$LifecycleCallbacks()
+androidx.compose.runtime.Composer$Companion: java.lang.Object getEmpty()
+androidx.compose.ui.platform.AndroidComposeView: void setUncaughtExceptionHandler(androidx.compose.ui.node.RootForTest$UncaughtExceptionHandler)
+androidx.compose.ui.text.input.VisualTransformation$Companion: androidx.compose.ui.text.input.VisualTransformation getNone()
+kotlin.collections.ArraysKt___ArraysJvmKt: java.lang.Object[] copyOfRange(java.lang.Object[],int,int)
+androidx.lifecycle.OnLifecycleEvent: androidx.lifecycle.Lifecycle$Event value()
+androidx.compose.runtime.SnapshotStateKt: androidx.compose.runtime.MutableState mutableStateOf$default(java.lang.Object,androidx.compose.runtime.SnapshotMutationPolicy,int,java.lang.Object)
+androidx.compose.foundation.layout.SpacerKt: void Spacer(androidx.compose.ui.Modifier,androidx.compose.runtime.Composer,int)
+kotlin.collections.CollectionsKt__CollectionsJVMKt: java.util.List listOf(java.lang.Object)
+androidx.fragment.app.Fragment: void dump(java.lang.String,java.io.FileDescriptor,java.io.PrintWriter,java.lang.String[])
+androidx.window.layout.adapter.sidecar.SidecarCompat$TranslatingCallback: void onWindowLayoutChanged(android.os.IBinder,androidx.window.sidecar.SidecarWindowLayoutInfo)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setTappableElementInsets(androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.graphics.Insets getTappableElementInsets()
+androidx.compose.ui.util.ListUtilsKt: void throwUnsupportedOperationException(java.lang.String)
+androidx.compose.ui.geometry.Offset: long unbox-impl()
+kotlin.io.CloseableKt: void closeFinally(java.io.Closeable,java.lang.Throwable)
+androidx.core.app.NotificationCompat$Builder: android.app.Notification build()
+androidx.compose.foundation.layout.PaddingKt: androidx.compose.ui.Modifier padding(androidx.compose.ui.Modifier,androidx.compose.foundation.layout.PaddingValues)
+kotlin.jvm.functions.Function2: java.lang.Object invoke(java.lang.Object,java.lang.Object)
+androidx.compose.runtime.Updater: void reconcile-impl(androidx.compose.runtime.Composer,kotlin.jvm.functions.Function1)
+androidx.compose.material3.SurfaceKt: void Surface-T9BRK9s(androidx.compose.ui.Modifier,androidx.compose.ui.graphics.Shape,long,long,float,float,androidx.compose.foundation.BorderStroke,kotlin.jvm.functions.Function2,androidx.compose.runtime.Composer,int,int)
+androidx.compose.runtime.ScopeUpdateScope: void updateScope(kotlin.jvm.functions.Function2)
+androidx.room3.Entity: androidx.room3.Index[] indices()
+androidx.compose.material3.tokens.ColorSchemeKeyTokens: androidx.compose.material3.tokens.ColorSchemeKeyTokens valueOf(java.lang.String)
+androidx.compose.ui.Alignment$Companion: androidx.compose.ui.Alignment$Vertical getTop()
+androidx.compose.material3.tokens.TypographyKeyTokens: androidx.compose.material3.tokens.TypographyKeyTokens[] values()
+androidx.core.view.WindowInsetsCompat$BuilderImpl31: WindowInsetsCompat$BuilderImpl31()
+androidx.compose.ui.input.pointer.util.VelocityTracker1D$Strategy: androidx.compose.ui.input.pointer.util.VelocityTracker1D$Strategy valueOf(java.lang.String)
+kotlin.Metadata: int k()
+androidx.compose.ui.platform.AbstractComposeView: void setParentCompositionContext(androidx.compose.runtime.CompositionContext)
+androidx.compose.runtime.Composer: androidx.compose.runtime.Composer startRestartGroup(int)
+kotlin.coroutines.jvm.internal.ContinuationImpl: ContinuationImpl(kotlin.coroutines.Continuation)
+androidx.compose.ui.platform.LifecycleRetainedValuesStoreOwner: LifecycleRetainedValuesStoreOwner()
+androidx.compose.ui.graphics.layer.view.ViewLayerContainer: void dispatchGetDisplayList()
+androidx.compose.material3.CardDefaults: androidx.compose.material3.CardColors elevatedCardColors-ro_MJ88(long,long,long,long,androidx.compose.runtime.Composer,int,int)
+androidx.compose.ui.platform.AndroidComposeView: void setLastMatrixRecalculationAnimationTime$ui(long)
+kotlin.ranges.RangesKt__RangesKt: kotlin.ranges.ClosedFloatingPointRange rangeTo(double,double)
+androidx.compose.material3.TextKt: void Text-Nvy7gAk(java.lang.String,androidx.compose.ui.Modifier,long,androidx.compose.foundation.text.TextAutoSize,long,androidx.compose.ui.text.font.FontStyle,androidx.compose.ui.text.font.FontWeight,androidx.compose.ui.text.font.FontFamily,long,androidx.compose.ui.text.style.TextDecoration,androidx.compose.ui.text.style.TextAlign,long,int,boolean,int,int,kotlin.jvm.functions.Function1,androidx.compose.ui.text.TextStyle,androidx.compose.runtime.Composer,int,int,int)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.input.InputModeManager getInputModeManager()
+kotlin.coroutines.jvm.internal.BaseContinuationImpl: kotlin.coroutines.Continuation create(java.lang.Object,kotlin.coroutines.Continuation)
+androidx.window.reflection.Predicate2: boolean test(java.lang.Object)
+kotlin.coroutines.jvm.internal.BaseContinuationImpl: java.lang.Object invokeSuspend(java.lang.Object)
+androidx.compose.ui.text.AnnotatedString: AnnotatedString(java.lang.String,java.util.List,int,kotlin.jvm.internal.DefaultConstructorMarker)
+androidx.compose.ui.graphics.InlineClassHelperKt: void throwIllegalArgumentException(java.lang.String)
+kotlin.text.StringsKt__StringsKt: java.lang.String substringBefore$default(java.lang.String,char,java.lang.String,int,java.lang.Object)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityCreated(android.app.Activity,android.os.Bundle)
+kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt: java.lang.Object getCOROUTINE_SUSPENDED()
+androidx.compose.ui.window.PopupLayout: void setTestTag(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl: boolean isConsumed()
+androidx.graphics.path.PathIteratorPreApi34Impl: void destroyInternalPathIterator(long)
+androidx.compose.ui.window.PopupLayout: androidx.compose.ui.platform.AbstractComposeView getSubCompositionView()
+kotlin.Deprecated: kotlin.ReplaceWith replaceWith()
+kotlin.KotlinNothingValueException: KotlinNothingValueException()
+androidx.compose.foundation.layout.PaddingKt: androidx.compose.foundation.layout.PaddingValues PaddingValues-0680j_4(float)
+androidx.compose.ui.window.PopupLayout: androidx.compose.ui.unit.IntRect getDisplayBounds()
+androidx.compose.ui.node.LayoutNode: java.lang.String exceptionMessageForParentingOrOwnership(androidx.compose.ui.node.LayoutNode)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.node.OwnerSnapshotObserver getSnapshotObserver()
+androidx.compose.ui.platform.ComposeView: void setContent(kotlin.jvm.functions.Function2)
+kotlin.text.StringsKt__StringsKt: int indexOf$default(java.lang.CharSequence,java.lang.String,int,boolean,int,java.lang.Object)
+androidx.compose.ui.platform.ComposeView: boolean getShouldCreateCompositionOnAttachedToWindow()
+androidx.compose.ui.internal.InlineClassHelperKt: java.lang.Void throwIllegalStateExceptionForNullCheck(java.lang.String)
+kotlin.collections.CollectionsKt__CollectionsKt: java.util.List mutableListOf(java.lang.Object[])
+androidx.core.view.WindowInsetsCompat$Impl34: WindowInsetsCompat$Impl34(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl34)
+androidx.graphics.path.PathIteratorPreApi34Impl: int internalPathIteratorRawSize(long)
+androidx.core.view.WindowInsetsCompat$Impl20: void loadReflectionField()
+androidx.compose.runtime.ComposerKt: void traceEventEnd()
+androidx.compose.material3.IconButtonKt: void IconButton(kotlin.jvm.functions.Function0,androidx.compose.ui.Modifier,boolean,androidx.compose.material3.IconButtonColors,androidx.compose.foundation.interaction.MutableInteractionSource,androidx.compose.ui.graphics.Shape,kotlin.jvm.functions.Function2,androidx.compose.runtime.Composer,int,int)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.autofill.AutofillManager getAutofillManager()
+androidx.compose.ui.unit.InlineClassHelperKt: void throwIllegalStateException(java.lang.String)
+androidx.compose.ui.graphics.StrokeCap$Companion: int getRound-KaPHkGw()
+androidx.core.view.WindowInsetsCompat$Impl20: void copyWindowDataInto(androidx.core.view.WindowInsetsCompat)
+androidx.compose.material3.CardDefaults: androidx.compose.material3.CardElevation elevatedCardElevation-aqJV_2Y(float,float,float,float,float,float,androidx.compose.runtime.Composer,int,int)
+androidx.fragment.app.DialogFragment: android.app.Dialog onCreateDialog(android.os.Bundle)
+androidx.compose.ui.graphics.drawscope.DrawScope: void drawLine-NGM6Ib0$default(androidx.compose.ui.graphics.drawscope.DrawScope,long,long,long,float,int,androidx.compose.ui.graphics.PathEffect,float,androidx.compose.ui.graphics.ColorFilter,int,int,java.lang.Object)
+androidx.compose.material3.CardKt: void Card(androidx.compose.ui.Modifier,androidx.compose.ui.graphics.Shape,androidx.compose.material3.CardColors,androidx.compose.material3.CardElevation,androidx.compose.foundation.BorderStroke,kotlin.jvm.functions.Function3,androidx.compose.runtime.Composer,int,int)
+androidx.compose.foundation.gestures.Orientation: androidx.compose.foundation.gestures.Orientation valueOf(java.lang.String)
+androidx.compose.foundation.text.selection.SelectedTextType: androidx.compose.foundation.text.selection.SelectedTextType valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl30: androidx.core.graphics.Insets getInsets(int)
+androidx.compose.foundation.layout.SizeKt: androidx.compose.ui.Modifier width-3ABfNKs(androidx.compose.ui.Modifier,float)
+androidx.room3.util.TableInfo: boolean equals(java.lang.Object)
+androidx.compose.ui.platform.ComposeView: java.lang.CharSequence getAccessibilityClassName()
+androidx.compose.ui.text.style.TextAlign: androidx.compose.ui.text.style.TextAlign box-impl(int)
+androidx.compose.material3.CardKt: void ElevatedCard(androidx.compose.ui.Modifier,androidx.compose.ui.graphics.Shape,androidx.compose.material3.CardColors,androidx.compose.material3.CardElevation,kotlin.jvm.functions.Function3,androidx.compose.runtime.Composer,int,int)
+androidx.compose.ui.platform.AndroidComposeView: long getMeasureIteration()
+androidx.collection.LruCache: LruCache(int)
+androidx.compose.ui.platform.AbstractComposeView: androidx.compose.ui.platform.ComposeViewContext getComposeViewContext$ui()
+androidx.compose.ui.node.ComposeUiNode$Companion: kotlin.jvm.functions.Function0 getConstructor()
+kotlin.text.StringsKt__StringsKt: boolean isBlank(java.lang.CharSequence)
+kotlin.Triple: Triple(java.lang.Object,java.lang.Object,java.lang.Object)
+androidx.compose.ui.window.PopupLayout: void getParams$ui$annotations()
+androidx.room3.ObservedTableStates$ObserveOp: androidx.room3.ObservedTableStates$ObserveOp valueOf(java.lang.String)
+androidx.compose.material3.DatePickerDialog_androidKt: void DatePickerDialog-GmEhDVc(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function2,androidx.compose.ui.Modifier,kotlin.jvm.functions.Function2,androidx.compose.ui.graphics.Shape,float,androidx.compose.material3.DatePickerColors,androidx.compose.ui.window.DialogProperties,kotlin.jvm.functions.Function3,androidx.compose.runtime.Composer,int,int)
+androidx.compose.ui.Alignment$Companion: androidx.compose.ui.Alignment getCenter()
+androidx.core.view.WindowInsetsCompat$Impl20: void setRootViewData(androidx.core.graphics.Insets)
+androidx.compose.ui.window.PopupLayout: void setPositionProvider(androidx.compose.ui.window.PopupPositionProvider)
+androidx.core.view.WindowInsetsCompat$Impl35: java.util.List getBoundingRectsIgnoringVisibility(int)
+kotlin.coroutines.jvm.internal.Boxing: java.lang.Boolean boxBoolean(boolean)
+androidx.compose.ui.platform.AndroidComposeView: long getLastMatrixRecalculationAnimationTime$ui()
+androidx.fragment.app.Fragment: void onActivityResult(int,int,android.content.Intent)
+androidx.compose.ui.unit.TextUnitKt: long getSp(double)
+androidx.room3.RoomDatabase$Builder: androidx.room3.RoomDatabase build()
+androidx.activity.result.ActivityResult: int getResultCode()
+androidx.compose.material3.ScaffoldLayoutContent: androidx.compose.material3.ScaffoldLayoutContent[] values()
+androidx.core.view.WindowInsetsCompat$Impl30: WindowInsetsCompat$Impl30(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.compose.ui.input.pointer.PointerInputEventHandler: java.lang.Object invoke(androidx.compose.ui.input.pointer.PointerInputScope,kotlin.coroutines.Continuation)
+kotlinx.coroutines.scheduling.CoroutineScheduler$WorkerState: kotlinx.coroutines.scheduling.CoroutineScheduler$WorkerState[] values()
+kotlin.text.Charsets: java.nio.charset.Charset UTF32_LE()
+kotlinx.coroutines.channels.BufferOverflow: kotlinx.coroutines.channels.BufferOverflow[] values()
+androidx.compose.ui.focus.FocusStateImpl: androidx.compose.ui.focus.FocusStateImpl valueOf(java.lang.String)
+androidx.core.graphics.drawable.DrawableCompat: void setTintMode(android.graphics.drawable.Drawable,android.graphics.PorterDuff$Mode)
+androidx.compose.animation.EnterExitState: androidx.compose.animation.EnterExitState[] values()
+androidx.compose.runtime.Composer: void createNode(kotlin.jvm.functions.Function0)
+androidx.compose.material3.MaterialTheme: androidx.compose.material3.ColorScheme getColorScheme(androidx.compose.runtime.Composer,int)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityResumed(android.app.Activity)
+androidx.compose.ui.platform.MotionEventVerifierApi29: boolean isValidMotionEvent(android.view.MotionEvent,int)
+androidx.core.app.NotificationCompat$BubbleMetadata$Api29Impl: android.app.Notification$BubbleMetadata toPlatform(androidx.core.app.NotificationCompat$BubbleMetadata)
+kotlin.collections.CollectionsKt__CollectionsKt: int binarySearch$default(java.util.List,java.lang.Comparable,int,int,int,java.lang.Object)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat consumeStableInsets()
+androidx.fragment.app.Fragment: android.content.Context getContext()
+androidx.compose.material3.tokens.ColorSchemeKeyTokens: androidx.compose.material3.tokens.ColorSchemeKeyTokens[] values()
+androidx.core.view.WindowInsetsCompat$Impl20: void setOverriddenInsets(androidx.core.graphics.Insets[])
+androidx.compose.ui.text.AnnotationType: androidx.compose.ui.text.AnnotationType valueOf(java.lang.String)
+androidx.compose.ui.input.pointer.PointerEventPass: androidx.compose.ui.input.pointer.PointerEventPass[] values()
+kotlin.coroutines.jvm.internal.Boxing: java.lang.Long boxLong(long)
+androidx.compose.foundation.layout.SizeKt: androidx.compose.ui.Modifier fillMaxWidth$default(androidx.compose.ui.Modifier,float,int,java.lang.Object)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.runtime.retain.RetainedValuesStore getRetainedValuesStore()
+androidx.compose.foundation.internal.InlineClassHelperKt: java.lang.Void throwIllegalArgumentExceptionForNullCheck(java.lang.String)
+kotlin.LazyThreadSafetyMode: kotlin.LazyThreadSafetyMode[] values()
+androidx.compose.runtime.Composer: java.lang.Object rememberedValue()
+androidx.compose.ui.platform.AndroidComposeView: void setAttached(boolean)
+androidx.navigation.compose.BackStackEntryIdViewModel: BackStackEntryIdViewModel(androidx.lifecycle.SavedStateHandle)
+kotlin.text.StringsKt__StringsKt: java.lang.String removeSurrounding(java.lang.String,java.lang.CharSequence)
+androidx.compose.runtime.Composer: boolean changed(boolean)
+androidx.compose.animation.core.RepeatMode: androidx.compose.animation.core.RepeatMode[] values()
+androidx.sqlite.driver.SupportSQLiteStatement$Companion$TransactionOperation: androidx.sqlite.driver.SupportSQLiteStatement$Companion$TransactionOperation[] values()
+androidx.core.view.WindowInsetsCompat$Impl: void setSystemUiVisibility(int)
+kotlin.KotlinNullPointerException: KotlinNullPointerException(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl29: WindowInsetsCompat$Impl29(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl29)
+androidx.compose.material3.ScaffoldKt: void Scaffold-TvnljyQ(androidx.compose.ui.Modifier,kotlin.jvm.functions.Function2,kotlin.jvm.functions.Function2,kotlin.jvm.functions.Function2,kotlin.jvm.functions.Function2,int,long,long,androidx.compose.foundation.layout.WindowInsets,kotlin.jvm.functions.Function3,androidx.compose.runtime.Composer,int,int)
+androidx.compose.ui.geometry.Offset: long constructor-impl(long)
+androidx.room3.Database: java.lang.Class[] entities()
+androidx.compose.foundation.text.selection.CrossStatus: androidx.compose.foundation.text.selection.CrossStatus valueOf(java.lang.String)
+androidx.fragment.app.Fragment: void onSaveInstanceState(android.os.Bundle)
+androidx.compose.ui.focus.CustomDestinationResult: androidx.compose.ui.focus.CustomDestinationResult valueOf(java.lang.String)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1: ProcessLifecycleOwner$attach$1$onActivityPreCreated$1(androidx.lifecycle.ProcessLifecycleOwner)
+androidx.compose.runtime.Composer: void skipToGroupEnd()
+kotlin.jvm.internal.Intrinsics: boolean areEqual(java.lang.Object,java.lang.Object)
+kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsJvmKt: kotlin.coroutines.Continuation intercepted(kotlin.coroutines.Continuation)
+kotlinx.coroutines.CoroutineDispatcher: void dispatch(kotlin.coroutines.CoroutineContext,java.lang.Runnable)
+androidx.compose.foundation.MutatePriority: androidx.compose.foundation.MutatePriority valueOf(java.lang.String)
+androidx.room3.RoomDatabase: androidx.room3.RoomOpenDelegateMarker createOpenDelegate()
+kotlin.comparisons.ComparisonsKt__ComparisonsKt: int compareValues(java.lang.Comparable,java.lang.Comparable)
+kotlinx.coroutines.Dispatchers: kotlinx.coroutines.CoroutineDispatcher getDefault()
+androidx.core.view.WindowInsetsCompat$BuilderImpl34: void setInsets(int,androidx.core.graphics.Insets)
+androidx.fragment.app.Fragment: int getTargetRequestCode()
+androidx.core.view.WindowInsetsCompat$TypeImpl30: int toPlatformType(int)
+androidx.room3.RoomOpenDelegate: RoomOpenDelegate(int,java.lang.String,java.lang.String)
+androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicMinMax: androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicMinMax valueOf(java.lang.String)
+androidx.compose.foundation.gestures.IndirectPointerInputDragCycleDetector$DragDetectionState$AwaitDown$AwaitTouchSlop: androidx.compose.foundation.gestures.IndirectPointerInputDragCycleDetector$DragDetectionState$AwaitDown$AwaitTouchSlop[] values()
+androidx.compose.foundation.ScrollKt: androidx.compose.ui.Modifier verticalScroll$default(androidx.compose.ui.Modifier,androidx.compose.foundation.ScrollState,boolean,androidx.compose.foundation.gestures.FlingBehavior,boolean,int,java.lang.Object)
+androidx.collection.SimpleArrayMap: java.lang.Object put(java.lang.Object,java.lang.Object)
+androidx.compose.ui.platform.AbstractComposeView: boolean getHasComposition()
+androidx.core.content.PermissionChecker: int checkSelfPermission(android.content.Context,java.lang.String)
+androidx.window.area.reflectionguard.ExtensionWindowAreaPresentationRequirements: android.content.Context getPresentationContext()
+androidx.compose.foundation.shape.RoundedCornerShapeKt: androidx.compose.foundation.shape.RoundedCornerShape RoundedCornerShape(int)
+androidx.compose.foundation.CanvasKt: void Canvas(androidx.compose.ui.Modifier,kotlin.jvm.functions.Function1,androidx.compose.runtime.Composer,int)
+kotlin.collections.ArrayDeque: java.lang.Object removeLast()
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityStarted(android.app.Activity)
+androidx.core.view.WindowInsetsCompat$Impl: void copyRootViewBounds(android.view.View)
+androidx.lifecycle.LifecycleDispatcher$DispatcherActivityCallback: void onActivityCreated(android.app.Activity,android.os.Bundle)
+androidx.compose.ui.window.PopupLayout: boolean getCanCalculatePosition()
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setStableInsets(androidx.core.graphics.Insets)
+androidx.navigation.NavController: void navigate(java.lang.String,kotlin.jvm.functions.Function1)
+androidx.compose.foundation.gestures.Orientation: androidx.compose.foundation.gestures.Orientation[] values()
+kotlin.ranges.ClosedFloatingPointRange: boolean contains(java.lang.Comparable)
+androidx.graphics.path.PathIteratorPreApi34Impl: boolean internalPathIteratorHasNext(long)
+androidx.compose.animation.core.AnimationEndReason: androidx.compose.animation.core.AnimationEndReason[] values()
+androidx.annotation.ChecksSdkIntAtLeast: java.lang.String codename()
+androidx.compose.ui.unit.LayoutDirection: androidx.compose.ui.unit.LayoutDirection valueOf(java.lang.String)
+kotlin.collections.ArraysKt___ArraysKt: java.util.List toMutableList(java.lang.Object[])
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void endRearDisplaySession()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.contentcapture.AndroidContentCaptureManager getContentCaptureManager$ui()
+androidx.compose.material3.AndroidMenu_androidKt: void DropdownMenuItem(kotlin.jvm.functions.Function2,kotlin.jvm.functions.Function0,androidx.compose.ui.Modifier,kotlin.jvm.functions.Function2,kotlin.jvm.functions.Function2,boolean,androidx.compose.material3.MenuItemColors,androidx.compose.foundation.layout.PaddingValues,androidx.compose.foundation.interaction.MutableInteractionSource,androidx.compose.runtime.Composer,int,int)
+kotlin.DeprecationLevel: kotlin.DeprecationLevel[] values()
+androidx.lifecycle.viewmodel.compose.LocalViewModelStoreOwner: androidx.lifecycle.ViewModelStoreOwner getCurrent(androidx.compose.runtime.Composer,int)
+androidx.sqlite.SQLite: void execSQL(androidx.sqlite.SQLiteConnection,java.lang.String)
+androidx.compose.foundation.MutatePriority: androidx.compose.foundation.MutatePriority[] values()
+kotlin.Result: java.lang.Object constructor-impl(java.lang.Object)
+androidx.compose.ui.platform.AndroidComposeView: void setLayoutDirection(androidx.compose.ui.unit.LayoutDirection)
+androidx.compose.runtime.Composer: void startDefaults()
+androidx.compose.material3.Typography: androidx.compose.ui.text.TextStyle getLabelSmall()
+androidx.compose.ui.text.internal.InlineClassHelperKt: java.lang.Void throwIllegalArgumentExceptionForNullCheck(java.lang.String)
+androidx.fragment.app.FragmentManager: androidx.fragment.app.FragmentTransaction beginTransaction()
+androidx.sqlite.SQLiteStatement: boolean step()
+androidx.compose.foundation.layout.internal.InlineClassHelperKt: void throwIllegalArgumentException(java.lang.String)
+kotlin.annotation.Target: kotlin.annotation.AnnotationTarget[] allowedTargets()
+androidx.compose.ui.platform.AbstractComposeView: boolean getShouldCreateCompositionOnAttachedToWindow()
+androidx.room3.util.PlatformType: androidx.room3.util.PlatformType[] values()
+androidx.compose.ui.platform.AndroidComposeView: void set_viewTreeOwners(androidx.compose.ui.platform.AndroidComposeView$ViewTreeOwners)
+androidx.room3.InvalidationTracker: InvalidationTracker(androidx.room3.RoomDatabase,java.util.Map,java.util.Map,java.lang.String[])
+androidx.room3.EntityDeleteOrUpdateAdapter: java.lang.String createQuery()
+androidx.compose.ui.semantics.SemanticsPropertiesKt: void setContentDescription(androidx.compose.ui.semantics.SemanticsPropertyReceiver,java.lang.String)
+androidx.navigation.compose.NavGraphBuilderKt: void composable$default(androidx.navigation.NavGraphBuilder,java.lang.String,java.util.List,java.util.List,kotlin.jvm.functions.Function1,kotlin.jvm.functions.Function1,kotlin.jvm.functions.Function1,kotlin.jvm.functions.Function1,kotlin.jvm.functions.Function1,kotlin.jvm.functions.Function4,int,java.lang.Object)
+kotlinx.coroutines.selects.TrySelectDetailedResult: kotlinx.coroutines.selects.TrySelectDetailedResult[] values()
+androidx.annotation.RequiresApi: int api()
+kotlin.collections.IntIterator: int nextInt()
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: void setSystemWindowInsets(androidx.core.graphics.Insets)
+androidx.compose.runtime.Composer: boolean changed(java.lang.Object)
+kotlinx.coroutines.BuildersKt: kotlinx.coroutines.Job launch$default(kotlinx.coroutines.CoroutineScope,kotlin.coroutines.CoroutineContext,kotlinx.coroutines.CoroutineStart,kotlin.jvm.functions.Function2,int,java.lang.Object)
+androidx.compose.ui.internal.InlineClassHelperKt: void throwIllegalStateException(java.lang.String)
+androidx.compose.material3.RadioButtonKt: void RadioButton(boolean,kotlin.jvm.functions.Function0,androidx.compose.ui.Modifier,boolean,androidx.compose.material3.RadioButtonColors,androidx.compose.foundation.interaction.MutableInteractionSource,androidx.compose.runtime.Composer,int,int)
+androidx.room3.Entity: androidx.room3.ForeignKey[] foreignKeys()
+androidx.core.view.WindowInsetsCompat$Impl: boolean isRound()
+androidx.compose.runtime.ComposableInferredTarget: java.lang.String scheme()
+androidx.compose.ui.platform.CompositionLocalsKt: androidx.compose.runtime.ProvidableCompositionLocal getLocalClipboardManager()
+androidx.fragment.app.Fragment: void onDestroy()
+androidx.collection.ArrayMap: ArrayMap()
+kotlin.collections.ArraysKt___ArraysJvmKt: void fill$default(int[],int,int,int,int,java.lang.Object)
+androidx.core.app.NotificationCompat$BubbleMetadata$Api30Impl: android.app.Notification$BubbleMetadata toPlatform(androidx.core.app.NotificationCompat$BubbleMetadata)
+androidx.core.view.WindowInsetsCompat$Impl: void setRootViewData(androidx.core.graphics.Insets)
+androidx.compose.material3.MaterialThemeKt: void MaterialTheme(androidx.compose.material3.ColorScheme,androidx.compose.material3.Shapes,androidx.compose.material3.Typography,kotlin.jvm.functions.Function2,androidx.compose.runtime.Composer,int,int)
+androidx.core.view.WindowInsetsCompat$Impl34: androidx.core.graphics.Insets getInsetsIgnoringVisibility(int)
+androidx.compose.foundation.layout.IntrinsicSize: androidx.compose.foundation.layout.IntrinsicSize valueOf(java.lang.String)
+androidx.room3.RoomDatabase$JournalMode: androidx.room3.RoomDatabase$JournalMode[] values()
+androidx.navigation.NavController: androidx.navigation.NavGraph getGraph()
+androidx.collection.ArraySet: boolean isEmpty()
+androidx.compose.ui.window.Api21Impl: int getMaxDialogHeightExcludingSystemBarInsets(android.view.Window)
+kotlin.collections.CollectionsKt__CollectionsKt: void throwCountOverflow()
+androidx.compose.foundation.gestures.IndirectPointerInputDragCycleDetector$DragDetectionState$AwaitDown$AwaitTouchSlop: androidx.compose.foundation.gestures.IndirectPointerInputDragCycleDetector$DragDetectionState$AwaitDown$AwaitTouchSlop valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl20: boolean isRound()
+kotlin.ranges.IntProgression: int getFirst()
+androidx.loader.app.LoaderManagerImpl$LoaderViewModel: LoaderManagerImpl$LoaderViewModel()
+androidx.compose.ui.platform.AndroidComposeView: void getRoot$annotations()
+androidx.compose.ui.node.TraversableNode$Companion$TraverseDescendantsAction: androidx.compose.ui.node.TraversableNode$Companion$TraverseDescendantsAction valueOf(java.lang.String)
+androidx.exifinterface.media.ExifInterface: int getAttributeInt(java.lang.String,int)
+androidx.fragment.app.Fragment: boolean isVisible()
+androidx.compose.foundation.layout.PaddingKt: androidx.compose.ui.Modifier padding-3ABfNKs(androidx.compose.ui.Modifier,float)
+androidx.annotation.RestrictTo$Scope: androidx.annotation.RestrictTo$Scope valueOf(java.lang.String)
+androidx.compose.runtime.ComposableTarget: java.lang.String applier()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.unit.LayoutDirection getLayoutDirection()
+androidx.compose.ui.geometry.Offset: androidx.compose.ui.geometry.Offset box-impl(long)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityDestroyed(android.app.Activity)
+androidx.compose.material3.FloatingActionButtonKt: void FloatingActionButton-X-z6DiA(kotlin.jvm.functions.Function0,androidx.compose.ui.Modifier,androidx.compose.ui.graphics.Shape,long,long,androidx.compose.material3.FloatingActionButtonElevation,androidx.compose.foundation.interaction.MutableInteractionSource,kotlin.jvm.functions.Function2,androidx.compose.runtime.Composer,int,int)
+androidx.compose.ui.platform.AbstractComposeView: int getAutoClearFocusBehavior-4UtRPd4()
+kotlin.coroutines.jvm.internal.DebugProbesKt: void probeCoroutineSuspended(kotlin.coroutines.Continuation)
+androidx.compose.runtime.internal.ComposableLambdaKt: androidx.compose.runtime.internal.ComposableLambda rememberComposableLambda(int,boolean,java.lang.Object,androidx.compose.runtime.Composer,int)
+androidx.startup.InitializationProvider: InitializationProvider()
+androidx.activity.EdgeToEdgeApi29: void setUp(androidx.activity.SystemBarStyle,androidx.activity.SystemBarStyle,android.view.Window,android.view.View,boolean,boolean)
+kotlin.text.StringsKt__StringNumberConversionsKt: java.lang.Integer toIntOrNull(java.lang.String)
+androidx.core.view.ViewCompat$Api28Impl: java.lang.CharSequence getAccessibilityPaneTitle(android.view.View)
+androidx.compose.runtime.ComposerKt: void traceEventStart(int,int,int,java.lang.String)
+androidx.compose.runtime.PausedCompositionState: androidx.compose.runtime.PausedCompositionState valueOf(java.lang.String)
+androidx.emoji2.text.ConcurrencyHelpers$Handler28Impl: android.os.Handler createAsync(android.os.Looper)
+androidx.compose.material3.internal.InputPhase: androidx.compose.material3.internal.InputPhase[] values()
+androidx.sqlite.SQLiteStatement: boolean isNull(int)
+androidx.core.view.ViewCompat$Api21Impl$1: ViewCompat$Api21Impl$1(android.view.View,androidx.core.view.OnApplyWindowInsetsListener)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: androidx.core.view.WindowInsetsCompat build()
+androidx.compose.ui.node.ComposeUiNode$Companion: kotlin.jvm.functions.Function1 getApplyOnDeactivatedNodeAssertion()
+kotlin.coroutines.jvm.internal.DebugMetadata: java.lang.String f()
+androidx.compose.ui.layout.IntrinsicMinMax: androidx.compose.ui.layout.IntrinsicMinMax valueOf(java.lang.String)
+androidx.compose.foundation.text.HandleState: androidx.compose.foundation.text.HandleState[] values()
+kotlin.sequences.Sequence: java.util.Iterator iterator()
+androidx.compose.material.ripple.RippleHostView: void setRippleState$lambda$1(androidx.compose.material.ripple.RippleHostView)
+androidx.compose.material3.tokens.MotionSchemeKeyTokens: androidx.compose.material3.tokens.MotionSchemeKeyTokens valueOf(java.lang.String)
+androidx.compose.runtime.collection.MutableVectorKt: void throwReversedIndicesException(int,int)
+androidx.fragment.app.FragmentActivity: androidx.fragment.app.FragmentManager getSupportFragmentManager()
+androidx.compose.runtime.ComposerKt: boolean isTraceInProgress()
+androidx.fragment.app.Fragment: boolean isResumed()
+androidx.compose.ui.platform.ComposeView: void getShouldCreateCompositionOnAttachedToWindow$annotations()
+androidx.compose.ui.platform.AndroidComposeView: void setFrameEndScheduler$ui(androidx.compose.ui.platform.LifecycleRetainedValuesStoreOwner$FrameEndScheduler)
+androidx.compose.foundation.layout.IntrinsicSize: androidx.compose.foundation.layout.IntrinsicSize[] values()
+androidx.profileinstaller.FileSectionType: androidx.profileinstaller.FileSectionType valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$BuilderImpl34: WindowInsetsCompat$BuilderImpl34()
+androidx.compose.ui.graphics.layer.ViewLayer: boolean getCanUseCompositingLayer$ui_graphics()
+androidx.compose.ui.text.font.FontFamily$Companion: androidx.compose.ui.text.font.GenericFontFamily getMonospace()
+androidx.compose.ui.platform.Api35Impl: void setRequestedFrameRate(android.view.View,float)
+androidx.room3.Insert: int onConflict()
+androidx.compose.ui.platform.AndroidComposeView: androidx.collection.IntObjectMap getLayoutNodes()
+androidx.room3.RoomDatabase: java.util.List createAutoMigrations(java.util.Map)
+kotlin.collections.CollectionsKt__IterablesKt: int collectionSizeOrDefault(java.lang.Iterable,int)
+kotlin.collections.AbstractCollection: boolean contains(java.lang.Object)
+androidx.compose.ui.platform.AndroidComposeView: void setFontFamilyResolver(androidx.compose.ui.text.font.FontFamily$Resolver)
+androidx.compose.ui.Alignment$Companion: androidx.compose.ui.Alignment getTopStart()
+kotlin.text.RegexOption: kotlin.text.RegexOption[] values()
+androidx.compose.ui.platform.AndroidComposeView: void setConfiguration(android.content.res.Configuration)
+androidx.compose.ui.text.font.FontWeight$Companion: androidx.compose.ui.text.font.FontWeight getSemiBold()
+androidx.window.area.reflectionguard.ExtensionWindowAreaStatusRequirements: android.util.DisplayMetrics getWindowAreaDisplayMetrics()
+androidx.compose.ui.graphics.AndroidPath_androidKt: void throwIllegalStateException(java.lang.String)
+kotlin.Lazy: java.lang.Object getValue()
+androidx.graphics.path.PathIteratorPreApi34Impl: int internalPathIteratorNext(long,float[],int)
+androidx.navigation.NavOptionsBuilder: void popUpTo(int,kotlin.jvm.functions.Function1)
+androidx.compose.ui.platform.AndroidComposeViewVerificationHelperMethodsO: void focusable(android.view.View,int,boolean)
+androidx.compose.ui.platform.AndroidComposeView: void setOnReadyForComposition(kotlin.jvm.functions.Function1)
+androidx.compose.ui.platform.AndroidComposeView: void getFontLoader$annotations()
+androidx.compose.animation.core.PreconditionsKt: void throwIllegalStateException(java.lang.String)
+androidx.compose.animation.core.MutatePriority: androidx.compose.animation.core.MutatePriority valueOf(java.lang.String)
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void endRearDisplayPresentationSession()
+androidx.compose.ui.text.internal.InlineClassHelperKt: void throwIllegalStateException(java.lang.String)
+androidx.compose.ui.text.internal.InlineClassHelperKt: java.lang.Void throwIllegalStateExceptionForNullCheck(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: void setPrimaryDirectionalMotionAxisOverride-r2epLt8$ui(androidx.compose.ui.input.indirect.IndirectPointerEventPrimaryDirectionalMotionAxis)
+kotlin.sequences.SequencesKt___SequencesKt: java.lang.String joinToString$default(kotlin.sequences.Sequence,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1,int,java.lang.Object)
+androidx.core.app.NotificationCompat$Builder: androidx.core.app.NotificationCompat$Builder setPriority(int)
+androidx.compose.ui.platform.AndroidComposeView: boolean getScrollCaptureInProgress$ui()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.input.indirect.IndirectPointerEventPrimaryDirectionalMotionAxis getPrimaryDirectionalMotionAxisOverride-dqNNBbU$ui()
+kotlin.collections.CollectionsKt___CollectionsKt: java.lang.Object first(java.util.List)
+kotlin.coroutines.Continuation: void resumeWith(java.lang.Object)
+androidx.fragment.app.Fragment: boolean getUserVisibleHint()
+kotlin.Pair: java.lang.Object component1()
+kotlin.text.StringsKt__StringsJVMKt: boolean regionMatches$default(java.lang.String,int,java.lang.String,int,int,boolean,int,java.lang.Object)
+androidx.window.reflection.Consumer2: void accept(java.lang.Object)
+androidx.compose.foundation.internal.InlineClassHelperKt: java.lang.Void throwIllegalStateExceptionForNullCheck(java.lang.String)
+androidx.compose.runtime.collection.MutableVectorKt: void throwNegativeIndexException(int)
+kotlin.jvm.internal.Ref$BooleanRef: Ref$BooleanRef()
+kotlin.text.StringsKt__StringsKt: int lastIndexOf$default(java.lang.CharSequence,char,int,boolean,int,java.lang.Object)
+androidx.core.view.WindowInsetsCompat$BuilderImpl30: WindowInsetsCompat$BuilderImpl30()
+kotlin.ranges.RangesKt___RangesKt: kotlin.ranges.IntProgression step(kotlin.ranges.IntProgression,int)
+androidx.compose.material3.CheckboxDefaults: androidx.compose.material3.CheckboxColors colors-5tl4gsc(long,long,long,long,long,long,androidx.compose.runtime.Composer,int,int)
+androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicMinMax: androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicMinMax[] values()
+androidx.compose.foundation.layout.Arrangement: androidx.compose.foundation.layout.Arrangement$HorizontalOrVertical spacedBy-0680j_4(float)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivitySaveInstanceState(android.app.Activity,android.os.Bundle)
+androidx.compose.ui.text.internal.InlineClassHelperKt: void throwIllegalArgumentException(java.lang.String)
+androidx.compose.ui.platform.AndroidViewsHandler: java.util.HashMap getHolderToLayoutNode()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPostCreated(android.app.Activity,android.os.Bundle)
+androidx.compose.material3.ColorScheme: long getBackground-0d7_KjU()
+androidx.compose.ui.focus.CustomDestinationResult: androidx.compose.ui.focus.CustomDestinationResult[] values()
+androidx.core.view.WindowInsetsCompat$Impl28: androidx.core.view.DisplayCutoutCompat getDisplayCutout()
+androidx.activity.EdgeToEdgeApi30: void adjustLayoutInDisplayCutoutMode(android.view.Window)
+androidx.compose.ui.layout.MeasuringIntrinsics$IntrinsicMinMax: androidx.compose.ui.layout.MeasuringIntrinsics$IntrinsicMinMax[] values()
+androidx.activity.result.contract.ActivityResultContracts$StartActivityForResult: ActivityResultContracts$StartActivityForResult()
+androidx.compose.ui.Alignment$Companion: androidx.compose.ui.Alignment$Horizontal getStart()
+androidx.core.app.NotificationCompat$Builder: NotificationCompat$Builder(android.content.Context)
+androidx.sqlite.SQLiteStatement: void close()
+androidx.compose.foundation.layout.RowKt: androidx.compose.ui.layout.MeasurePolicy rowMeasurePolicy(androidx.compose.foundation.layout.Arrangement$Horizontal,androidx.compose.ui.Alignment$Vertical,androidx.compose.runtime.Composer,int)
+androidx.fragment.app.Fragment: void startActivityForResult(android.content.Intent,int)
+kotlin.coroutines.jvm.internal.RestrictedSuspendLambda: RestrictedSuspendLambda(int,kotlin.coroutines.Continuation)
+androidx.compose.ui.platform.AndroidComposeView: boolean getShowLayoutBounds()
+kotlin.jvm.functions.Function3: java.lang.Object invoke(java.lang.Object,java.lang.Object,java.lang.Object)
+androidx.core.view.WindowInsetsCompat$Impl31: WindowInsetsCompat$Impl31(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.view.WindowInsetsCompat inset(int,int,int,int)
+kotlin.jvm.internal.Intrinsics: void reifiedOperationMarker(int,java.lang.String)
+kotlin.collections.MapsKt__MapsKt: java.util.Map toMutableMap(java.util.Map)
+kotlin.DeprecationLevel: kotlin.DeprecationLevel valueOf(java.lang.String)
+kotlin.ResultKt: java.lang.Object createFailure(java.lang.Throwable)
+androidx.annotation.RestrictTo: androidx.annotation.RestrictTo$Scope[] value()
+androidx.compose.ui.window.PopupLayout: boolean getShouldCreateCompositionOnAttachedToWindow()
+kotlin.text.RegexOption: kotlin.text.RegexOption valueOf(java.lang.String)
+androidx.compose.material3.FilterChipDefaults: androidx.compose.material3.SelectableChipColors filterChipColors-XqyqHi0(long,long,long,long,long,long,long,long,long,long,long,long,androidx.compose.runtime.Composer,int,int,int)
+kotlin.text.StringsKt__StringsKt: java.lang.String removePrefix(java.lang.String,java.lang.CharSequence)
+androidx.room3.Entity: java.lang.String tableName()
+kotlin.text.StringsKt__StringsKt: int lastIndexOf$default(java.lang.CharSequence,java.lang.String,int,boolean,int,java.lang.Object)
+androidx.core.content.ContextCompat: java.io.File[] getExternalCacheDirs(android.content.Context)
+androidx.fragment.app.FragmentTransaction: androidx.fragment.app.FragmentTransaction add(androidx.fragment.app.Fragment,java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.LifecycleRetainedValuesStoreOwner$FrameEndScheduler getFrameEndScheduler$ui()
+kotlin.text.StringsKt__StringNumberConversionsJVMKt: java.lang.Double toDoubleOrNull(java.lang.String)
+androidx.fragment.app.Fragment: boolean isInLayout()
+androidx.room3.RoomOpenDelegate: java.lang.Object onPostMigrate(androidx.sqlite.SQLiteConnection,kotlin.coroutines.Continuation)
+kotlin.text.StringsKt__StringsKt: java.lang.CharSequence trim(java.lang.CharSequence)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.graphics.GraphicsContext getGraphicsContext()
+androidx.compose.ui.focus.FocusStateImpl: androidx.compose.ui.focus.FocusStateImpl[] values()
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void startRearDisplayPresentationSession(android.app.Activity,androidx.window.extensions.core.util.function.Consumer)
+kotlin.collections.CollectionsKt___CollectionsKt: java.util.List sortedWith(java.lang.Iterable,java.util.Comparator)
+androidx.activity.result.ActivityResultLauncher: void launch(java.lang.Object)
+androidx.room3.EntityInsertAdapter: void bind(androidx.sqlite.SQLiteStatement,java.lang.Object)
+androidx.compose.ui.node.ComposeUiNode$Companion: kotlin.jvm.functions.Function2 getSetMeasurePolicy()
+androidx.compose.ui.window.PopupLayout: void setPopupContentSize-fhxjrPA(androidx.compose.ui.unit.IntSize)
+kotlin.text.StringsKt___StringsKt: java.lang.String take(java.lang.String,int)
+androidx.compose.ui.contentcapture.AndroidContentCaptureManager$TranslateStatus: androidx.compose.ui.contentcapture.AndroidContentCaptureManager$TranslateStatus valueOf(java.lang.String)
+androidx.sqlite.SQLiteStatement: java.lang.String getText(int)
+androidx.collection.SimpleArrayMap: void clear()
+androidx.compose.runtime.internal.StabilityInferred: int parameters()
+androidx.compose.ui.platform.AbstractComposeView: boolean getShowLayoutBounds()
+androidx.compose.ui.node.TraversableNode$Companion$TraverseDescendantsAction: androidx.compose.ui.node.TraversableNode$Companion$TraverseDescendantsAction[] values()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setStableInsets(androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$Impl21: void setStableInsets(androidx.core.graphics.Insets)
+androidx.compose.ui.graphics.layer.ViewLayer: androidx.compose.ui.graphics.CanvasHolder getCanvasHolder()
+androidx.room3.util.TableInfo: TableInfo(java.lang.String,java.util.Map,java.util.Set,java.util.Set)
+androidx.lifecycle.ReportFragment: ReportFragment()
+kotlin.collections.CollectionsKt___CollectionsKt: java.util.List toList(java.lang.Iterable)
+androidx.compose.ui.window.PopupLayout: void setContent(kotlin.jvm.functions.Function2)
+androidx.compose.ui.platform.AndroidComposeViewForceDarkModeQ: void disallowForceDark(android.view.View)
+kotlinx.coroutines.android.AndroidDispatcherFactory: AndroidDispatcherFactory()
+androidx.compose.material3.ScaffoldLayoutContent: androidx.compose.material3.ScaffoldLayoutContent valueOf(java.lang.String)
+androidx.compose.ui.contentcapture.AndroidContentCaptureManager$TranslateStatus: androidx.compose.ui.contentcapture.AndroidContentCaptureManager$TranslateStatus[] values()
+androidx.collection.SimpleArrayMap: SimpleArrayMap()
+androidx.compose.foundation.layout.ColumnKt: androidx.compose.ui.layout.MeasurePolicy columnMeasurePolicy(androidx.compose.foundation.layout.Arrangement$Vertical,androidx.compose.ui.Alignment$Horizontal,androidx.compose.runtime.Composer,int)
+androidx.compose.material3.ProgressIndicatorKt: void LinearProgressIndicator-rIrjwxo(androidx.compose.ui.Modifier,long,long,int,float,androidx.compose.runtime.Composer,int,int)
+androidx.room3.migration.MigrationKt: androidx.room3.migration.Migration Migration(int,int,kotlin.jvm.functions.Function2)
+androidx.collection.SimpleArrayMap: java.lang.Object get(java.lang.Object)
+androidx.compose.ui.autofill.AutofillType: androidx.compose.ui.autofill.AutofillType[] values()
+androidx.compose.ui.platform.AndroidComposeView: kotlin.coroutines.CoroutineContext getCoroutineContext()
+androidx.core.view.WindowInsetsCompat$Impl30: void copyRootViewBounds(android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl30: boolean isVisible(int)
+androidx.compose.foundation.text.selection.SelectionHandleAnchor: androidx.compose.foundation.text.selection.SelectionHandleAnchor valueOf(java.lang.String)
+androidx.graphics.path.PathIteratorPreApi34Impl: int internalPathIteratorPeek(long)
+androidx.compose.ui.platform.AbstractComposeView: void setComposeViewContext$ui(androidx.compose.ui.platform.ComposeViewContext)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.AndroidComposeView$ViewTreeOwners getViewTreeOwners()
+androidx.compose.ui.text.style.ResolvedTextDirection: androidx.compose.ui.text.style.ResolvedTextDirection[] values()
+kotlin.collections.CollectionsKt___CollectionsKt: java.lang.String joinToString$default(java.lang.Iterable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1,int,java.lang.Object)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat inset(int,int,int,int)
+androidx.compose.foundation.layout.Arrangement: androidx.compose.foundation.layout.Arrangement$Horizontal getStart()
+androidx.compose.runtime.SnapshotStateKt: androidx.compose.runtime.State collectAsState(kotlinx.coroutines.flow.Flow,java.lang.Object,kotlin.coroutines.CoroutineContext,androidx.compose.runtime.Composer,int,int)
+androidx.compose.runtime.Composer: void startReplaceGroup(int)
+androidx.compose.material3.DatePickerKt: void DatePicker(androidx.compose.material3.DatePickerState,androidx.compose.ui.Modifier,androidx.compose.material3.DatePickerFormatter,androidx.compose.material3.DatePickerColors,kotlin.jvm.functions.Function2,kotlin.jvm.functions.Function2,boolean,androidx.compose.ui.focus.FocusRequester,androidx.compose.runtime.Composer,int,int)
+androidx.compose.ui.platform.AndroidComposeViewTranslationCallbackS: void setViewTranslationCallback(android.view.View)
+androidx.core.view.WindowInsetsCompat$BuilderImpl36: WindowInsetsCompat$BuilderImpl36()
+androidx.compose.ui.input.pointer.util.VelocityTracker1D$Strategy: androidx.compose.ui.input.pointer.util.VelocityTracker1D$Strategy[] values()
+androidx.compose.ui.platform.ClipboardManager: void setText(androidx.compose.ui.text.AnnotatedString)
+androidx.core.view.WindowInsetsCompat$Impl20: boolean isTypeVisible(int)
+androidx.core.view.WindowInsetsCompat$BuilderImpl35: WindowInsetsCompat$BuilderImpl35()
+kotlin.collections.CollectionsKt___CollectionsKt: kotlin.sequences.Sequence asSequence(java.lang.Iterable)
+kotlin.sequences.SequencesKt__SequenceBuilderKt: kotlin.sequences.Sequence sequence(kotlin.jvm.functions.Function2)
+kotlin.text.Charsets: java.nio.charset.Charset UTF32_BE()
+androidx.compose.animation.core.MutatePriority: androidx.compose.animation.core.MutatePriority[] values()
+androidx.compose.material3.internal.InputPhase: androidx.compose.material3.internal.InputPhase valueOf(java.lang.String)
+androidx.window.area.reflectionguard.ExtensionWindowAreaPresentationRequirements: void setPresentationView(android.view.View)
+androidx.annotation.GuardedBy: java.lang.String value()
+kotlin.coroutines.jvm.internal.BaseContinuationImpl: kotlin.coroutines.Continuation create(kotlin.coroutines.Continuation)
+androidx.core.view.WindowInsetsCompat$Impl21: boolean isConsumed()
+androidx.compose.ui.window.PopupLayout: android.view.View getViewRoot()
+kotlin.collections.ArrayDeque: void addLast(java.lang.Object)
+androidx.compose.foundation.layout.ColumnScope: androidx.compose.ui.Modifier align(androidx.compose.ui.Modifier,androidx.compose.ui.Alignment$Horizontal)
+androidx.compose.animation.core.PreconditionsKt: void throwIllegalArgumentException(java.lang.String)
+androidx.lifecycle.LifecycleDispatcher$DispatcherActivityCallback: LifecycleDispatcher$DispatcherActivityCallback()
+kotlin.Metadata: java.lang.String pn()
+androidx.compose.ui.platform.AndroidComposeView: void setAccessibilityEventBatchIntervalMillis(long)
+androidx.core.graphics.drawable.DrawableCompat: android.graphics.drawable.Drawable wrap(android.graphics.drawable.Drawable)
+androidx.compose.ui.platform.AndroidComposeView: void setComposeViewContextIncrementedDuringInit$ui(boolean)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.ComposeViewContext get_composeViewContext()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.AndroidComposeView$ViewTreeOwners get_viewTreeOwners()
+kotlin.reflect.KClasses: java.lang.Object cast(kotlin.reflect.KClass,java.lang.Object)
+androidx.compose.foundation.layout.SizeKt: androidx.compose.ui.Modifier fillMaxSize$default(androidx.compose.ui.Modifier,float,int,java.lang.Object)
+androidx.compose.material3.OutlinedTextFieldDefaults: androidx.compose.material3.TextFieldColors colors-0hiis_0(long,long,long,long,long,long,long,long,long,long,androidx.compose.foundation.text.selection.TextSelectionColors,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,androidx.compose.runtime.Composer,int,int,int,int,int,int,int)
+androidx.core.view.WindowInsetsCompat$Impl21: WindowInsetsCompat$Impl21(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl21)
+androidx.compose.foundation.layout.PaddingKt: androidx.compose.ui.Modifier padding-VpY3zN4$default(androidx.compose.ui.Modifier,float,float,int,java.lang.Object)
+androidx.compose.ui.graphics.Color$Companion: long getWhite-0d7_KjU()
+androidx.core.view.WindowInsetsCompat$Impl35: WindowInsetsCompat$Impl35(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.room3.util.TableInfo$ForeignKey: TableInfo$ForeignKey(java.lang.String,java.lang.String,java.lang.String,java.util.List,java.util.List)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityPaused(android.app.Activity)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: void setStableInsets(androidx.core.graphics.Insets)
+androidx.compose.runtime.Updater: void init-impl(androidx.compose.runtime.Composer,java.lang.Object,kotlin.jvm.functions.Function2)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPostResumed(android.app.Activity)
+androidx.activity.EdgeToEdgeApi35: void setUp(androidx.activity.SystemBarStyle,androidx.activity.SystemBarStyle,android.view.Window,android.view.View,boolean,boolean)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: WindowInsetsCompat$BuilderImpl()
+androidx.compose.runtime.ComposablesKt: void invalidApplier()
+androidx.compose.runtime.MutableState: void setValue(java.lang.Object)
+androidx.core.content.ContextCompat: java.io.File[] getExternalFilesDirs(android.content.Context,java.lang.String)
+kotlin.text.StringsKt__StringsKt: java.lang.String removeSuffix(java.lang.String,java.lang.CharSequence)
+androidx.compose.ui.graphics.Color: long copy-wmQWz5c$default(long,float,float,float,float,int,java.lang.Object)
+androidx.compose.material3.tokens.TypographyKeyTokens: androidx.compose.material3.tokens.TypographyKeyTokens valueOf(java.lang.String)
+androidx.sqlite.SQLiteStatement: long getLong(int)
+androidx.compose.foundation.layout.PaddingKt: androidx.compose.ui.Modifier padding-VpY3zN4(androidx.compose.ui.Modifier,float,float)
+androidx.compose.animation.core.RepeatMode: androidx.compose.animation.core.RepeatMode valueOf(java.lang.String)
+kotlin.comparisons.ComparisonsKt__ComparisonsKt: java.util.Comparator naturalOrder()
+androidx.compose.runtime.ComposablesKt: long getCurrentCompositeKeyHashCode(androidx.compose.runtime.Composer,int)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityCreated(android.app.Activity,android.os.Bundle)
+androidx.room3.RoomOpenDelegate: java.lang.Object onOpen(androidx.sqlite.SQLiteConnection,kotlin.coroutines.Continuation)
+androidx.compose.ui.node.Invalidation: androidx.compose.ui.node.Invalidation[] values()
+kotlin.text.StringsKt__StringsKt: int indexOf$default(java.lang.CharSequence,char,int,boolean,int,java.lang.Object)
+androidx.core.view.WindowInsetsCompat$Impl20: boolean systemBarVisibilityEquals(int,int)
+androidx.compose.ui.graphics.drawscope.DrawScope: long getSize-NH-jbRc()
+androidx.compose.ui.internal.InlineClassHelperKt: void throwIllegalArgumentException(java.lang.String)
+androidx.compose.material3.Typography: androidx.compose.ui.text.TextStyle getLabelMedium()
+androidx.core.content.ContextCompat: android.content.Context createDeviceProtectedStorageContext(android.content.Context)
+androidx.compose.ui.graphics.drawscope.DrawScope: void drawCircle-VaOC9Bg$default(androidx.compose.ui.graphics.drawscope.DrawScope,long,float,long,float,androidx.compose.ui.graphics.drawscope.DrawStyle,androidx.compose.ui.graphics.ColorFilter,int,int,java.lang.Object)
+androidx.compose.runtime.Updater: void set-impl(androidx.compose.runtime.Composer,java.lang.Object,kotlin.jvm.functions.Function2)
+androidx.compose.ui.platform.AbstractComposeView: void setAutoClearFocusBehavior-17tfJxM(int)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.semantics.SemanticsOwner getSemanticsOwner()
+androidx.core.app.NotificationCompat$Builder: androidx.core.app.NotificationCompat$Builder setChannelId(java.lang.String)
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: android.util.DisplayMetrics getRearDisplayMetrics()
+androidx.core.view.WindowInsetsCompat$BuilderImpl35: WindowInsetsCompat$BuilderImpl35(androidx.core.view.WindowInsetsCompat)
+androidx.room3.Transactor$SQLiteTransactionType: androidx.room3.Transactor$SQLiteTransactionType[] values()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.text.font.FontFamily$Resolver getFontFamilyResolver()
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setTappableElementInsets(androidx.core.graphics.Insets)
+androidx.compose.ui.text.font.FontWeight$Companion: androidx.compose.ui.text.font.FontWeight getMedium()
+androidx.fragment.app.Fragment: void onResume()
+kotlin.collections.ArraysKt___ArraysJvmKt: byte[] copyInto(byte[],byte[],int,int,int)
+androidx.compose.ui.platform.AndroidViewsHandler: java.util.HashMap getLayoutNodeToHolder()
+kotlin.text.StringsKt__StringsJVMKt: java.lang.String repeat(java.lang.CharSequence,int)
+androidx.window.layout.adapter.sidecar.DistinctElementSidecarCallback: void onWindowLayoutChanged(android.os.IBinder,androidx.window.sidecar.SidecarWindowLayoutInfo)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.AndroidClipboard getClipboard()
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1: void onActivityPostResumed(android.app.Activity)
+kotlin.collections.SetsKt__SetsKt: java.util.Set emptySet()
+androidx.core.app.NotificationCompat$Builder: androidx.core.app.NotificationCompat$Builder setContentText(java.lang.CharSequence)
+androidx.compose.runtime.SnapshotStateKt: androidx.compose.runtime.State collectAsState(kotlinx.coroutines.flow.StateFlow,kotlin.coroutines.CoroutineContext,androidx.compose.runtime.Composer,int,int)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityDestroyed(android.app.Activity)
+androidx.compose.ui.layout.IntrinsicWidthHeight: androidx.compose.ui.layout.IntrinsicWidthHeight valueOf(java.lang.String)
+kotlinx.coroutines.flow.StateFlowKt: kotlinx.coroutines.flow.MutableStateFlow MutableStateFlow(java.lang.Object)
+kotlin.text.StringsKt__StringsJVMKt: java.lang.String concatToString(char[])
+androidx.compose.foundation.text.contextmenu.modifier.ToolbarHandlerState: androidx.compose.foundation.text.contextmenu.modifier.ToolbarHandlerState valueOf(java.lang.String)
+kotlin.jvm.internal.FunctionReferenceImpl: FunctionReferenceImpl(int,java.lang.Object,java.lang.Class,java.lang.String,java.lang.String,int)
+androidx.profileinstaller.ProfileInstallReceiver: ProfileInstallReceiver()
+androidx.compose.ui.platform.AndroidComposeView: void setShowLayoutBounds(boolean)
+androidx.tracing.TraceApi29Impl: boolean isEnabled()
+androidx.emoji2.text.EmojiExclusions$EmojiExclusions_Api34: java.util.Set getExclusions()
+androidx.compose.ui.platform.AndroidComposeView: void getLastMatrixRecalculationAnimationTime$ui$annotations()
+kotlin.collections.ArraysKt___ArraysKt: java.util.List toList(java.lang.Object[])
+kotlin.collections.CollectionsKt__MutableCollectionsKt: boolean addAll(java.util.Collection,java.lang.Iterable)
+androidx.room3.RoomDatabase: androidx.room3.InvalidationTracker createInvalidationTracker()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.ViewConfiguration getViewConfiguration()
+androidx.core.view.WindowInsetsCompat$BuilderImpl34: WindowInsetsCompat$BuilderImpl34(androidx.core.view.WindowInsetsCompat)
+kotlin.collections.CollectionsKt___CollectionsKt: java.util.List take(java.lang.Iterable,int)
+androidx.lifecycle.Lifecycle$State: androidx.lifecycle.Lifecycle$State valueOf(java.lang.String)
+kotlin.collections.CollectionsKt__CollectionsKt: void throwIndexOverflow()
+androidx.compose.foundation.text.contextmenu.modifier.ToolbarHandlerState: androidx.compose.foundation.text.contextmenu.modifier.ToolbarHandlerState[] values()
+kotlin.coroutines.intrinsics.CoroutineSingletons: kotlin.coroutines.intrinsics.CoroutineSingletons valueOf(java.lang.String)
+androidx.compose.material3.ColorScheme: long getOnSurfaceVariant-0d7_KjU()
+androidx.core.view.WindowInsetsCompat$Impl20: void initTypeBoundingRectsMaps()
+androidx.compose.runtime.ComposerKt: java.lang.Void composeRuntimeError(java.lang.String)
+kotlin.annotation.AnnotationTarget: kotlin.annotation.AnnotationTarget valueOf(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: void getShowLayoutBounds$annotations()
+androidx.core.view.WindowInsetsCompat$BuilderImpl35: void setInsets(int,androidx.core.graphics.Insets)
+androidx.compose.foundation.ScrollKt: androidx.compose.ui.Modifier horizontalScroll$default(androidx.compose.ui.Modifier,androidx.compose.foundation.ScrollState,boolean,androidx.compose.foundation.gestures.FlingBehavior,boolean,int,java.lang.Object)
+androidx.fragment.app.Fragment: void registerForContextMenu(android.view.View)
+androidx.compose.foundation.DarkThemeKt: boolean isSystemInDarkTheme(androidx.compose.runtime.Composer,int)
+androidx.compose.ui.window.Api28Impl: void setLayoutInDisplayCutout(android.view.WindowManager$LayoutParams)
+androidx.compose.ui.node.LookaheadPassDelegate$PlacedState: androidx.compose.ui.node.LookaheadPassDelegate$PlacedState valueOf(java.lang.String)
+androidx.room3.Query: java.lang.String value()
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: void onActivityCreated(android.app.Activity,android.os.Bundle)
+androidx.compose.ui.window.PopupLayout: java.lang.String getTestTag()
+androidx.compose.material3.Typography: androidx.compose.ui.text.TextStyle getHeadlineLarge()
+kotlin.jvm.internal.Intrinsics: void checkNotNull(java.lang.Object)
+androidx.compose.ui.unit.ConstraintsKt: java.lang.Void throwInvalidConstraintsSizeException(int)
+androidx.core.view.ViewCompat$Api29Impl: android.view.View$AccessibilityDelegate getAccessibilityDelegate(android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getSystemWindowInsets()
+androidx.compose.foundation.internal.InlineClassHelperKt: void throwIllegalStateException(java.lang.String)
+kotlin.text.StringsKt__StringsJVMKt: boolean startsWith$default(java.lang.String,java.lang.String,int,boolean,int,java.lang.Object)
+kotlin.annotation.AnnotationRetention: kotlin.annotation.AnnotationRetention valueOf(java.lang.String)
+kotlinx.coroutines.flow.SharingCommand: kotlinx.coroutines.flow.SharingCommand valueOf(java.lang.String)
+kotlin.collections.ArraysKt___ArraysKt: int getLastIndex(java.lang.Object[])
+androidx.room3.RoomDatabase: RoomDatabase()
+kotlin.coroutines.jvm.internal.DebugMetadata: int[] i()
+kotlin.text.StringsKt__StringsJVMKt: boolean startsWith$default(java.lang.String,java.lang.String,boolean,int,java.lang.Object)
+kotlinx.coroutines.scheduling.CoroutineScheduler$WorkerState: kotlinx.coroutines.scheduling.CoroutineScheduler$WorkerState valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl20: void setTypeMaxBoundingRectsMap(android.graphics.Rect[][])
+androidx.core.app.NotificationCompat$Builder: androidx.core.app.NotificationCompat$Builder setContentIntent(android.app.PendingIntent)
+kotlin.annotation.Retention: kotlin.annotation.AnnotationRetention value()
+androidx.fragment.app.Fragment: android.view.View getView()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.node.RootForTest getRootForTest()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.autofill.AndroidAutofillManager get_autofillManager$ui()
+androidx.compose.runtime.PreconditionsKt: void throwIllegalStateException(java.lang.String)
+androidx.room3.PrimaryKey: boolean autoGenerate()
+androidx.compose.runtime.collection.MutableVectorKt: void throwListIndexOutOfBoundsException(int,int)
+androidx.core.view.WindowInsetsCompat$BuilderImpl30: WindowInsetsCompat$BuilderImpl30(androidx.core.view.WindowInsetsCompat)
+androidx.navigation.SavedStateViewModel: SavedStateViewModel(androidx.lifecycle.SavedStateHandle)
+androidx.compose.material3.ColorScheme: long getOnSurface-0d7_KjU()
+androidx.compose.runtime.EffectsKt: void LaunchedEffect(java.lang.Object,kotlin.jvm.functions.Function2,androidx.compose.runtime.Composer,int)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getTappableElementInsets()
+androidx.compose.ui.ComposedModifierKt: androidx.compose.ui.Modifier materializeModifier(androidx.compose.runtime.Composer,androidx.compose.ui.Modifier)
+androidx.fragment.app.DialogFragment: DialogFragment()
+androidx.compose.runtime.Composer: void useNode()
+kotlin.collections.MapsKt__MapsKt: java.util.Map toMap(java.util.Map)
+androidx.compose.runtime.PausedCompositionState: androidx.compose.runtime.PausedCompositionState[] values()
+androidx.core.os.BuildCompat: boolean isAtLeastU()
+androidx.room3.Database: int version()
+kotlin.text.StringsKt__StringsJVMKt: boolean startsWith(java.lang.String,java.lang.String,int,boolean)
+androidx.collection.ArrayMap: java.lang.Object get(java.lang.Object)
+kotlin.time.DurationUnit: kotlin.time.DurationUnit[] values()
+androidx.compose.ui.window.SecureFlagPolicy: androidx.compose.ui.window.SecureFlagPolicy valueOf(java.lang.String)
+kotlin.jvm.internal.Intrinsics: int compare(int,int)
+androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicWidthHeight: androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicWidthHeight[] values()
+androidx.lifecycle.ViewModelStoreOwnerDefaults: androidx.lifecycle.viewmodel.CreationExtras getViewModelCreationExtras(androidx.lifecycle.ViewModelStoreOwner)
+androidx.core.view.WindowInsetsCompat$Impl35: java.util.List getBoundingRects(int)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setSystemGestureInsets(androidx.core.graphics.Insets)
+androidx.compose.ui.internal.InlineClassHelperKt: void throwIndexOutOfBoundsException(java.lang.String)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: WindowInsetsCompat$BuilderImpl20()
+androidx.compose.ui.text.input.KeyboardType$Companion: int getEmail-PjHm6EE()
+androidx.compose.foundation.text.Handle: androidx.compose.foundation.text.Handle valueOf(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: android.content.res.Configuration getConfiguration()
+androidx.compose.foundation.ImageKt: void Image-5h-nEew(androidx.compose.ui.graphics.ImageBitmap,java.lang.String,androidx.compose.ui.Modifier,androidx.compose.ui.Alignment,androidx.compose.ui.layout.ContentScale,float,androidx.compose.ui.graphics.ColorFilter,int,androidx.compose.runtime.Composer,int,int)
+androidx.compose.ui.text.TextStyle: TextStyle(long,long,androidx.compose.ui.text.font.FontWeight,androidx.compose.ui.text.font.FontStyle,androidx.compose.ui.text.font.FontSynthesis,androidx.compose.ui.text.font.FontFamily,java.lang.String,long,androidx.compose.ui.text.style.BaselineShift,androidx.compose.ui.text.style.TextGeometricTransform,androidx.compose.ui.text.intl.LocaleList,long,androidx.compose.ui.text.style.TextDecoration,androidx.compose.ui.graphics.Shadow,androidx.compose.ui.graphics.drawscope.DrawStyle,int,int,long,androidx.compose.ui.text.style.TextIndent,androidx.compose.ui.text.PlatformTextStyle,androidx.compose.ui.text.style.LineHeightStyle,int,int,androidx.compose.ui.text.style.TextMotion,int,kotlin.jvm.internal.DefaultConstructorMarker)
+androidx.navigation.compose.NavHostKt: void NavHost(androidx.navigation.NavHostController,java.lang.String,androidx.compose.ui.Modifier,androidx.compose.ui.Alignment,java.lang.String,kotlin.jvm.functions.Function1,kotlin.jvm.functions.Function1,kotlin.jvm.functions.Function1,kotlin.jvm.functions.Function1,kotlin.jvm.functions.Function2,kotlin.jvm.functions.Function2,kotlin.jvm.functions.Function1,kotlin.jvm.functions.Function1,androidx.compose.runtime.Composer,int,int,int)
+androidx.compose.foundation.ScrollKt: androidx.compose.foundation.ScrollState rememberScrollState(int,androidx.compose.runtime.Composer,int,int)
+androidx.core.view.WindowInsetsCompat$Impl35: void initTypeBoundingRectsMaps()
+kotlin.reflect.KClass: java.lang.String getSimpleName()
+androidx.compose.ui.window.PopupLayout: void setLayoutDirection(int)
+androidx.fragment.app.Fragment: boolean isAdded()
+androidx.room3.RoomDatabase: java.util.Map getRequiredColumnTypeConverterClasses()
+androidx.navigation.PopUpToBuilder: void setInclusive(boolean)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.text.intl.LocaleList getLocaleList()
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivitySaveInstanceState(android.app.Activity,android.os.Bundle)
+androidx.room3.util.TableInfo$Companion: java.lang.Object read(androidx.sqlite.SQLiteConnection,java.lang.String,kotlin.coroutines.Continuation)
+androidx.core.app.NotificationCompat$BigTextStyle: NotificationCompat$BigTextStyle()
+androidx.core.view.WindowInsetsCompat$Impl35: WindowInsetsCompat$Impl35(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl35)
+androidx.compose.material3.ColorScheme: long getSurface-0d7_KjU()
+androidx.annotation.VisibleForTesting: int otherwise()
+androidx.core.os.ConfigurationCompat: androidx.core.os.LocaleListCompat getLocales(android.content.res.Configuration)
+androidx.sqlite.SQLiteStatement: void bindNull(int)
+androidx.compose.ui.semantics.SemanticsModifierKt: androidx.compose.ui.Modifier clearAndSetSemantics(androidx.compose.ui.Modifier,kotlin.jvm.functions.Function1)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: void onActivityPreCreated(android.app.Activity,android.os.Bundle)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.DisplayCutoutCompat getDisplayCutout()
+androidx.core.view.WindowInsetsCompat$Impl34: WindowInsetsCompat$Impl34(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+kotlin.ExceptionsKt__ExceptionsKt: void addSuppressed(java.lang.Throwable,java.lang.Throwable)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPostStarted(android.app.Activity)
+kotlin.internal.ProgressionUtilKt: int getProgressionLastElement(int,int,int)
+androidx.compose.ui.platform.AndroidComposeView: boolean getComposeViewContextIncrementedDuringInit$ui()
+androidx.core.view.WindowInsetsCompat$Impl: void setTypeBoundingRectsMap(android.graphics.Rect[][])
+androidx.compose.ui.text.input.TextInputServiceAndroid$TextInputCommand: androidx.compose.ui.text.input.TextInputServiceAndroid$TextInputCommand[] values()
+kotlin.coroutines.jvm.internal.DebugMetadata: java.lang.String c()
+kotlin.annotation.AnnotationTarget: kotlin.annotation.AnnotationTarget[] values()
+androidx.core.content.ContextCompat: java.io.File getDataDir(android.content.Context)
+androidx.compose.ui.graphics.Path$Direction: androidx.compose.ui.graphics.Path$Direction[] values()
+kotlin.sequences.SequencesKt___SequencesKt: kotlin.sequences.Sequence map(kotlin.sequences.Sequence,kotlin.jvm.functions.Function1)
+androidx.compose.ui.node.ComposeUiNode$Companion: kotlin.jvm.functions.Function2 getSetModifier()
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void startRearDisplaySession(android.app.Activity,androidx.window.extensions.core.util.function.Consumer)
+androidx.core.view.WindowInsetsCompat$Impl20: boolean isVisible(int)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.draganddrop.DragAndDropManager getDragAndDropManager()
+androidx.core.view.WindowInsetsCompat$Impl28: WindowInsetsCompat$Impl28(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.compose.ui.platform.Api30Impl: boolean isShowingLayoutBounds(android.view.View)
+androidx.room3.util.TableInfo$Column: TableInfo$Column(java.lang.String,java.lang.String,boolean,int,java.lang.String,int)
+kotlin.text.StringsKt__StringsJVMKt: boolean endsWith(java.lang.String,java.lang.String,boolean)
+kotlin.jvm.JvmName: java.lang.String name()
+androidx.core.view.WindowInsetsCompat$Impl21: WindowInsetsCompat$Impl21(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+kotlin.jvm.internal.Intrinsics: void throwUninitializedPropertyAccessException(java.lang.String)
+androidx.compose.foundation.layout.RowScope: androidx.compose.ui.Modifier weight$default(androidx.compose.foundation.layout.RowScope,androidx.compose.ui.Modifier,float,boolean,int,java.lang.Object)
+kotlin.jvm.internal.Ref$IntRef: Ref$IntRef()
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void addRearDisplayStatusListener(androidx.window.extensions.core.util.function.Consumer)
+androidx.compose.ui.platform.AndroidComposeViewVerificationHelperMethodsN: void setPointerIcon(android.view.View,androidx.compose.ui.input.pointer.PointerIcon)
+androidx.compose.runtime.Composer: boolean shouldExecute(boolean,int)
+androidx.compose.ui.platform.AbstractComposeView: void getShowLayoutBounds$annotations()
+androidx.compose.ui.window.PopupLayout: androidx.compose.ui.layout.LayoutCoordinates getParentLayoutCoordinates()
+androidx.compose.ui.window.Api30Impl: int getMaxDialogHeightExcludingSystemBarInsets(android.view.Window)
+androidx.compose.foundation.layout.Arrangement: androidx.compose.foundation.layout.Arrangement$HorizontalOrVertical getSpaceBetween()
+androidx.fragment.app.FragmentTransaction: int commitAllowingStateLoss()
+androidx.lifecycle.SavedStateHandlesVM: SavedStateHandlesVM()
+androidx.compose.runtime.Composer: boolean getInserting()
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityResumed(android.app.Activity)
+androidx.core.view.WindowInsetsCompat$Impl: void initDisplayShape(android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl: void setRootWindowInsets(androidx.core.view.WindowInsetsCompat)
+androidx.core.view.WindowInsetsCompat$Impl: void setStableInsets(androidx.core.graphics.Insets)
+androidx.compose.ui.Alignment$Companion: androidx.compose.ui.Alignment$Vertical getCenterVertically()
+androidx.compose.foundation.text.selection.DownResolution: androidx.compose.foundation.text.selection.DownResolution valueOf(java.lang.String)
+kotlin.collections.AbstractList: int lastIndexOf(java.lang.Object)
+androidx.compose.runtime.ComposerKt: void sourceInformationMarkerEnd(androidx.compose.runtime.Composer)
+kotlinx.coroutines.CoroutineStart: kotlinx.coroutines.CoroutineStart valueOf(java.lang.String)
+androidx.compose.ui.unit.Density: float toPx-0680j_4(float)
+androidx.fragment.app.Fragment: void startActivity(android.content.Intent)
+kotlin.LazyThreadSafetyMode: kotlin.LazyThreadSafetyMode valueOf(java.lang.String)
+androidx.compose.material3.ColorSchemeKt: androidx.compose.material3.ColorScheme lightColorScheme-_VG5OTI$default(long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,long,int,int,java.lang.Object)
+androidx.compose.ui.window.Api30Impl: void setFitInsetsTypes(android.view.WindowManager$LayoutParams,int)
+androidx.compose.ui.node.LookaheadPassDelegate$PlacedState: androidx.compose.ui.node.LookaheadPassDelegate$PlacedState[] values()
+androidx.compose.material3.Typography: androidx.compose.ui.text.TextStyle getTitleMedium()
+androidx.navigation.compose.NavHostControllerKt: androidx.navigation.NavHostController rememberNavController(androidx.navigation.Navigator[],androidx.compose.runtime.Composer,int)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.modifier.ModifierLocalManager getModifierLocalManager()
+androidx.compose.runtime.ComposerKt: void sourceInformationMarkerStart(androidx.compose.runtime.Composer,int,java.lang.String)
+androidx.compose.runtime.internal.ComposableLambdaKt: androidx.compose.runtime.internal.ComposableLambda composableLambdaInstance(int,boolean,java.lang.Object)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.draganddrop.AndroidDragAndDropManager getDragAndDropManager()
+androidx.compose.ui.text.font.FontWeight$Companion: androidx.compose.ui.text.font.FontWeight getBold()
+androidx.compose.ui.contentcapture.ContentCaptureEventType: androidx.compose.ui.contentcapture.ContentCaptureEventType[] values()
+androidx.core.view.WindowInsetsCompat$Impl20: java.util.List getBoundingRectsIgnoringVisibility(int)
+androidx.fragment.app.Fragment: void onCreate(android.os.Bundle)
+androidx.compose.material3.ButtonKt: void OutlinedButton(kotlin.jvm.functions.Function0,androidx.compose.ui.Modifier,boolean,androidx.compose.ui.graphics.Shape,androidx.compose.material3.ButtonColors,androidx.compose.material3.ButtonElevation,androidx.compose.foundation.BorderStroke,androidx.compose.foundation.layout.PaddingValues,androidx.compose.foundation.interaction.MutableInteractionSource,kotlin.jvm.functions.Function3,androidx.compose.runtime.Composer,int,int)
+androidx.compose.ui.platform.AndroidComposeViewStartDragAndDropN: boolean startDragAndDrop(android.view.View,androidx.compose.ui.draganddrop.DragAndDropTransferData,androidx.compose.ui.draganddrop.ComposeDragShadowBuilder)
+androidx.room3.RoomOpenDelegate: java.lang.Object createAllTables(androidx.sqlite.SQLiteConnection,kotlin.coroutines.Continuation)
+kotlin.text.StringsKt__StringNumberConversionsKt: java.lang.Long toLongOrNull(java.lang.String)
+androidx.core.graphics.drawable.DrawableCompat: void setTintList(android.graphics.drawable.Drawable,android.content.res.ColorStateList)
+androidx.compose.ui.draw.ClipKt: androidx.compose.ui.Modifier clip(androidx.compose.ui.Modifier,androidx.compose.ui.graphics.Shape)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: WindowInsetsCompat$BuilderImpl20(androidx.core.view.WindowInsetsCompat)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsets(int)
+androidx.window.layout.adapter.sidecar.SidecarCompat$TranslatingCallback: void onDeviceStateChanged(androidx.window.sidecar.SidecarDeviceState)
+androidx.core.view.WindowInsetsCompat$BuilderImpl36: WindowInsetsCompat$BuilderImpl36(androidx.core.view.WindowInsetsCompat)
+androidx.compose.foundation.text.KeyboardOptions: KeyboardOptions(int,java.lang.Boolean,int,int,androidx.compose.ui.text.input.PlatformImeOptions,java.lang.Boolean,androidx.compose.ui.text.intl.LocaleList,int,kotlin.jvm.internal.DefaultConstructorMarker)
+androidx.compose.ui.text.AnnotationType: androidx.compose.ui.text.AnnotationType[] values()
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.view.WindowInsetsCompat inset(int,int,int,int)
+androidx.emoji2.text.EmojiCompatInitializer: EmojiCompatInitializer()
+kotlin.text.StringsKt__IndentKt: java.lang.String trimMargin$default(java.lang.String,java.lang.String,int,java.lang.Object)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1: void onActivityPostStarted(android.app.Activity)
+androidx.compose.foundation.layout.Direction: androidx.compose.foundation.layout.Direction[] values()
+androidx.room3.RoomOpenDelegate: java.lang.Object onValidateSchema(androidx.sqlite.SQLiteConnection,kotlin.coroutines.Continuation)
+androidx.compose.runtime.Composer: void endReplaceGroup()
+androidx.fragment.app.DialogFragment: void show(androidx.fragment.app.FragmentManager,java.lang.String)
+androidx.compose.material3.Typography: androidx.compose.ui.text.TextStyle getBodyLarge()
+kotlin.coroutines.jvm.internal.DebugMetadata: java.lang.String[] n()
+kotlin.collections.ArraysKt___ArraysJvmKt: void fill(java.lang.Object[],java.lang.Object,int,int)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: androidx.core.view.WindowInsetsCompat build()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getMandatorySystemGestureInsets()
+androidx.compose.material3.CardDefaults: androidx.compose.material3.CardColors cardColors-ro_MJ88(long,long,long,long,androidx.compose.runtime.Composer,int,int)
+kotlin.text.StringsKt__StringsJVMKt: java.lang.String replace$default(java.lang.String,char,char,boolean,int,java.lang.Object)
+kotlin.text.StringsKt__StringsKt: boolean contains$default(java.lang.CharSequence,java.lang.CharSequence,boolean,int,java.lang.Object)
+androidx.activity.result.ActivityResultCallback: void onActivityResult(java.lang.Object)
+kotlin.annotation.AnnotationRetention: kotlin.annotation.AnnotationRetention[] values()
+androidx.compose.ui.window.PopupLayout: void setParentLayoutDirection(androidx.compose.ui.unit.LayoutDirection)
+androidx.core.view.WindowInsetsCompat$Impl: void setDisplayShape(androidx.core.view.DisplayShapeCompat)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: WindowInsetsCompat$BuilderImpl29()
+androidx.core.view.WindowInsetsCompat$Impl21: androidx.core.view.WindowInsetsCompat consumeStableInsets()
+androidx.compose.material3.Typography: Typography(androidx.compose.ui.text.TextStyle,androidx.compose.ui.text.TextStyle,androidx.compose.ui.text.TextStyle,androidx.compose.ui.text.TextStyle,androidx.compose.ui.text.TextStyle,androidx.compose.ui.text.TextStyle,androidx.compose.ui.text.TextStyle,androidx.compose.ui.text.TextStyle,androidx.compose.ui.text.TextStyle,androidx.compose.ui.text.TextStyle,androidx.compose.ui.text.TextStyle,androidx.compose.ui.text.TextStyle,androidx.compose.ui.text.TextStyle,androidx.compose.ui.text.TextStyle,androidx.compose.ui.text.TextStyle,int,kotlin.jvm.internal.DefaultConstructorMarker)
+androidx.fragment.app.Fragment: java.lang.String getTag()
+androidx.room3.coroutines.FlowUtil: kotlinx.coroutines.flow.Flow createFlow(androidx.room3.RoomDatabase,boolean,java.lang.String[],kotlin.jvm.functions.Function2)
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void removeRearDisplayStatusListener(androidx.window.extensions.core.util.function.Consumer)
+kotlinx.coroutines.flow.FlowKt: kotlinx.coroutines.flow.StateFlow asStateFlow(kotlinx.coroutines.flow.MutableStateFlow)
+androidx.compose.ui.platform.AndroidComposeView: void setDensity(androidx.compose.ui.unit.Density)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat consumeDisplayCutout()
+kotlin.jvm.internal.Intrinsics: void checkNotNullParameter(java.lang.Object,java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.SoftwareKeyboardController getSoftwareKeyboardController()
+androidx.collection.ArraySet: ArraySet()
+kotlin.Triple: java.lang.Object component2()
+androidx.compose.material3.Typography: androidx.compose.ui.text.TextStyle getBodyMedium()
+androidx.room3.EntityDeleteOrUpdateAdapter: EntityDeleteOrUpdateAdapter()
+kotlin.collections.ArraysKt___ArraysJvmKt: void fill$default(java.lang.Object[],java.lang.Object,int,int,int,java.lang.Object)
+androidx.profileinstaller.ProfileInstallerInitializer: ProfileInstallerInitializer()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.AndroidClipboardManager getClipboardManager()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.layout.InsetsListener getInsetsListener()
+androidx.room3.util.DBUtil: java.lang.Object performInTransactionSuspending(androidx.room3.RoomDatabase,kotlin.jvm.functions.Function1,kotlin.coroutines.Continuation)
+androidx.fragment.app.Fragment: androidx.fragment.app.FragmentActivity getActivity()
+androidx.compose.ui.platform.CalculateMatrixToWindowApi29: void calculateMatrixToWindow-EL8BTi8(android.view.View,float[])
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getVisibleInsets(android.view.View)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setSystemWindowInsets(androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$Impl20: void setSystemUiVisibility(int)
+androidx.core.graphics.drawable.IconCompatParcelizer: androidx.core.graphics.drawable.IconCompat read(androidx.versionedparcelable.VersionedParcel)
+kotlin.collections.CollectionsKt___CollectionsKt: java.util.List plus(java.util.Collection,java.lang.Object)
+androidx.window.layout.adapter.sidecar.DistinctElementSidecarCallback: void onDeviceStateChanged(androidx.window.sidecar.SidecarDeviceState)
+androidx.compose.foundation.layout.SizeKt: androidx.compose.ui.Modifier widthIn-VpY3zN4$default(androidx.compose.ui.Modifier,float,float,int,java.lang.Object)
+kotlin.text.CharsKt__CharJVMKt: int checkRadix(int)
+androidx.compose.material3.tokens.ShapeKeyTokens: androidx.compose.material3.tokens.ShapeKeyTokens[] values()
+androidx.compose.ui.window.PopupLayout: void setParentLayoutCoordinates(androidx.compose.ui.layout.LayoutCoordinates)
+androidx.compose.foundation.shape.RoundedCornerShapeKt: androidx.compose.foundation.shape.RoundedCornerShape RoundedCornerShape-0680j_4(float)
+androidx.navigation.NavController: void navigate$default(androidx.navigation.NavController,java.lang.String,androidx.navigation.NavOptions,androidx.navigation.Navigator$Extras,int,java.lang.Object)
+androidx.core.view.WindowInsetsCompat$Impl: void copyWindowDataInto(androidx.core.view.WindowInsetsCompat)
+kotlin.text.StringsKt__StringsJVMKt: boolean startsWith(java.lang.String,java.lang.String,boolean)
+androidx.compose.ui.unit.LayoutDirection: androidx.compose.ui.unit.LayoutDirection[] values()
+kotlin.LazyKt__LazyJVMKt: kotlin.Lazy lazy(kotlin.jvm.functions.Function0)
+androidx.compose.material3.tokens.ShapeKeyTokens: androidx.compose.material3.tokens.ShapeKeyTokens valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl: void setOverriddenInsets(androidx.core.graphics.Insets[])
+kotlin.Pair: java.lang.Object component2()
+androidx.compose.material3.ButtonKt: void TextButton(kotlin.jvm.functions.Function0,androidx.compose.ui.Modifier,boolean,androidx.compose.ui.graphics.Shape,androidx.compose.material3.ButtonColors,androidx.compose.material3.ButtonElevation,androidx.compose.foundation.BorderStroke,androidx.compose.foundation.layout.PaddingValues,androidx.compose.foundation.interaction.MutableInteractionSource,kotlin.jvm.functions.Function3,androidx.compose.runtime.Composer,int,int)
+kotlinx.coroutines.DelayKt: java.lang.Object delay(long,kotlin.coroutines.Continuation)
+androidx.compose.foundation.shape.RoundedCornerShapeKt: androidx.compose.foundation.shape.RoundedCornerShape getCircleShape()
+androidx.compose.ui.platform.AndroidComposeView: void setUncaughtExceptionHandler$ui(androidx.compose.ui.node.RootForTest$UncaughtExceptionHandler)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityStopped(android.app.Activity)
+androidx.fragment.app.Fragment: boolean isDetached()
+androidx.compose.ui.platform.AbstractComposeView: void setPreviousAttachedWindowToken(android.os.IBinder)
+androidx.compose.runtime.Composer: androidx.compose.runtime.ScopeUpdateScope endRestartGroup()
+kotlin.jvm.internal.FunctionReferenceImpl: FunctionReferenceImpl(int,java.lang.Class,java.lang.String,java.lang.String,int)
+kotlin.Triple: java.lang.Object component3()
+kotlin.jvm.internal.Ref$LongRef: Ref$LongRef()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setInsets(int,androidx.core.graphics.Insets)
+androidx.fragment.app.Fragment: androidx.fragment.app.Fragment getParentFragment()

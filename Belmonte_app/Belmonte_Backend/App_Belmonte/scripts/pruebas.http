@@ -1,0 +1,85 @@
+### Extensión REST Client (VS Code / IntelliJ HTTP Client)
+@host = http://localhost:8080
+
+
+### Registro público: rol SOLICITANTE, nunca ADMINISTRADOR
+POST {{host}}/api/auth/registro
+Content-Type: application/json
+
+{
+  "nombre": "Pasajero Ejemplo",
+  "correo": "pasajero@example.com",
+  "password": "CambiarClaveUsuario123!"
+}
+
+
+### Login (obtén manualmente el token para usarlo abajo)
+POST {{host}}/api/auth/login
+Content-Type: application/json
+
+{
+  "correo": "administrador@belmonte.local",
+  "password": "REEMPLAZAR_PASSWORD_DEMOSTRACION"
+}
+
+
+### Usar JWT admin
+@jwt = PEGAR_TOKEN_AQUI
+GET {{host}}/api/usuarios/conductores
+Authorization: Bearer {{jwt}}
+
+
+### Crear solicitud: ejecutar con JWT de SOLICITANTE
+POST {{host}}/api/traslados
+Authorization: Bearer {{jwt}}
+Content-Type: application/json
+
+{
+  "pasajero": "Nombre Pasajero",
+  "fecha": "2026-11-05",
+  "hora": "08:30:00",
+  "origen": "Santiago",
+  "destino": "Aeropuerto",
+  "numeroVuelo": "LA123"
+}
+
+
+### Asignar: ejecutar con JWT de ADMINISTRADOR
+PUT {{host}}/api/traslados/1/asignacion
+Authorization: Bearer {{jwt}}
+Content-Type: application/json
+
+{
+  "conductorId": 3
+}
+
+
+### Iniciar: ejecutar con JWT de CONDUCTOR
+POST {{host}}/api/traslados/1/iniciar
+Authorization: Bearer {{jwt}}
+
+
+### Código QR: ejecutar con JWT de SOLICITANTE o ADMINISTRADOR
+GET {{host}}/api/traslados/1/codigo-qr
+Authorization: Bearer {{jwt}}
+
+
+### Validación QR: ejecutar con JWT de CONDUCTOR
+POST {{host}}/api/qr/validaciones
+Authorization: Bearer {{jwt}}
+Content-Type: application/json
+
+{
+  "solicitudId": 1,
+  "codigo": "CODIGO_REAL_ENTREGADO_AL_PASAJERO"
+}
+
+
+### Finalizar: ejecutar con JWT de CONDUCTOR
+POST {{host}}/api/traslados/1/finalizar
+Authorization: Bearer {{jwt}}
+
+
+### Historial: JWT autorizado
+GET {{host}}/api/traslados/1/historial
+Authorization: Bearer {{jwt}}

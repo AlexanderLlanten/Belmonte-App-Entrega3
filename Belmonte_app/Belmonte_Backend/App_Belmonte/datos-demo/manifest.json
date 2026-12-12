@@ -1,0 +1,667 @@
+{
+  "dataset": "belmonte-chile-v1",
+  "fecha_base": "2026-12-01",
+  "status": "complete",
+  "backup": "C:\\Users\\llant\\Documents\\Codex\\Resguardo_Privado_Belmonte\\retiro-entrega-final\\Escritorio\\Belmonte_Backend\\App_Belmonte\\backups\\datos-demo-chile-e1ca74cdeb",
+  "cuentas_previas": [
+    1,
+    2,
+    3
+  ],
+  "plan": [
+    {
+      "clave": "CL-001",
+      "solicitante": 0,
+      "conductor": 0,
+      "estado_objetivo": "PENDIENTE",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Camila Rojas",
+        "fecha": "2026-12-01",
+        "hora": "10:00",
+        "origen": "Sector Pedro de Valdivia, Providencia, Chile",
+        "destino": "Aeropuerto Arturo Merino Benítez, Pudahuel, Chile",
+        "numeroVuelo": "SIM-CL101",
+        "latitudOrigen": -33.425,
+        "longitudOrigen": -70.611,
+        "latitudDestino": -33.394442,
+        "longitudDestino": -70.793803
+      }
+    },
+    {
+      "clave": "CL-002",
+      "solicitante": 0,
+      "conductor": 0,
+      "estado_objetivo": "FINALIZADO",
+      "qr_objetivo": true,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Camila Rojas",
+        "fecha": "2026-11-30",
+        "hora": "11:00",
+        "origen": "Aeropuerto Arturo Merino Benítez, Pudahuel, Chile",
+        "destino": "Plaza de Armas, Santiago, Chile",
+        "numeroVuelo": "SIM-CL102",
+        "latitudOrigen": -33.394442,
+        "longitudOrigen": -70.793803,
+        "latitudDestino": -33.4372,
+        "longitudDestino": -70.6506
+      }
+    },
+    {
+      "clave": "CL-003",
+      "solicitante": 0,
+      "conductor": 0,
+      "estado_objetivo": "ASIGNADO",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Camila Rojas",
+        "fecha": "2026-12-01",
+        "hora": "09:30",
+        "origen": "Sector El Golf, Las Condes, Chile",
+        "destino": "Aeropuerto Arturo Merino Benítez, Pudahuel, Chile",
+        "numeroVuelo": "SIM-CL103",
+        "latitudOrigen": -33.4165,
+        "longitudOrigen": -70.5967,
+        "latitudDestino": -33.394442,
+        "longitudDestino": -70.793803
+      }
+    },
+    {
+      "clave": "CL-004",
+      "solicitante": 1,
+      "conductor": 0,
+      "estado_objetivo": "PENDIENTE",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Diego Muñoz",
+        "fecha": "2026-12-02",
+        "hora": "10:15",
+        "origen": "Plaza Sotomayor, Valparaíso, Chile",
+        "destino": "Plaza Vergara, Viña del Mar, Chile",
+        "numeroVuelo": null,
+        "latitudOrigen": -33.0385,
+        "longitudOrigen": -71.6296,
+        "latitudDestino": -33.0245,
+        "longitudDestino": -71.5518
+      }
+    },
+    {
+      "clave": "CL-005",
+      "solicitante": 1,
+      "conductor": 0,
+      "estado_objetivo": "FINALIZADO",
+      "qr_objetivo": true,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Diego Muñoz",
+        "fecha": "2026-11-29",
+        "hora": "11:00",
+        "origen": "Plaza Vergara, Viña del Mar, Chile",
+        "destino": "Sector Playa Amarilla, Concón, Chile",
+        "numeroVuelo": null,
+        "latitudOrigen": -33.0245,
+        "longitudOrigen": -71.5518,
+        "latitudDestino": -32.9282,
+        "longitudDestino": -71.5228
+      }
+    },
+    {
+      "clave": "CL-006",
+      "solicitante": 1,
+      "conductor": 0,
+      "estado_objetivo": "ASIGNADO",
+      "qr_objetivo": false,
+      "reasignar": true,
+      "body": {
+        "pasajero": "Diego Muñoz",
+        "fecha": "2026-12-01",
+        "hora": "15:30",
+        "origen": "Centro de Quilpué, Chile",
+        "destino": "Plaza Sotomayor, Valparaíso, Chile",
+        "numeroVuelo": null,
+        "latitudOrigen": -33.0475,
+        "longitudOrigen": -71.4425,
+        "latitudDestino": -33.0385,
+        "longitudDestino": -71.6296
+      }
+    },
+    {
+      "clave": "CL-007",
+      "solicitante": 2,
+      "conductor": 1,
+      "estado_objetivo": "PENDIENTE",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Valentina Soto",
+        "fecha": "2026-12-03",
+        "hora": "10:30",
+        "origen": "Plaza de Armas, La Serena, Chile",
+        "destino": "Aeródromo La Florida, La Serena, Chile",
+        "numeroVuelo": "SIM-CL107",
+        "latitudOrigen": -29.9027,
+        "longitudOrigen": -71.2518,
+        "latitudDestino": -29.9162,
+        "longitudDestino": -71.1995
+      }
+    },
+    {
+      "clave": "CL-008",
+      "solicitante": 2,
+      "conductor": 1,
+      "estado_objetivo": "FINALIZADO",
+      "qr_objetivo": true,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Valentina Soto",
+        "fecha": "2026-11-28",
+        "hora": "11:00",
+        "origen": "Aeródromo La Florida, La Serena, Chile",
+        "destino": "Plaza de Armas, Coquimbo, Chile",
+        "numeroVuelo": "SIM-CL108",
+        "latitudOrigen": -29.9162,
+        "longitudOrigen": -71.1995,
+        "latitudDestino": -29.9533,
+        "longitudDestino": -71.3394
+      }
+    },
+    {
+      "clave": "CL-009",
+      "solicitante": 2,
+      "conductor": 1,
+      "estado_objetivo": "ASIGNADO",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Valentina Soto",
+        "fecha": "2026-12-03",
+        "hora": "10:00",
+        "origen": "Plaza de Armas, Coquimbo, Chile",
+        "destino": "Sector La Herradura, Coquimbo, Chile",
+        "numeroVuelo": null,
+        "latitudOrigen": -29.9533,
+        "longitudOrigen": -71.3394,
+        "latitudDestino": -29.9798,
+        "longitudDestino": -71.35
+      }
+    },
+    {
+      "clave": "CL-010",
+      "solicitante": 3,
+      "conductor": 1,
+      "estado_objetivo": "PENDIENTE",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Felipe Araya",
+        "fecha": "2026-12-04",
+        "hora": "10:45",
+        "origen": "Plaza Colón, Antofagasta, Chile",
+        "destino": "Aeropuerto Andrés Sabella, Antofagasta, Chile",
+        "numeroVuelo": "SIM-CL110",
+        "latitudOrigen": -23.6462,
+        "longitudOrigen": -70.3978,
+        "latitudDestino": -23.444444,
+        "longitudDestino": -70.445
+      }
+    },
+    {
+      "clave": "CL-011",
+      "solicitante": 3,
+      "conductor": 1,
+      "estado_objetivo": "FINALIZADO",
+      "qr_objetivo": true,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Felipe Araya",
+        "fecha": "2026-11-27",
+        "hora": "11:00",
+        "origen": "Aeropuerto Andrés Sabella, Antofagasta, Chile",
+        "destino": "Plaza Colón, Antofagasta, Chile",
+        "numeroVuelo": "SIM-CL111",
+        "latitudOrigen": -23.444444,
+        "longitudOrigen": -70.445,
+        "latitudDestino": -23.6462,
+        "longitudDestino": -70.3978
+      }
+    },
+    {
+      "clave": "CL-012",
+      "solicitante": 3,
+      "conductor": 1,
+      "estado_objetivo": "ASIGNADO",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Felipe Araya",
+        "fecha": "2026-12-05",
+        "hora": "13:30",
+        "origen": "Plaza Colón, Antofagasta, Chile",
+        "destino": "Acceso turístico La Portada, Antofagasta, Chile",
+        "numeroVuelo": null,
+        "latitudOrigen": -23.6462,
+        "longitudOrigen": -70.3978,
+        "latitudDestino": -23.5061,
+        "longitudDestino": -70.4194
+      }
+    },
+    {
+      "clave": "CL-013",
+      "solicitante": 4,
+      "conductor": 2,
+      "estado_objetivo": "PENDIENTE",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Javiera Contreras",
+        "fecha": "2026-12-05",
+        "hora": "11:00",
+        "origen": "Plaza de la Independencia, Concepción, Chile",
+        "destino": "Aeropuerto Carriel Sur, Talcahuano, Chile",
+        "numeroVuelo": "SIM-CL113",
+        "latitudOrigen": -36.827,
+        "longitudOrigen": -73.0498,
+        "latitudDestino": -36.771389,
+        "longitudDestino": -73.0625
+      }
+    },
+    {
+      "clave": "CL-014",
+      "solicitante": 4,
+      "conductor": 2,
+      "estado_objetivo": "FINALIZADO",
+      "qr_objetivo": true,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Javiera Contreras",
+        "fecha": "2026-11-26",
+        "hora": "11:00",
+        "origen": "Aeropuerto Carriel Sur, Talcahuano, Chile",
+        "destino": "Centro de Talcahuano, Chile",
+        "numeroVuelo": "SIM-CL114",
+        "latitudOrigen": -36.771389,
+        "longitudOrigen": -73.0625,
+        "latitudDestino": -36.7167,
+        "longitudDestino": -73.1167
+      }
+    },
+    {
+      "clave": "CL-015",
+      "solicitante": 4,
+      "conductor": 2,
+      "estado_objetivo": "ASIGNADO",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Javiera Contreras",
+        "fecha": "2026-12-01",
+        "hora": "11:30",
+        "origen": "Sector Laguna Grande, San Pedro de la Paz, Chile",
+        "destino": "Plaza de la Independencia, Concepción, Chile",
+        "numeroVuelo": null,
+        "latitudOrigen": -36.8449,
+        "longitudOrigen": -73.1046,
+        "latitudDestino": -36.827,
+        "longitudDestino": -73.0498
+      }
+    },
+    {
+      "clave": "CL-016",
+      "solicitante": 5,
+      "conductor": 2,
+      "estado_objetivo": "PENDIENTE",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Nicolás Fuentes",
+        "fecha": "2026-12-06",
+        "hora": "11:15",
+        "origen": "Plaza Aníbal Pinto, Temuco, Chile",
+        "destino": "Aeropuerto La Araucanía, Freire, Chile",
+        "numeroVuelo": "SIM-CL116",
+        "latitudOrigen": -38.7398,
+        "longitudOrigen": -72.5901,
+        "latitudDestino": -38.925833,
+        "longitudDestino": -72.651667
+      }
+    },
+    {
+      "clave": "CL-017",
+      "solicitante": 5,
+      "conductor": 2,
+      "estado_objetivo": "FINALIZADO",
+      "qr_objetivo": true,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Nicolás Fuentes",
+        "fecha": "2026-11-25",
+        "hora": "11:00",
+        "origen": "Aeropuerto La Araucanía, Freire, Chile",
+        "destino": "Plaza Aníbal Pinto, Temuco, Chile",
+        "numeroVuelo": "SIM-CL117",
+        "latitudOrigen": -38.925833,
+        "longitudOrigen": -72.651667,
+        "latitudDestino": -38.7398,
+        "longitudDestino": -72.5901
+      }
+    },
+    {
+      "clave": "CL-018",
+      "solicitante": 5,
+      "conductor": 2,
+      "estado_objetivo": "ASIGNADO",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Nicolás Fuentes",
+        "fecha": "2026-12-02",
+        "hora": "13:00",
+        "origen": "Centro de Padre Las Casas, Chile",
+        "destino": "Plaza Aníbal Pinto, Temuco, Chile",
+        "numeroVuelo": null,
+        "latitudOrigen": -38.767,
+        "longitudOrigen": -72.5967,
+        "latitudDestino": -38.7398,
+        "longitudDestino": -72.5901
+      }
+    },
+    {
+      "clave": "CL-019",
+      "solicitante": 6,
+      "conductor": 3,
+      "estado_objetivo": "PENDIENTE",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Catalina Morales",
+        "fecha": "2026-12-07",
+        "hora": "11:30",
+        "origen": "Plaza de la República, Valdivia, Chile",
+        "destino": "Centro de Niebla, Valdivia, Chile",
+        "numeroVuelo": null,
+        "latitudOrigen": -39.8142,
+        "longitudOrigen": -73.2459,
+        "latitudDestino": -39.8708,
+        "longitudDestino": -73.395
+      }
+    },
+    {
+      "clave": "CL-020",
+      "solicitante": 6,
+      "conductor": 3,
+      "estado_objetivo": "FINALIZADO",
+      "qr_objetivo": true,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Catalina Morales",
+        "fecha": "2026-11-24",
+        "hora": "11:00",
+        "origen": "Sector Isla Teja, Valdivia, Chile",
+        "destino": "Plaza de la República, Valdivia, Chile",
+        "numeroVuelo": null,
+        "latitudOrigen": -39.8094,
+        "longitudOrigen": -73.261,
+        "latitudDestino": -39.8142,
+        "longitudDestino": -73.2459
+      }
+    },
+    {
+      "clave": "CL-021",
+      "solicitante": 6,
+      "conductor": 3,
+      "estado_objetivo": "EN_CURSO",
+      "qr_objetivo": true,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Catalina Morales",
+        "fecha": "2026-12-01",
+        "hora": "00:05",
+        "origen": "Plaza de la República, Valdivia, Chile",
+        "destino": "Sector Isla Teja, Valdivia, Chile",
+        "numeroVuelo": null,
+        "latitudOrigen": -39.8142,
+        "longitudOrigen": -73.2459,
+        "latitudDestino": -39.8094,
+        "longitudDestino": -73.261
+      }
+    },
+    {
+      "clave": "CL-022",
+      "solicitante": 7,
+      "conductor": 4,
+      "estado_objetivo": "PENDIENTE",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Sebastián Vargas",
+        "fecha": "2026-12-01",
+        "hora": "11:45",
+        "origen": "Plaza de Armas, Puerto Montt, Chile",
+        "destino": "Plaza de Armas, Puerto Varas, Chile",
+        "numeroVuelo": null,
+        "latitudOrigen": -41.4717,
+        "longitudOrigen": -72.939,
+        "latitudDestino": -41.3195,
+        "longitudDestino": -72.9854
+      }
+    },
+    {
+      "clave": "CL-023",
+      "solicitante": 7,
+      "conductor": 4,
+      "estado_objetivo": "FINALIZADO",
+      "qr_objetivo": true,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Sebastián Vargas",
+        "fecha": "2026-11-23",
+        "hora": "11:00",
+        "origen": "Aeropuerto El Tepual, Puerto Montt, Chile",
+        "destino": "Plaza de Armas, Puerto Montt, Chile",
+        "numeroVuelo": "SIM-CL123",
+        "latitudOrigen": -41.438889,
+        "longitudOrigen": -73.093889,
+        "latitudDestino": -41.4717,
+        "longitudDestino": -72.939
+      }
+    },
+    {
+      "clave": "CL-024",
+      "solicitante": 7,
+      "conductor": 4,
+      "estado_objetivo": "EN_CURSO",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Sebastián Vargas",
+        "fecha": "2026-12-01",
+        "hora": "00:10",
+        "origen": "Plaza de Armas, Puerto Montt, Chile",
+        "destino": "Aeropuerto El Tepual, Puerto Montt, Chile",
+        "numeroVuelo": "SIM-CL124",
+        "latitudOrigen": -41.4717,
+        "longitudOrigen": -72.939,
+        "latitudDestino": -41.438889,
+        "longitudDestino": -73.093889
+      }
+    },
+    {
+      "clave": "CL-025",
+      "solicitante": 8,
+      "conductor": 1,
+      "estado_objetivo": "PENDIENTE",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Antonia Castillo",
+        "fecha": "2026-12-02",
+        "hora": "12:00",
+        "origen": "Centro de Alto Hospicio, Chile",
+        "destino": "Sector Playa Cavancha, Iquique, Chile",
+        "numeroVuelo": null,
+        "latitudOrigen": -20.2694,
+        "longitudOrigen": -70.1,
+        "latitudDestino": -20.2313,
+        "longitudDestino": -70.1469
+      }
+    },
+    {
+      "clave": "CL-026",
+      "solicitante": 8,
+      "conductor": 1,
+      "estado_objetivo": "EN_CURSO",
+      "qr_objetivo": true,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Antonia Castillo",
+        "fecha": "2026-12-01",
+        "hora": "00:15",
+        "origen": "Aeropuerto Diego Aracena, Iquique, Chile",
+        "destino": "Plaza Prat, Iquique, Chile",
+        "numeroVuelo": "SIM-CL126",
+        "latitudOrigen": -20.535278,
+        "longitudOrigen": -70.181389,
+        "latitudDestino": -20.213,
+        "longitudDestino": -70.15
+      }
+    },
+    {
+      "clave": "CL-027",
+      "solicitante": 8,
+      "conductor": 1,
+      "estado_objetivo": "ASIGNADO",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Antonia Castillo",
+        "fecha": "2026-12-01",
+        "hora": "12:30",
+        "origen": "Plaza Prat, Iquique, Chile",
+        "destino": "Aeropuerto Diego Aracena, Iquique, Chile",
+        "numeroVuelo": "SIM-CL127",
+        "latitudOrigen": -20.213,
+        "longitudOrigen": -70.15,
+        "latitudDestino": -20.535278,
+        "longitudDestino": -70.181389
+      }
+    },
+    {
+      "clave": "CL-028",
+      "solicitante": 9,
+      "conductor": 5,
+      "estado_objetivo": "PENDIENTE",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Matías Hernández",
+        "fecha": "2026-12-03",
+        "hora": "12:15",
+        "origen": "Costanera del Estrecho, Punta Arenas, Chile",
+        "destino": "Aeropuerto Presidente Carlos Ibáñez del Campo, Punta Arenas, Chile",
+        "numeroVuelo": "SIM-CL128",
+        "latitudOrigen": -53.1617,
+        "longitudOrigen": -70.8993,
+        "latitudDestino": -53.003611,
+        "longitudDestino": -70.853611
+      }
+    },
+    {
+      "clave": "CL-029",
+      "solicitante": 9,
+      "conductor": 5,
+      "estado_objetivo": "EN_CURSO",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Matías Hernández",
+        "fecha": "2026-12-01",
+        "hora": "00:20",
+        "origen": "Aeropuerto Presidente Carlos Ibáñez del Campo, Punta Arenas, Chile",
+        "destino": "Plaza Muñoz Gamero, Punta Arenas, Chile",
+        "numeroVuelo": "SIM-CL129",
+        "latitudOrigen": -53.003611,
+        "longitudOrigen": -70.853611,
+        "latitudDestino": -53.1635,
+        "longitudDestino": -70.9078
+      }
+    },
+    {
+      "clave": "CL-030",
+      "solicitante": 9,
+      "conductor": 5,
+      "estado_objetivo": "ASIGNADO",
+      "qr_objetivo": false,
+      "reasignar": false,
+      "body": {
+        "pasajero": "Matías Hernández",
+        "fecha": "2026-12-02",
+        "hora": "10:00",
+        "origen": "Plaza Muñoz Gamero, Punta Arenas, Chile",
+        "destino": "Costanera del Estrecho, Punta Arenas, Chile",
+        "numeroVuelo": null,
+        "latitudOrigen": -53.1635,
+        "longitudOrigen": -70.9078,
+        "latitudDestino": -53.1617,
+        "longitudDestino": -70.8993
+      }
+    }
+  ],
+  "viajes": {
+    "CL-001": 2,
+    "CL-002": 3,
+    "CL-003": 4,
+    "CL-004": 5,
+    "CL-005": 6,
+    "CL-006": 7,
+    "CL-007": 8,
+    "CL-008": 9,
+    "CL-009": 10,
+    "CL-010": 11,
+    "CL-011": 12,
+    "CL-012": 13,
+    "CL-013": 14,
+    "CL-014": 15,
+    "CL-015": 16,
+    "CL-016": 17,
+    "CL-017": 18,
+    "CL-018": 19,
+    "CL-019": 20,
+    "CL-020": 21,
+    "CL-021": 22,
+    "CL-022": 23,
+    "CL-023": 24,
+    "CL-024": 25,
+    "CL-025": 26,
+    "CL-026": 27,
+    "CL-027": 28,
+    "CL-028": 29,
+    "CL-029": 30,
+    "CL-030": 31
+  },
+  "resumen": {
+    "solicitantes": 10,
+    "conductores": 6,
+    "administradores": 1,
+    "viajes": 30,
+    "estados": {
+      "PENDIENTE": 10,
+      "ASIGNADO": 8,
+      "EN_CURSO": 4,
+      "FINALIZADO": 8
+    },
+    "qr_validados": 10,
+    "historiales": 70,
+    "asignaciones": 21,
+    "totales_en_bases": {
+      "usuario": 19,
+      "solicitud_traslado": 31,
+      "asignacion_viaje": 22,
+      "historial_estado": 74,
+      "validacion_qr": 11
+    }
+  }
+}

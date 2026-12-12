@@ -1,0 +1,37 @@
+server:
+  port: ${SERVER_PORT:8081}
+spring:
+  application:
+    name: ms-usuarios
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5433/bd_usuarios}
+    username: ${SPRING_DATASOURCE_USERNAME:belmonte}
+    password: ${SPRING_DATASOURCE_PASSWORD:}
+  flyway:
+    enabled: true
+    clean-disabled: true
+    baseline-on-migrate: false
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        type:
+          java_time_use_direct_jdbc: true
+        jdbc:
+          time_zone: UTC
+belmonte:
+  jwt:
+    issuer: ${BELMONTE_JWT_ISSUER:app-belmonte}
+    public-key-path: ${BELMONTE_JWT_PUBLIC_KEY_PATH:../.secrets/jwt-public.pem}
+    private-key-path: ${BELMONTE_JWT_PRIVATE_KEY_PATH:../.secrets/jwt-private.pem}
+  seed:
+    enabled: ${BELMONTE_SEED_USERS:false}
+    password: ${BELMONTE_SEED_PASSWORD:}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
